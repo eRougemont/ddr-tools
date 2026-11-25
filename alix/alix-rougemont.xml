@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<!-- Ce fichier est lu à l’indexation et au redémarrage de l’application -->
+<properties>
+  <!-- Name of base (if different from name of file)  -->
+  <entry key="name">rougemont</entry>
+  <!-- Intitulé affichable du corpus -->
+  <entry key="label">Rougemont</entry>
+  <!-- Liste de fichiers à indexer -->
+  <entry key="tei">
+../../ddr-livres/*.xml
+../../ddr-articles/*.xml
+../../ddr-inedits/*.xml
+  </entry>
+  <!--
+    <entry key="exclude">
+../../ddr_livres/ddr19290300mip_mefaits-instruction-publique.xml
+../../ddr_livres/ddr19341025polpers_politique-personne.xml
+../../ddr_livres/ddr19361100pm_penser-mains.xml
+../../ddr_livres/ddr19390600ao_amour-occident.xml
+../../ddr_livres/ddr19421200partdia_part-diable.xml
+../../ddr_livres/ddr19441100partdia_part-diable.xml
+../../ddr_livres/ddr19460615lba1_lettre-bombe-atomique-1.xml
+../../ddr_livres/ddr19820900paysan_paysan-du-danube.xml
+../../ddr_livres/ddr19680314jde_journal-epoque.xml
+../../ddr_livres/ddr19560200ao_amour-occident.xml
+../../ddr_livres/ddr19611200vhse_vingt-huit-siecles-europe.xml
+    </entry>
+  -->
+  <entry key="normalizations">ddr-norm.csv</entry>
+  <entry key="expressions">ddr-mwe.csv</entry>
+  <!-- where are lucene index () -->
+  <entry key="luceneroot">../../alix/web/lucene/</entry>
+  <!-- the default search field for contents, is also the store field of original html file -->
+  <entry key="content">content</entry>
+  <!-- the stored field to use as an header for a document in search results -->
+  <entry key="docline">docline</entry>
+  <!-- Prefix for all documents identifiers  -->
+  <entry key="docprefix">ddr</entry>
+
+</properties>
