@@ -27,7 +27,10 @@
 ../../ddr_livres/ddr19611200vhse_vingt-huit-siecles-europe.xml
     </entry>
   -->
-  <entry key="normalizations">ddr-norm.csv</entry>
+  <entry key="reductions">
+	norm-propn-rougemont.tsv
+	norm-word-rougemont.tsv
+  </entry>
   <entry key="expressions">ddr-mwe.csv</entry>
   <!-- where are lucene index () -->
   <entry key="luceneroot">../../alix/web/lucene/</entry>

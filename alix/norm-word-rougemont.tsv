@@ -1,0 +1,2444 @@
+form	head	form_freq	head_freq	rule	families	construction	ratio	form_pos	family_freq	risk
+# absolument	absolu	524	1068	ment → ∅	1815	Xment→X	2.038	ADV	524	
+# allier	alliance	86	409	er → ance	79	X→Xance	4.756	VERB	86	
+# analyser	analyse	128	460	er → e	260	X→X	3.594	VERB	128	
+# associer	association	127	380	er → ation	1592	X→Xion	2.992	VERB	127	
+# correspondant	correspondre	111	560	ant → re	23	X→X	5.045	ADJ;NOUN;VERB	111	
+# durable	durer	116	378	able → er	639	Xable→X	3.259	ADJ	116	short_stem
+# élémentaire	élément	221	860	aire → ∅	76	Xaire→X	3.891	ADJ	221	
+# étonnant	étonner	115	421	lemma		inflection	3.661	ADJ;VERB	115	
+# généralement	général	304	1931	ment → ∅	1815	Xment→X	6.352	ADV	304	
+# imprimer	impression	99	278	imer → ession	11	X→Xion	2.808	VERB	99	
+# mesurer	mesure	574	2040	er → e	260	X→X	3.554	VERB	574	
+# notable	noter	76	526	able → er	639	Xable→X	6.921	ADJ;NOUN	76	short_stem
+# particulièrement	particulier	199	872	ment → ∅	1815	Xment→X	4.382	ADV	199	
+# personnellement	personnel	96	1201	ment → ∅	1815	Xment→X	12.51	ADV	96	
+# peupler	peuple	105	3601	er → e	260	X→X	34.295	VERB	105	
+# réellement	réel	367	2117	ment → ∅	1815	Xment→X	5.768	ADV	367	
+# réformer	réforme	129	492	er → e	260	X→X	3.814	VERB	129	
+# servant	servir	75	1368	lemma		inflection	18.24	ADJ;NOUN;VERB	75	
+# succession	successif	74	125	ion → if	434	Xion→Xif	1.689	NOUN	74	
+# vaguement	vague	83	396	ment → ∅	1815	Xment→X	4.771	ADV	83	
+# vêtir	vêtement	95	103	ir → ement	14	X→Xment	1.084	VERB	95	short_stem
+abandonné	abandonner	3	447	lemma		inflection	149.0	ADJ;VERB	3	
+abdiquer	abdication	37	46	quer → cation	62	X→Xion	1.243	VERB	37	
+abîmer	abîme	23	144	er → e	260	X→X	6.261	VERB	23	
+aboli	abolir	1	69	lemma		inflection	69.0	ADJ;VERB	1	
+abominer	abominable	1	5	er → able	639	X→Xable	5.0	VERB	1	
+abondamment	abondant	35	41	amment → ant	42	Xment→X	1.171	ADV	35	
+abonder	abondant	18	41	der → dant	27	X→X	2.278	VERB	18	
+abordable	aborder	1	166	able → er	639	Xable→X	166.0	ADJ	1	
+abordé	aborder	7	166	lemma		inflection	23.714	ADJ;VERB	7	
+abouti	aboutir	2	611	lemma		inflection	305.5	ADJ;VERB	2	
+absorbant	absorber	4	125	lemma		inflection	31.25	ADJ;VERB	4	
+absorbé	absorber	4	125	lemma		inflection	31.25	ADJ;VERB	4	
+abstraire	abstraction	48	119	ire → ction	28	X→Xion	2.479	VERB	48	
+abstraitement	abstrait	19	417	ment → ∅	1815	Xment→X	21.947	ADV	19	
+absurdement	absurde	11	489	ment → ∅	1815	Xment→X	44.455	ADV	11	
+abusivement	abusif	26	45	ment → ∅	1815	Xment→X	1.731	ADV	26	
+académique	académie	58	74	émique → émie	27	Xique→X	1.276	ADJ	58	
+accablant	accabler	11	66	ant → er	661	X→X	6.0	ADJ;NOUN;VERB	11	
+accentué	accentuer	1	47	lemma		inflection	47.0	ADJ;VERB	1	
+accessoirement	accessoire	22	31	ment → ∅	1815	Xment→X	1.409	ADV	22	
+accidentellement	accidentel	12	140	ment → ∅	1815	Xment→X	11.667	ADV	12	
+accolé	accoler	1	12	lemma		inflection	12.0	ADJ;VERB	1	
+accommodant	accommoder	1	58	dant → der	27	X→X	58.0	ADJ;NOUN;VERB	1	
+accompli	accomplir	5	338	lemma		inflection	67.6	ADJ;VERB	5	
+accru	accroître	7	255	lemma		inflection	36.429	ADJ;VERB	7	
+acéphalité	acéphale	1	3	lité → le	67	Xité→X	3.0		1	unknown_form
+achevé	achever	9	219	lemma		inflection	24.333	ADJ;VERB	9	
+achopper	achoppement	2	6	per → pement	29	X→Xment	3.0	VERB	2	
+acquisitif	acquisition	1	16	itif → ition	23	Xif→Xion	16.0	ADJ	1	
+âcreté	âcre	4	6	eté → e	27	Xté→X	1.5	NOUN	4	short_stem
+acrobatique	acrobatie	1	12	ique → ie	1328	Xique→X	12.0	ADJ	1	
+acter	action	9	2493	cter → ction	38	X→Xion	277.0	VERB	9	short_stem
+actionner	action	5	2493	ionner → ion	92	X→X	498.6	VERB	5	short_stem
+activement	actif	49	564	ment → ∅	1815	Xment→X	11.51	ADV	49	
+activiste	activisme	23	27	iste → isme	246	Xiste→Xisme	1.174	ADJ;NOUN	23	shared_lemma_pos
+actualiser	actuel	36	1251	aliser → el	41	Xiser→X	34.75	VERB	36	
+adaptable	adaptation	3	87	table → tation	51	Xable→Xion	29.0	ADJ	3	
+additionnel	addition	10	65	ionnel → ion	202	Xel→X	6.5	ADJ	10	
+additionner	addition	29	65	ionner → ion	92	X→X	2.241	VERB	29	
+administratif	administration	172	190	atif → ation	200	Xif→X	1.105	ADJ	172	
+administrer	administration	91	190	strer → stration	10	X→Xion	2.088	VERB	91	
+admirable	admirer	183	219	able → er	639	Xable→X	1.197	ADJ	183	
+admiratif	admiration	1	85	atif → ation	200	Xif→X	85.0	ADJ	1	
+admis	admettre	26	751	lemma		inflection	28.885	ADJ;NOUN;VERB	26	
+adoptif	adopter	3	434	tif → ter	19	Xif→X	144.667	ADJ	3	
+adroitement	adroit	7	36	ment → ∅	1815	Xment→X	5.143	ADV	7	
+adversité	adverse	2	34	ité → e	365	Xité→X	17.0	NOUN	2	
+affadir	affadissement	6	8	ir → issement	188	X→Xment	1.333	VERB	6	
+affaibli	affaiblir	3	71	lemma		inflection	23.667	ADJ;VERB	3	
+affaisser	affaissement	1	7	er → ement	1527	X→Xment	7.0	VERB	1	
+affectueusement	affectueux	3	6	ment → ∅	1815	Xment→X	2.0	ADV	3	
+affirmatif	affirmer	4	825	atif → er	109	Xif→X	206.25	ADJ;NOUN	4	
+affirmative	affirmer	3	825	ative → er	80	Xif→X	275.0	ADJ;NOUN	3	
+affligeant	affliger	7	12	lemma		inflection	1.714	ADJ;VERB	7	
+affreusement	affreux	10	75	ment → ∅	1815	Xment→X	7.5	ADV	10	
+agencer	agencement	7	12	er → ement	1527	X→Xment	1.714	VERB	7	
+agglomérer	agglomération	5	28	rer → ration	213	X→Xion	5.6	VERB	5	
+aggravant	aggraver	5	130	lemma		inflection	26.0	ADJ;VERB	5	
+agi	agir	6	1116	lemma		inflection	186.0	ADJ;VERB	6	
+agissant	agir	44	1116	ssant → r	71	X→X	25.364	ADJ;NOUN;VERB	44	short_stem
+agonisant	agoniser	15	28	ant → er	661	X→X	1.867	ADJ;NOUN;VERB	15	
+agréablement	agréable	14	58	ment → ∅	1815	Xment→X	4.143	ADV	14	
+agréger	agrégation	10	12	ger → gation	23	X→Xion	1.2	VERB	10	
+agrément	agréable	46	58	ment → able	19	Xment→Xable	1.261	NOUN	46	
+agresser	agresseur	1	31	sser → sseur	42	X→Xeur	31.0	VERB	1	
+aiguiser	aigu	9	95	iser → ∅	98	Xiser→X	10.556	VERB	9	
+aimablement	aimable	4	76	ment → ∅	1815	Xment→X	19.0	ADV	4	
+ajusté	ajuster	4	36	lemma		inflection	9.0	ADJ;VERB	4	
+alarmer	alarmant	5	7	mer → mant	15	X→X	1.4	VERB	5	
+alchimique	alchimiste	10	27	que → ste	305	Xique→Xiste	2.7	ADJ	10	
+aléatoirement	aléatoire	1	10	ment → ∅	1815	Xment→X	10.0	ADV	1	
+aliéner	aliénation	46	47	ner → nation	96	X→Xion	1.022	VERB	46	
+aligné	aligner	23	70	lemma		inflection	3.043	ADJ;VERB	23	
+alimenter	alimentation	50	58	nter → ntation	56	X→Xion	1.16	VERB	50	
+allégorique	allégorie	22	49	ique → ie	1328	Xique→X	2.227	ADJ	22	
+allègrement	allègre	9	20	ment → ∅	1815	Xment→X	2.222	ADV	9	
+allergique	allergie	8	15	gique → gie	362	Xique→X	1.875	ADJ	8	
+allusif	allusion	10	139	sif → sion	81	Xif→X	13.9	ADJ	10	
+altéré	altérer	1	31	lemma		inflection	31.0	ADJ;VERB	1	
+alternatif	alterner	3	52	atif → er	109	Xif→X	17.333	ADJ;NOUN	3	
+altièrement	altier	1	6	ment → ∅	1815	Xment→X	6.0	ADV	1	
+altruiste	altruisme	1	3	uiste → uisme	10	Xiste→Xisme	3.0	ADJ	1	
+amarrer	amarre	1	3	er → e	260	X→X	3.0	VERB	1	
+ambitieusement	ambitieux	2	48	ment → ∅	1815	Xment→X	24.0	ADV	2	
+ambitionner	ambition	16	379	ionner → ion	92	X→X	23.688	VERB	16	
+aménager	aménagement	39	88	er → ement	1527	X→Xment	2.256	VERB	39	
+amèrement	amer	3	134	ment → ∅	1815	Xment→X	44.667	ADV	3	
+amicalement	amical	12	94	ment → ∅	1815	Xment→X	7.833	ADV	12	
+amonceler	amoncellement	2	3	ler → llement	28	X→Xment	1.5	VERB	2	
+amoureusement	amoureux	4	284	ment → ∅	1815	Xment→X	71.0	ADV	4	
+amplement	ample	13	70	ment → ∅	1815	Xment→X	5.385	ADV	13	
+amplitude	ample	1	70	itude → e	103	Xitude→X	70.0	NOUN	1	
+amusant	amuser	50	169	ant → er	661	X→X	3.38	ADJ;NOUN;VERB	50	
+anachronique	anachronisme	35	36	onique → onisme	10	Xique→Xisme	1.029	ADJ	35	
+analogique	analogie	3	128	gique → gie	362	Xique→X	42.667	ADJ	3	
+analytiquement	analytique	1	24	ment → ∅	1815	Xment→X	24.0	ADV	1	
+anarchique	anarchie	108	395	hique → hie	209	Xique→X	3.657	ADJ	108	
+anatomique	anatomie	2	7	mique → mie	166	Xique→X	3.5	ADJ	2	
+anatomiste	anatomie	2	7	iste → ie	279	Xiste→X	3.5	NOUN	2	shared_lemma_pos
+anciennement	ancien	10	1101	ment → ∅	1815	Xment→X	110.1	ADV	10	
+anecdotique	anecdote	13	94	ique → e	714	Xique→X	7.231	ADJ	13	
+anesthésier	anesthésie	5	14	er → e	260	X→X	2.8	VERB	5	
+angulaire	angle	3	110	ulaire → le	14	Xaire→X	36.667	ADJ	3	short_stem
+annexé	annexer	5	99	lemma		inflection	19.8	ADJ;VERB	5	
+annihiler	annihilation	1	3	ler → lation	124	X→Xion	3.0	VERB	1	
+annuaire	annuel	17	65	aire → el	28	Xaire→Xel	3.824	NOUN	17	
+annuellement	annuel	3	65	ment → ∅	1815	Xment→X	21.667	ADV	3	
+ânonner	ânonnement	1	2	er → ement	1527	X→Xment	2.0	VERB	1	
+anonymement	anonyme	1	187	ment → ∅	1815	Xment→X	187.0	ADV	1	
+anormalement	anormal	4	44	ment → ∅	1815	Xment→X	11.0	ADV	4	
+antagoniste	antagonisme	68	79	iste → isme	246	Xiste→Xisme	1.162	ADJ;NOUN	68	shared_lemma_pos
+antérieurement	antérieur	4	91	ment → ∅	1815	Xment→X	22.75	ADV	4	
+anthropologique	anthropologie	3	39	gique → gie	362	Xique→X	13.0	ADJ	3	
+antimilitariste	antimilitarisme	12	13	manual: Rougemont		corpus family	1.083	ADJ;NOUN	12	
+antinomique	antinomie	91	120	mique → mie	166	Xique→X	1.319	ADJ	91	
+antisoviétique	antisoviétisme	1	6	ique → isme	304	Xique→Xisme	6.0	ADJ;NOUN	1	unknown_head
+antithétique	antithèse	19	113	étique → èse	53	Xique→X	5.947	ADJ	19	
+anxieusement	anxieux	11	88	ment → ∅	1815	Xment→X	8.0	ADV	11	
+apathique	apathie	2	18	hique → hie	209	Xique→X	9.0	ADJ	2	
+aplati	aplatir	1	5	lemma		inflection	5.0	ADJ;VERB	1	
+apocalyptique	apocalypse	11	79	tique → se	94	Xique→X	7.182	ADJ	11	
+apologiste	apologie	4	16	giste → gie	162	Xiste→X	4.0	NOUN	4	shared_lemma_pos
+apparemment	apparent	133	158	emment → ent	45	Xment→X	1.188	ADV	133	
+apparenté	apparenter	1	31	lemma		inflection	31.0	ADJ;VERB	1	
+appauvrissant	appauvrir	3	38	lemma		inflection	12.667	ADJ;VERB	3	
+applicable	appliquer	27	466	cable → quer	15	Xable→X	17.259	ADJ	27	
+appliqué	appliquer	4	466	lemma		inflection	116.5	ADJ;VERB	4	
+appris	apprendre	18	774	lemma		inflection	43.0	ADJ;VERB	18	
+approfondi	approfondir	17	74	lemma		inflection	4.353	ADJ;VERB	17	
+approprié	approprier	6	42	lemma		inflection	7.0	ADJ;VERB	6	
+approvisionner	approvisionnement	1	14	er → ement	1527	X→Xment	14.0	VERB	1	
+approximatif	approximation	10	21	atif → ation	200	Xif→X	2.1	ADJ	10	
+âprement	âpre	4	20	ment → ∅	1815	Xment→X	5.0	ADV	4	
+aptitude	apte	19	67	itude → e	103	Xitude→X	3.526	NOUN	19	short_stem
+arbitrairement	arbitraire	28	205	ment → ∅	1815	Xment→X	7.321	ADV	28	
+arbitral	arbitre	4	75	tral → tre	11	Xal→X	18.75	ADJ	4	
+arbitrer	arbitrage	31	77	er → age	2018	X→Xage	2.484	VERB	31	
+archaïsme	archaïque	2	17	sme → que	323	Xisme→Xique	8.5	NOUN	2	
+archéologique	archéologie	13	30	gique → gie	362	Xique→X	2.308	ADJ	13	
+archétypal	archétype	5	83	al → e	230	Xal→X	16.6	ADJ	5	
+archétypique	archétype	20	83	ique → e	714	Xique→X	4.15	ADJ	20	
+architectural	architecture	27	112	ural → ure	29	Xal→X	4.148	ADJ	27	
+ardemment	ardent	8	140	emment → ent	45	Xment→X	17.5	ADV	8	short_stem
+argotique	argot	3	4	ique → ∅	189	Xique→X	1.333	ADJ	3	
+argumenter	argumentation	5	30	nter → ntation	56	X→Xion	6.0	VERB	5	
+aristocratique	aristocratie	33	53	ique → ie	1328	Xique→X	1.606	ADJ	33	
+arithmétiquement	arithmétique	3	46	ment → ∅	1815	Xment→X	15.333	ADV	3	
+arrivant	arriver	2	1235	ant → er	661	X→X	617.5	ADJ;NOUN;VERB	2	
+arriviste	arrivisme	4	7	iste → isme	246	Xiste→Xisme	1.75	ADJ;NOUN	4	shared_lemma_pos
+arrosé	arroser	2	23	lemma		inflection	11.5	ADJ;VERB	2	
+artificiellement	artificiel	17	167	ment → ∅	1815	Xment→X	9.824	ADV	17	
+artisanal	artisanat	24	26	l → t	60	Xal→Xat	1.083	ADJ	24	
+artistiquement	artistique	1	117	ment → ∅	1815	Xment→X	117.0	ADV	1	
+ascétique	ascèse	51	151	étique → èse	53	Xique→X	2.961	ADJ	51	short_stem
+asphalter	asphalte	4	20	er → e	260	X→X	5.0	VERB	4	
+asphyxier	asphyxie	6	15	er → e	260	X→X	2.5	VERB	6	
+aspirer	aspiration	35	107	rer → ration	213	X→Xion	3.057	VERB	35	
+assaillant	assaillir	2	17	ant → ir	26	X→X	8.5	ADJ;NOUN;VERB	2	
+asservi	asservir	20	81	lemma		inflection	4.05	ADJ;VERB	20	
+assimilable	assimilation	15	47	lable → lation	18	Xable→Xion	3.133	ADJ	15	
+assis	asseoir	13	271	lemma		inflection	20.846	ADJ;VERB	13	
+assouvir	assouvissement	2	3	ir → issement	188	X→Xment	1.5	VERB	2	
+assujetti	assujettir	2	21	lemma		inflection	10.5	ADJ;VERB	2	
+astrologique	astrologie	3	11	gique → gie	362	Xique→X	3.667	ADJ	3	
+astronomique	astronomie	9	22	mique → mie	166	Xique→X	2.444	ADJ	9	
+astucieux	astuce	42	74	ieux → e	29	Xieux→X	1.762	ADJ	42	
+athéiste	athéisme	3	37	iste → isme	246	Xiste→Xisme	12.333	ADJ;NOUN	3	shared_lemma_pos
+athlétique	athlète	4	6	étique → ète	10	Xique→X	1.5	ADJ	4	
+atmosphérique	atmosphère	4	313	érique → ère	28	Xique→X	78.25	ADJ	4	
+atonal	atonalité	2	3	 → ité	495	X→Xité	1.5	ADJ	2	
+atrocement	atroce	3	37	ment → ∅	1815	Xment→X	12.333	ADV	3	
+atrocité	atroce	11	37	ité → e	365	Xité→X	3.364	NOUN	11	
+attachant	attacher	1	301	lemma		inflection	301.0	ADJ;VERB	1	
+attaquable	attaquer	1	472	able → er	639	Xable→X	472.0	ADJ	1	
+attaquant	attaquer	22	472	lemma		inflection	21.455	ADJ;NOUN;VERB	22	
+atteint	atteindre	26	778	lemma		inflection	29.923	ADJ;VERB	26	
+attendrir	attendrissement	5	7	ir → issement	188	X→Xment	1.4	VERB	5	
+attentif	attention	90	257	if → ion	438	Xif→X	2.856	ADJ	90	
+atténuant	atténuer	7	53	lemma		inflection	7.571	ADJ;VERB	7	
+attirant	attirer	13	176	lemma		inflection	13.538	ADJ;VERB	13	
+attractif	attraction	1	53	if → ion	438	Xif→X	53.0	ADJ	1	
+attribuable	attribuer	2	344	able → er	639	Xable→X	172.0	ADJ	2	
+attristant	attrister	1	16	lemma		inflection	16.0	ADJ;VERB	1	
+attrouper	attroupement	2	3	per → pement	29	X→Xment	1.5	VERB	2	
+audacieux	audace	39	95	ieux → e	29	Xieux→X	2.436	ADJ	39	
+audible	audition	1	7	ble → tion	303	Xable→Xion	7.0	ADJ	1	
+augural	augure	1	8	ral → re	59	Xal→X	8.0	ADJ	1	
+augurer	augure	3	8	er → e	260	X→X	2.667	VERB	3	
+autarchique	autarchie	4	8	hique → hie	209	Xique→X	2.0		4	unknown_form;unknown_head
+autarcique	autarcie	27	101	cique → cie	10	Xique→X	3.741	ADJ	27	
+authenticité	authentique	32	194	cité → que	86	Xité→X	6.062	NOUN	32	
+authentiquement	authentique	24	194	ment → ∅	1815	Xment→X	8.083	ADV	24	
+autobiographique	autobiographie	12	24	phique → phie	170	Xique→X	2.0	ADJ	12	
+autodéterminer	autodétermination	2	4	ner → nation	96	X→Xion	2.0	VERB	2	
+autogestionnaire	autogestion	3	59	naire → ∅	85	Xaire→X	19.667	ADJ	3	
+automatiquement	automatique	56	94	ment → ∅	1815	Xment→X	1.679	ADV	56	
+automatiser	automatique	9	94	atiser → atique	20	Xiser→X	10.444	VERB	9	
+automnal	automne	1	116	nal → ne	26	Xal→X	116.0	ADJ	1	
+autonomiste	autonomie	27	676	iste → ie	279	Xiste→X	25.037	NOUN	27	shared_lemma_pos
+autoréguler	autorégulation	3	10	uler → ulation	60	X→Xion	3.333	VERB	3	
+autorisé	autoriser	3	221	lemma		inflection	73.667	ADJ;VERB	3	
+autoritaire	autorité	62	807	aire → é	73	Xaire→X	13.016	ADJ	62	
+avancé	avancer	83	286	lemma		inflection	3.446	ADJ;VERB	83	
+avantager	avantage	3	422	er → e	260	X→X	140.667	VERB	3	
+avantageux	avantage	29	422	eux → e	313	Xeux→X	14.552	ADJ	29	
+averti	avertir	30	143	lemma		inflection	4.767	ADJ;VERB	30	
+aveuglément	aveugle	32	165	ément → e	26	Xment→X	5.156	ADV	32	
+avidement	avide	2	67	ment → ∅	1815	Xment→X	33.5	ADV	2	
+avidité	avide	41	67	ité → e	365	Xité→X	1.634	NOUN	41	
+avoisiner	avoisinant	2	6	iner → inant	21	X→X	3.0	VERB	2	
+avouable	avouer	25	667	able → er	639	Xable→X	26.68	ADJ	25	
+avoué	avouer	16	667	lemma		inflection	41.688	ADJ;NOUN;VERB	16	
+axial	axe	7	114	ial → e	42	Xal→X	16.286	ADJ	7	short_stem
+axiomatique	axiome	8	28	atique → e	47	Xique→X	3.5	ADJ	8	
+bagarrer	bagarre	4	23	er → e	260	X→X	5.75	VERB	4	
+bailler	bailleur	1	7	r → ur	1533	X→Xeur	7.0	VERB	1	
+balkaniser	balkanisation	8	12	er → ation	1592	X→Xion	1.5	VERB	8	
+banalement	banal	1	162	ment → ∅	1815	Xment→X	162.0	ADV	1	
+banaliser	banal	1	162	iser → ∅	98	Xiser→X	162.0	VERB	1	
+banalité	banal	50	162	ité → ∅	489	Xité→X	3.24	NOUN	50	
+bander	bande	6	73	er → e	260	X→X	12.167	VERB	6	
+barder	barde	9	20	er → e	260	X→X	2.222	VERB	9	
+bardique	barde	3	20	ique → e	714	Xique→X	6.667		3	unknown_form
+barrer	barrage	46	68	er → age	2018	X→Xage	1.478	VERB	46	
+barricader	barricade	2	14	ader → ade	18	X→X	7.0	VERB	2	
+basique	base	1	894	ique → e	714	Xique→X	894.0	ADJ	1	short_stem
+battant	battre	15	446	ant → re	23	X→X	29.733	ADJ;NOUN;VERB	15	
+bavarder	bavardage	25	39	er → age	2018	X→Xage	1.56	VERB	25	
+béat	béatitude	8	28	 → itude	117	X→Xitude	3.5	ADJ	8	
+béer	béant	17	21	er → ant	661	X→X	1.235	VERB	17	short_stem
+besogneux	besogne	3	13	neux → ne	46	Xeux→X	4.333	ADJ	3	
+bestialité	bestial	1	13	ité → ∅	489	Xité→X	13.0	NOUN	1	
+bêtement	bête	9	174	ment → ∅	1815	Xment→X	19.333	ADV	9	
+bêtiser	bêtise	1	92	er → e	260	X→X	92.0	VERB	1	
+bibliographique	bibliographie	8	29	phique → phie	170	Xique→X	3.625	ADJ	8	
+biblique	bible	125	212	ique → e	714	Xique→X	1.696	ADJ	125	
+bifurquer	bifurcation	4	5	quer → cation	62	X→Xion	1.25	VERB	4	
+biographique	biographie	24	84	phique → phie	170	Xique→X	3.5	ADJ	24	
+biologiquement	biologique	4	84	ment → ∅	1815	Xment→X	21.0	ADV	4	
+bipolarité	bipolaire	9	15	rité → ire	104	Xité→X	1.667	NOUN	9	
+bizarrement	bizarre	12	131	ment → ∅	1815	Xment→X	10.917	ADV	12	
+bizarrerie	bizarre	32	131	rerie → re	38	Xerie→X	4.094	NOUN	32	
+blâmer	blâme	10	11	er → e	260	X→X	1.1	VERB	10	
+blessant	blesser	2	135	lemma		inflection	67.5	ADJ;VERB	2	
+blouser	blouse	1	11	er → e	260	X→X	11.0	VERB	1	
+bombarder	bombardement	21	34	er → ement	1527	X→Xment	1.619	VERB	21	
+bomber	bombe	8	463	er → e	260	X→X	57.875	VERB	8	
+bonhomique	bonhomie	4	17	mique → mie	166	Xique→X	4.25		4	unknown_form
+borné	borner	9	511	lemma		inflection	56.778	ADJ;VERB	9	
+botter	botte	14	58	er → e	260	X→X	4.143	VERB	14	
+bouclé	boucler	10	25	lemma		inflection	2.5	ADJ;VERB	10	
+boueux	boue	6	22	eux → e	313	Xeux→X	3.667	ADJ	6	short_stem
+bouillir	bouillant	1	17	ir → ant	26	X→X	17.0	VERB	1	
+bouleversé	bouleverser	21	83	lemma		inflection	3.952	ADJ;VERB	21	
+bourdonner	bourdonnement	2	6	er → ement	1527	X→Xment	3.0	VERB	2	
+bourgeoisement	bourgeois	3	1284	ment → ∅	1815	Xment→X	428.0	ADV	3	
+bourré	bourrer	1	13	lemma		inflection	13.0	ADJ;VERB	1	
+brahmanique	brahmane	11	16	ique → e	714	Xique→X	1.455	ADJ	11	
+brahmaniste	brahmanisme	1	3	niste → nisme	134	Xiste→Xisme	3.0		1	unknown_form
+brancher	branchage	10	13	er → age	2018	X→Xage	1.3	VERB	10	
+brasser	brassage	9	13	ser → sage	145	X→Xage	1.444	VERB	9	
+bravement	brave	3	76	ment → ∅	1815	Xment→X	25.333	ADV	3	
+bricoler	bricoleur	4	6	ler → leur	34	X→Xeur	1.5	VERB	4	
+brillamment	brillant	15	123	amment → ant	42	Xment→X	8.2	ADV	15	
+briller	brillant	65	123	ler → lant	95	X→X	1.892	VERB	65	
+brisé	briser	12	118	lemma		inflection	9.833	ADJ;VERB	12	
+brûlant	brûler	82	252	lemma		inflection	3.073	ADJ;VERB	82	
+brumeux	brume	8	85	eux → e	313	Xeux→X	10.625	ADJ	8	
+brusquement	brusque	91	101	ment → ∅	1815	Xment→X	1.11	ADV	91	
+brusquerie	brusque	14	101	querie → que	36	Xerie→X	7.214	NOUN	14	
+brutalement	brutal	76	304	ment → ∅	1815	Xment→X	4.0	ADV	76	
+bruyamment	bruyant	18	48	amment → ant	42	Xment→X	2.667	ADV	18	
+bureaucratique	bureaucratie	32	38	ique → ie	1328	Xique→X	1.188	ADJ	32	
+caché	cacher	10	401	lemma		inflection	40.1	ADJ;VERB	10	
+cadastral	cadastre	1	8	tral → tre	11	Xal→X	8.0	ADJ	1	
+cadencer	cadence	1	10	er → e	260	X→X	10.0	VERB	1	
+cadrer	cadre	6	590	er → e	260	X→X	98.333	VERB	6	
+caducité	caduc	1	9	cité → c	4	Xité→X	9.0	NOUN	1	
+cahoter	cahotant	2	4	er → ant	661	X→X	2.0	VERB	2	
+calculable	calculer	68	331	able → er	639	Xable→X	4.868	ADJ	68	
+calligraphier	calligraphie	2	4	hier → hie	24	X→X	2.0	VERB	2	
+calligraphique	calligraphie	2	4	phique → phie	170	Xique→X	2.0	ADJ	2	
+calmement	calme	4	93	ment → ∅	1815	Xment→X	23.25	ADV	4	
+calomnier	calomnie	15	32	er → e	260	X→X	2.133	VERB	15	
+calomnieux	calomnie	4	32	nieux → nie	10	Xeux→X	8.0	ADJ	4	
+camoufler	camouflage	14	18	ler → lage	340	X→Xage	1.286	VERB	14	
+canoniser	canon	6	147	iser → ∅	98	Xiser→X	24.5	VERB	6	
+cantonal	canton	161	1079	nal → n	21	Xal→X	6.702	ADJ	161	
+captif	capter	14	31	tif → ter	19	Xif→X	2.214	ADJ;NOUN	14	short_stem
+caractérisé	caractériser	5	288	lemma		inflection	57.6	ADJ;VERB	5	
+caresser	caresse	20	25	er → e	260	X→X	1.25	VERB	20	
+caricatural	caricature	5	79	ural → ure	29	Xal→X	15.8	ADJ	5	
+caricaturer	caricature	14	79	er → e	260	X→X	5.643	VERB	14	
+cartonner	cartonnage	3	5	ner → nage	341	X→Xage	1.667	VERB	3	
+cascader	cascade	3	10	ader → ade	18	X→X	3.333	VERB	3	
+casquer	casque	9	21	er → e	260	X→X	2.333	VERB	9	
+cassé	casser	20	82	lemma		inflection	4.1	ADJ;VERB	20	
+castrer	castration	3	17	strer → stration	10	X→Xion	5.667	VERB	3	short_stem
+cataloguer	catalogue	6	28	er → e	260	X→X	4.667	VERB	6	
+catalyser	catalyseur	3	19	r → ur	1533	X→Xeur	6.333	VERB	3	
+catastropher	catastrophe	1	399	er → e	260	X→X	399.0	VERB	1	
+catastrophique	catastrophe	65	399	ique → e	714	Xique→X	6.138	ADJ	65	
+catégorique	catégorie	9	239	ique → ie	1328	Xique→X	26.556	ADJ	9	
+cautionner	caution	3	4	ionner → ion	92	X→X	1.333	VERB	3	
+cavalièrement	cavalier	3	38	ment → ∅	1815	Xment→X	12.667	ADV	3	
+ceinturer	ceinture	3	30	er → e	260	X→X	10.0	VERB	3	
+cellulaire	cellule	1	130	aire → e	273	Xaire→X	130.0	ADJ	1	
+cendreux	cendre	1	34	reux → re	36	Xeux→X	34.0	ADJ	1	
+censorial	censeur	2	23	orial → eur	23	Xal→X	11.5	ADJ	2	
+censurer	censure	10	131	er → e	260	X→X	13.1	VERB	10	
+centraliser	centralisation
+cérémoniel	cérémonie	4	156	el → e	23	Xel→X	39.0	ADJ	4	
+cérémonieux	cérémonie	2	156	nieux → nie	10	Xeux→X	78.0	ADJ	2	
+certainement	certain	213	4578	ment → ∅	1815	Xment→X	21.493	ADV	213	
+chaleureusement	chaleureux	3	17	ment → ∅	1815	Xment→X	5.667	ADV	3	
+changeant	changer	23	1190	lemma		inflection	51.739	ADJ;VERB	23	
+chantant	chanter	2	365	lemma		inflection	182.5	ADJ;VERB	2	
+chapitral	chapitre	2	328	tral → tre	11	Xal→X	164.0	ADJ	2	
+charismatique	charisme	8	13	atique → e	47	Xique→X	1.625	ADJ	8	
+charlatanesque	charlatan	3	7	esque → ∅	56	Xesque→X	2.333	ADJ	3	
+charmer	charmant	25	66	mer → mant	15	X→X	2.64	VERB	25	
+chaste	chasteté	51	121	e → eté	66	X→Xté	2.373	ADJ	51	
+cheminer	cheminement	24	46	er → ement	1527	X→Xment	1.917	VERB	24	
+chevauchant	chevaucher	3	34	lemma		inflection	11.333	ADJ;VERB	3	
+cheviller	cheville	5	10	er → e	260	X→X	2.0	VERB	5	
+chicaner	chicane	4	16	er → e	260	X→X	4.0	VERB	4	
+chiffrer	chiffrable	17	18	rer → rable	75	X→Xable	1.059	VERB	17	
+chimérique	chimère	22	58	érique → ère	28	Xique→X	2.636	ADJ	22	
+chimiquement	chimique	3	77	ment → ∅	1815	Xment→X	25.667	ADV	3	
+chimiste	chimie	20	39	iste → ie	279	Xiste→X	1.95	NOUN	20	shared_lemma_pos
+choisi	choisir	12	1023	lemma		inflection	85.25	ADJ;VERB	12	
+chômer	chômage	5	331	er → age	2018	X→Xage	66.2	VERB	5	
+choquant	choquer	10	65	lemma		inflection	6.5	ADJ;VERB	10	
+chrétiennement	chrétien	7	2548	ment → ∅	1815	Xment→X	364.0	ADV	7	
+christianisation	christianiser	7	41	manual: Rougemont		corpus family	5.857	NOUN	7	
+christianisé	christianiser	31	41	manual: Rougemont		corpus family	1.323	ADJ;VERB	31	
+christologique	christologie	4	12	gique → gie	362	Xique→X	3.0	ADJ	4	
+chromosomique	chromosome	4	20	ique → e	714	Xique→X	5.0	ADJ	4	
+chroniquer	chronique	1	215	er → e	260	X→X	215.0	VERB	1	
+chronologiquement	chronologique	7	23	ment → ∅	1815	Xment→X	3.286	ADV	7	
+chuter	chute	1	225	er → e	260	X→X	225.0	VERB	1	
+circonstanciel	circonstance	2	287	ciel → ce	36	Xiel→X	143.5	ADJ	2	
+circuler	circulation	174	176	uler → ulation	60	X→Xion	1.011	VERB	174	
+civilisateur	civilisation	41	1652	manual: Rougemont		corpus family	40.293	ADJ	41	
+civilisé	civilisation	29	1652	manual: Rougemont		corpus family	56.966	ADJ;VERB	29	
+civiliser	civilisation	56	1652	manual: Rougemont		corpus family	29.5	VERB	56	
+civiquement	civique	9	884	ment → ∅	1815	Xment→X	98.222	ADV	9	
+clairement	clair	279	956	ment → ∅	1815	Xment→X	3.427	ADV	279	
+clandestinement	clandestin	10	74	ment → ∅	1815	Xment→X	7.4	ADV	10	
+clapoter	clapotis	3	6	ter → tis	13	X→Xis	2.0	VERB	3	
+# classer	classe	69	756	er → e	260	X→X	10.957	VERB	69	
+cléricalement	clérical	2	39	ment → ∅	1815	Xment→X	19.5	ADV	2	
+clignotant	clignoter	4	7	ant → er	661	X→X	1.75	ADJ;NOUN;VERB	4	
+climatique	climat	7	264	ique → ∅	189	Xique→X	37.714	ADJ	7	
+clinicien	clinique	2	23	icien → ique	110	Xien→X	11.5	ADJ;NOUN	2	shared_lemma_pos
+cloîtrer	cloître	1	8	er → e	260	X→X	8.0	VERB	1	
+clôturer	clôture	6	30	er → e	260	X→X	5.0	VERB	6	
+coercitif	coercition	6	8	itif → ition	23	Xif→Xion	1.333	ADJ	6	
+coexistant	coexister	1	31	lemma		inflection	31.0	ADJ;VERB	1	
+coffrer	coffre	2	5	er → e	260	X→X	2.5	VERB	2	
+collaborer	collaboration	101	130	rer → ration	213	X→Xion	1.287	VERB	101	
+collant	coller	1	40	ant → er	661	X→X	40.0	ADJ;NOUN;VERB	1	
+collecter	collection	1	84	ecter → ection	22	X→Xion	84.0	VERB	1	
+collectionner	collection	10	84	ionner → ion	92	X→X	8.4	VERB	10	
+collectivement	collectif	12	758	ment → ∅	1815	Xment→X	63.167	ADV	12	
+collégialement	collégial	2	31	ment → ∅	1815	Xment→X	15.5	ADV	2	
+collégialité	collégial	2	31	ité → ∅	489	Xité→X	15.5	NOUN	2	
+colonialiste	colonialisme	38	66	iste → isme	246	Xiste→Xisme	1.737	ADJ	38	
+colorant	colorer	6	29	ant → er	661	X→X	4.833	ADJ;NOUN;VERB	6	
+colossal	colosse	20	32	al → e	230	Xal→X	1.6	ADJ	20	
+combativité	combatif	2	27	vité → f	95	Xité→X	13.5	NOUN	2	
+combattant	combattre	58	402	ant → re	23	X→X	6.931	ADJ;NOUN;VERB	58	
+commémoratif	commémoration	2	4	atif → ation	200	Xif→X	2.0	ADJ	2	
+commensurabilité	commensurable	1	2	ilité → le	264	Xité→X	2.0	NOUN	1	
+commercer	commerce	19	322	er → e	260	X→X	16.947	VERB	19	
+commercialement	commercial	2	243	ment → ∅	1815	Xment→X	121.5	ADV	2	
+commercialiser	commercial	5	243	iser → ∅	98	Xiser→X	48.6	VERB	5	
+commodément	commode	1	55	ément → e	26	Xment→X	55.0	ADV	1	
+communautaire	communauté	351	2014	aire → é	73	Xaire→X	5.738	ADJ	351	
+communément	commun	34	1872	ément → e	26	Xment→X	55.059	ADV	34	
+communicable	communication	15	175	able → ation	297	Xable→Xion	11.667	ADJ	15	
+communiquer	communication	142	175	quer → cation	62	X→Xion	1.232	VERB	142	
+communiste	communisme
+communistes	communisme
+comparable	comparer	237	365	able → er	639	Xable→X	1.54	ADJ	237	
+comparant	comparer	4	365	ant → er	661	X→X	91.25	ADJ;NOUN;VERB	4	
+comparatif	comparer	14	365	atif → er	109	Xif→X	26.071	ADJ	14	
+comparé	comparer	10	365	lemma		inflection	36.5	ADJ;VERB	10	
+compatibilité	compatible	4	49	ilité → le	264	Xité→X	12.25	NOUN	4	
+compétitif	compétition	32	42	itif → ition	23	Xif→Xion	1.312	ADJ	32	
+complémentarité	complémentaire	34	91	rité → ire	104	Xité→X	2.676	NOUN	34	
+compliqué	compliquer	12	140	lemma		inflection	11.667	ADJ;VERB	12	
+compréhensif	compréhension	17	89	nsif → nsion	10	Xif→X	5.235	ADJ	17	
+compris	comprendre	32	1968	lemma		inflection	61.5	ADJ;VERB	32	
+compromettant	compromettre	14	149	lemma		inflection	10.643	ADJ;VERB	14	
+comptable	compter	10	738	able → er	639	Xable→X	73.8	ADJ;NOUN	10	
+compulsif	compulsion	1	3	sif → sion	81	Xif→X	3.0	ADJ	1	
+concéder	concession	22	31	éder → ession	10	X→Xion	1.409	VERB	22	
+conceptuel	concept	15	338	uel → ∅	11	Xuel→X	22.533	ADJ	15	
+concernant	concerner	78	213	lemma		inflection	2.731	ADP;VERB	78	
+concluant	conclure	15	461	lemma		inflection	30.733	ADJ;VERB	15	
+conclusif	conclusion	3	618	sif → sion	81	Xif→X	206.0	ADJ	3	
+concrètement	concret	77	1239	ment → ∅	1815	Xment→X	16.091	ADV	77	
+conçu	concevoir	10	821	lemma		inflection	82.1	ADJ;VERB	10	
+concurremment	concurrent	1	23	emment → ent	45	Xment→X	23.0	ADV	1	
+concurrencer	concurrence	3	99	er → e	260	X→X	33.0	VERB	3	
+concurrentiel	concurrence	6	99	tiel → ce	56	Xiel→X	16.5	ADJ	6	
+conditionner	condition	161	1622	ionner → ion	92	X→X	10.075	VERB	161	
+confédéral	confédération	49	464	manual: Rougemont		corpus family	9.469	ADJ	49	
+confédératif	confédération	2	464	atif → ation	200	Xif→X	232.0	ADJ	2	
+confédéré	confédération	82	464	manual: Rougemont		corpus family	5.659	ADJ;NOUN;VERB	82	
+confédérer	confédération	26	464	rer → ration	213	X→Xion	17.846	VERB	26	
+confesser	confession	97	224	sser → ssion	17	X→Xion	2.309	VERB	97	
+confessionnel	confession	47	224	ionnel → ion	202	Xel→X	4.766	ADJ	47	
+# confidentiel	confidence	11	36	tiel → ce	56	Xiel→X	3.273	ADJ	11	
+configurer	configuration	13	16	rer → ration	213	X→Xion	1.231	VERB	13	
+confirmé	confirmer	4	238	lemma		inflection	59.5	ADJ;VERB	4	
+confondu	confondre	12	584	lemma		inflection	48.667	ADJ;VERB	12	
+conformément	conforme	17	245	ément → e	26	Xment→X	14.412	ADV	17	
+conformiste	conformisme	71	155	iste → isme	246	Xiste→Xisme	2.183	ADJ;NOUN	71	shared_lemma_pos
+conformité	conforme	33	245	rmité → rme	10	Xité→X	7.424	NOUN	33	
+confortablement	confortable	1	36	ment → ∅	1815	Xment→X	36.0	ADV	1	
+conforter	confortable	3	36	ter → table	103	X→Xable	12.0	VERB	3	
+confusément	confus	8	82	ément → e	26	Xment→X	10.25	ADV	8	
+congénialité	congénial	1	4	ité → ∅	489	Xité→X	4.0		1	unknown_form;unknown_head
+congénitalement	congénital	2	43	ment → ∅	1815	Xment→X	21.5	ADV	2	
+conjectural	conjecture	4	17	ural → ure	29	Xal→X	4.25	ADJ	4	
+conjecturer	conjecture	2	17	er → e	260	X→X	8.5	VERB	2	
+conjointement	conjoint	33	47	ment → ∅	1815	Xment→X	1.424	ADV	33	
+conjoncturel	conjoncture	15	82	el → e	23	Xel→X	5.467	ADJ	15	
+conquérant	conquérir	71	298	ant → ir	26	X→X	4.197	ADJ;NOUN;VERB	71	
+conquis	conquérir	23	298	lemma		inflection	12.957	ADJ;VERB	23	
+consacré	consacrer	8	433	lemma		inflection	54.125	ADJ;VERB	8	
+consciemment	conscient	82	413	emment → ent	45	Xment→X	5.037	ADV	82	
+consciencieusement	consciencieux	8	16	ment → ∅	1815	Xment→X	2.0	ADV	8	
+conséquemment	conséquent	6	18	emment → ent	45	Xment→X	3.0	ADV	6	
+considérant	considérer	8	1173	lemma		inflection	146.625	NOUN;VERB	8	
+consistant	consister	11	785	lemma		inflection	71.364	ADJ;VERB	11	
+consolant	consoler	15	45	ant → er	661	X→X	3.0	ADJ;NOUN;VERB	15	
+consommer	consommation	96	190	er → ation	1592	X→Xion	1.979	VERB	96	
+conspirer	conspiration	5	8	rer → ration	213	X→Xion	1.6	VERB	5	
+consterner	consternant	13	15	ner → nant	79	X→X	1.154	VERB	13	
+constituant	constituer	58	1053	lemma		inflection	18.155	ADJ;NOUN;VERB	58	
+constitutionnel	constitution	54	532	ionnel → ion	202	Xel→X	9.852	ADJ	54	
+constructif	construction	95	379	if → ion	438	Xif→X	3.989	ADJ	95	
+constructiviste	constructivisme	1	4	iste → isme	246	Xiste→Xisme	4.0	ADJ;NOUN	1	shared_lemma_pos
+consulaire	consul	3	8	aire → ∅	76	Xaire→X	2.667	ADJ	3	
+conter	conte	91	115	er → e	260	X→X	1.264	VERB	91	
+continu	continuité	55	80	u → uité	14	X→Xité	1.455	ADJ	55	
+continuellement	continuel	51	56	ment → ∅	1815	Xment→X	1.098	ADV	51	
+contraignant	contraindre	45	350	lemma		inflection	7.778	ADJ;VERB	45	
+contraint	contraindre	78	350	lemma		inflection	4.487	ADJ;VERB	78	
+contrairement	contraire	16	859	ment → ∅	1815	Xment→X	53.688	ADV	16	
+contraster	contraste	69	155	er → e	260	X→X	2.246	VERB	69	
+contrecarré	contrecarrer	4	10	lemma		inflection	2.5	ADJ;VERB	4	
+contrer	contre	35	4256	er → e	260	X→X	121.6	VERB	35	
+contrôler	contrôle	156	269	er → e	260	X→X	1.724	VERB	156	
+controverser	controverse	3	33	er → e	260	X→X	11.0	VERB	3	
+convaincant	convaincre	103	399	ant → re	23	X→X	3.874	ADJ	103	
+convenable	convenir	33	435	able → ir	11	Xable→X	13.182	ADJ	33	
+convenu	convenir	12	435	lemma		inflection	36.25	ADJ;VERB	12	
+convertible	convertibilité	1	2	le → ilité	264	X→Xité	2.0	ADJ	1	
+convivial	convive	3	9	ial → e	42	Xal→X	3.0	ADJ	3	
+convulser	convulsif	1	8	ser → sif	19	X→Xif	8.0	VERB	1	
+convulsion	convulsif	2	8	ion → if	434	Xion→Xif	4.0	NOUN	2	
+coopératif	coopération	29	205	atif → ation	200	Xif→X	7.069	ADJ	29	
+coopérer	coopération	63	205	rer → ration	213	X→Xion	3.254	VERB	63	
+coordonné	coordonner	4	35	lemma		inflection	8.75	ADJ;VERB	4	
+copieusement	copieux	2	7	ment → ∅	1815	Xment→X	3.5	ADV	2	
+coranique	coran	4	11	ique → ∅	189	Xique→X	2.75	ADJ	4	
+cordialement	cordial	12	25	ment → ∅	1815	Xment→X	2.083	ADV	12	
+corporatif	corporation	12	80	atif → ation	200	Xif→X	6.667	ADJ	12	
+corpusculaire	corpuscule	4	10	aire → e	273	Xaire→X	2.5	ADJ	4	
+correctement	correct	17	67	ment → ∅	1815	Xment→X	3.941	ADV	17	
+corrélatif	corrélation	2	12	atif → ation	200	Xif→X	6.0	ADJ	2	
+corrosion	corrosif	2	7	ion → if	434	Xion→Xif	3.5	NOUN	2	
+cosmologique	cosmologie	2	11	gique → gie	362	Xique→X	5.5	ADJ	2	
+costumer	costume	7	74	er → e	260	X→X	10.571	VERB	7	
+côtier	côte	6	82	ier → e	435	Xier→X	13.667	ADJ	6	short_stem
+cotiser	cotisation	9	11	tiser → tisation	90	X→Xion	1.222	VERB	9	short_stem
+cotonneux	coton	4	8	neux → ∅	30	Xeux→X	2.0	ADJ	4	
+coulant	couler	2	86	lemma		inflection	43.0	ADJ;VERB	2	
+coupant	couper	3	276	pant → per	12	X→X	92.0	ADJ;NOUN;VERB	3	short_stem
+courageusement	courageux	14	64	ment → ∅	1815	Xment→X	4.571	ADV	14	
+couramment	courant	59	685	amment → ant	42	Xment→X	11.61	ADV	59	
+courber	courbe	17	63	er → e	260	X→X	3.706	VERB	17	
+couronné	couronner	2	70	lemma		inflection	35.0	ADJ;VERB	2	
+courtoisie	courtois	82	615	sie → s	3	Xie→X	7.5	NOUN	82	
+coûteusement	coûteux	1	64	ment → ∅	1815	Xment→X	64.0	ADV	1	
+coutumier	coutume	39	682	mier → me	10	Xier→X	17.487	ADJ	39	
+couvrant	couvrir	5	260	ant → ir	26	X→X	52.0	ADJ;NOUN;VERB	5	
+craintivement	craintif	1	32	ment → ∅	1815	Xment→X	32.0	ADV	1	
+cravacher	cravache	2	9	er → e	260	X→X	4.5	VERB	2	
+cravater	cravate	1	17	er → e	260	X→X	17.0	VERB	1	
+créatif	créer	3	2461	atif → er	109	Xif→X	820.333	ADJ;NOUN	3	short_stem
+crédible	crédibilité	3	9	le → ilité	264	X→Xité	3.0	ADJ	3	
+crépusculaire	crépuscule	10	67	aire → e	273	Xaire→X	6.7	ADJ	10	
+criminellement	criminel	1	132	ment → ∅	1815	Xment→X	132.0	ADV	1	
+cristalliser	cristallisation	16	21	er → ation	1592	X→Xion	1.312	VERB	16	
+critiquer	critique	195	1136	er → e	260	X→X	5.826	VERB	195	
+croquant	croquer	3	10	uant → uer	20	X→X	3.333	ADJ;NOUN;VERB	3	
+cruellement	cruel	24	141	ment → ∅	1815	Xment→X	5.875	ADV	24	
+crûment	cru	9	28	ûment → u	11	Xment→X	3.111	ADV	9	short_stem
+cubiste	cubisme	7	12	iste → isme	246	Xiste→Xisme	1.714	ADJ;NOUN	7	shared_lemma_pos;short_stem
+cuirasser	cuirasse	1	6	er → e	260	X→X	6.0	VERB	1	
+cuit	cuire	1	17	lemma		inflection	17.0	ADJ;VERB	1	
+culotter	culotte	2	4	er → e	260	X→X	2.0	VERB	2	
+culpabiliser	culpabilité	1	81	iliser → ilité	29	Xiser→Xité	81.0	VERB	1	
+cultivable	cultiver	5	312	able → er	639	Xable→X	62.4	ADJ	5	
+cultivé	cultiver	17	312	lemma		inflection	18.353	ADJ;VERB	17	
+cultural	culture	2	4339	ural → ure	29	Xal→X	2169.5	ADJ	2	
+culturel	culture	1529	4339	el → e	23	Xel→X	2.838	ADJ	1529	
+cumulatif	cumuler	1	2	atif → er	109	Xif→X	2.0	ADJ	1	
+curieusement	curieux	119	399	ment → ∅	1815	Xment→X	3.353	ADV	119	
+cybernéticien	cybernétique	1	13	icien → ique	110	Xien→X	13.0	NOUN	1	shared_lemma_pos
+cyclique	cycle	28	99	ique → e	714	Xique→X	3.536	ADJ	28	
+cyniquement	cynique	23	120	ment → ∅	1815	Xment→X	5.217	ADV	23	
+dangereux	danger	465	729	reux → r	11	Xeux→X	1.568	ADJ	465	
+danser	danse	53	131	er → e	260	X→X	2.472	VERB	53	
+dater	date	211	309	er → e	260	X→X	1.464	VERB	211	short_stem
+débaucher	débauche	5	23	er → e	260	X→X	4.6	VERB	5	
+débiliter	débilitant	2	7	er → ant	661	X→X	3.5	VERB	2	
+déboiser	déboisement	1	2	er → ement	1527	X→Xment	2.0	VERB	1	
+débordant	déborder	11	126	lemma		inflection	11.455	ADJ;VERB	11	
+débutant	débuter	28	45	ant → er	661	X→X	1.607	ADJ;NOUN;VERB	28	
+décemment	décent	3	35	emment → ent	45	Xment→X	11.667	ADV	3	short_stem
+décentraliser	décentralisation	33	55	er → ation	1592	X→Xion	1.667	VERB	33	
+décentrer	décentration	1	2	rer → ration	213	X→Xion	2.0	VERB	1	
+décevant	décevoir	42	81	lemma		inflection	1.929	ADJ;VERB	42	
+décharger	décharge	15	18	er → e	260	X→X	1.2	VERB	15	
+déchiffrable	déchiffrer	1	42	able → er	639	Xable→X	42.0	ADJ	1	
+déchirant	déchirer	41	122	lemma		inflection	2.976	ADJ;VERB	41	
+déchiré	déchirer	5	122	lemma		inflection	24.4	ADJ;VERB	5	
+déchristianiser	déchristianisation	1	4	er → ation	1592	X→Xion	4.0	VERB	1	
+décidé	décider	4	802	lemma		inflection	200.5	ADJ;VERB	4	
+décisif	décision	641	694	sif → sion	81	Xif→X	1.083	ADJ	641	
+décisionnel	décision	17	694	ionnel → ion	202	Xel→X	40.824	ADJ	17	
+déclarant	déclarer	1	1079	ant → er	661	X→X	1079.0	ADJ;NOUN;VERB	1	
+décoloniser	décolonisation	14	33	er → ation	1592	X→Xion	2.357	VERB	14	
+décomposer	décomposition	22	30	ser → sition	22	X→Xion	1.364	VERB	22	
+décoratif	décoration	17	19	atif → ation	200	Xif→X	1.118	ADJ	17	
+décourageant	décourager	8	63	lemma		inflection	7.875	ADJ;VERB	8	
+décousus	découdre	3	6	lemma		inflection	2.0	ADJ;VERB	3	
+décroissement	décroissant	1	16	ement → ant	394	Xment→X	16.0	NOUN	1	
+déçu	décevoir	24	81	lemma		inflection	3.375	ADJ;VERB	24	
+dédaigneusement	dédaigneux	3	4	ment → ∅	1815	Xment→X	1.333	ADV	3	
+dédicacer	dédicace	4	18	er → e	260	X→X	4.5	VERB	4	
+dédommager	dédommagement	4	6	er → ement	1527	X→Xment	1.5	VERB	4	
+dédoubler	dédoublement	3	5	er → ement	1527	X→Xment	1.667	VERB	3	
+défaillir	défaillant	9	15	ir → ant	26	X→X	1.667	VERB	9	
+défait	défaire	10	98	lemma		inflection	9.8	ADJ;VERB	10	
+défaitiste	défaitisme	17	45	iste → isme	246	Xiste→Xisme	2.647	ADJ;NOUN	17	shared_lemma_pos
+défendu	défendre	9	1030	lemma		inflection	114.444	ADJ;VERB	9	
+déficitaire	déficit	5	30	aire → ∅	76	Xaire→X	6.0	ADJ	5	
+défini	définir	155	1784	lemma		inflection	11.51	ADJ;VERB	155	
+définissable	définir	14	1784	ssable → r	31	Xable→X	127.429	ADJ	14	
+définissant	définir	6	1784	lemma		inflection	297.333	ADJ;VERB	6	
+définitivement	définitif	51	142	ment → ∅	1815	Xment→X	2.784	ADV	51	
+déformable	déformation	1	20	mable → mation	12	Xable→Xion	20.0	ADJ	1	
+dégrader	dégradation	86	137	der → dation	39	X→Xion	1.593	VERB	86	
+délectable	délectation	5	9	table → tation	51	Xable→Xion	1.8	ADJ	5	
+délecter	délectation	3	9	ter → tation	204	X→Xion	3.0	VERB	3	
+délibératif	délibération	2	17	atif → ation	200	Xif→X	8.5	ADJ	2	
+délibérément	délibéré	47	49	ment → ∅	1815	Xment→X	1.043	ADV	47	
+délicatement	délicat	1	115	ment → ∅	1815	Xment→X	115.0	ADV	1	
+délicieusement	délicieux	8	70	ment → ∅	1815	Xment→X	8.75	ADV	8	
+délirer	délirant	49	59	er → ant	661	X→X	1.204	VERB	49	
+démarcher	démarche	2	145	er → e	260	X→X	72.5	VERB	2	
+démarquer	démarcation	1	2	quer → cation	62	X→Xion	2.0	VERB	1	
+démembrer	démembrement	3	6	er → ement	1527	X→Xment	2.0	VERB	3	
+démentiel	démence	9	42	tiel → ce	56	Xiel→X	4.667	ADJ	9	
+démesurément	démesuré	6	121	ment → ∅	1815	Xment→X	20.167	ADV	6	
+démettre	démission	1	182	ettre → ission	12	X→Xion	182.0	VERB	1	short_stem
+démissionner	démission	36	182	ionner → ion	92	X→X	5.056	VERB	36	
+démocratique	démocratie	350	860	ique → ie	1328	Xique→X	2.457	ADJ	350	
+démocratiser	démocratisation	13	16	tiser → tisation	90	X→Xion	1.231	VERB	13	
+démocratisme	démocratie	3	860	manual: Rougemont		corpus family	286.667	NOUN	3	
+démonique	démon	3	218	ique → ∅	189	Xique→X	72.667	ADJ	3	
+démonstratif	démonstration	6	110	atif → ation	200	Xif→X	18.333	ADJ	6	
+démontable	démonter	1	5	able → er	639	Xable→X	5.0	ADJ	1	
+démontrable	démontrer	13	431	able → er	639	Xable→X	33.154	ADJ	13	
+dense	densité	80	115	se → sité	62	X→Xité	1.438	ADJ	80	short_stem
+dénué	dénuer	1	63	lemma		inflection	63.0	ADJ;VERB	1	
+départemental	département	4	143	ental → ent	22	Xal→X	35.75	ADJ	4	
+départir	département	10	143	ir → ement	14	X→Xment	14.3	VERB	10	
+dépayser	dépaysement	10	17	er → ement	1527	X→Xment	1.7	VERB	10	
+dépêcher	dépêche	9	30	er → e	260	X→X	3.333	VERB	9	
+dépendant	dépendre	21	819	lemma		inflection	39.0	ADJ;VERB	21	
+dépenser	dépense	46	111	er → e	260	X→X	2.413	VERB	46	
+déplorable	déplorer	34	117	able → er	639	Xable→X	3.441	ADJ	34	
+déployé	déployer	1	80	lemma		inflection	80.0	ADJ;VERB	1	
+déporter	déportation	9	15	ter → tation	204	X→Xion	1.667	VERB	9	
+dépraver	dépravation	2	4	ver → vation	33	X→Xion	2.0	VERB	2	
+dépréciatif	dépréciation	10	13	atif → ation	200	Xif→X	1.3	ADJ	10	
+déprécier	dépréciation	11	13	er → ation	1592	X→Xion	1.182	VERB	11	
+déprimant	déprimer	31	89	lemma		inflection	2.871	ADJ;VERB	31	
+déraisonner	déraisonnable	4	12	er → able	639	X→Xable	3.0	VERB	4	
+dérangé	déranger	1	39	lemma		inflection	39.0	ADJ;VERB	1	
+dérisoirement	dérisoire	5	44	ment → ∅	1815	Xment→X	8.8	ADV	5	
+dérivé	dériver	3	119	lemma		inflection	39.667	ADJ;VERB	3	
+dernièrement	dernier	6	2950	ment → ∅	1815	Xment→X	491.667	ADV	6	
+déroger	dérogation	6	9	ger → gation	23	X→Xion	1.5	VERB	6	
+dérouter	déroutant	3	4	er → ant	661	X→X	1.333	VERB	3	
+désaffecter	désaffection	10	11	ecter → ection	22	X→Xion	1.1	VERB	10	
+désagréger	désagrégation	6	10	ger → gation	23	X→Xion	1.667	VERB	6	
+désastreux	désastre	32	152	reux → re	36	Xeux→X	4.75	ADJ	32	
+désavantager	désavantage	1	9	er → e	260	X→X	9.0	VERB	1	
+descendant	descendre	85	353	ant → re	23	X→X	4.153	ADJ;NOUN;VERB	85	
+déséquilibrer	déséquilibre	6	59	er → e	260	X→X	9.833	VERB	6	
+désespérant	désespérer	13	155	lemma		inflection	11.923	ADJ;VERB	13	
+désespérément	désespéré	20	117	ment → ∅	1815	Xment→X	5.85	ADV	20	
+désigné	désigner	1	664	lemma		inflection	664.0	ADJ;VERB	1	
+désincarner	désincarnation	5	6	ner → nation	96	X→Xion	1.2	VERB	5	
+désintégrer	désintégration	17	30	rer → ration	213	X→Xion	1.765	VERB	17	
+désintéressé	désintéresser	26	84	lemma		inflection	3.231	ADJ;VERB	26	
+désirable	désirer	78	405	able → er	639	Xable→X	5.192	ADJ	78	
+désiré	désirer	41	405	lemma		inflection	9.878	ADJ;VERB	41	
+désireux	désir	19	1416	reux → r	11	Xeux→X	74.526	ADJ	19	
+désister	désistement	1	3	er → ement	1527	X→Xment	3.0	VERB	1	
+désobliger	désobligeant	2	17	r → ant	23	X→X	8.5	VERB	2	
+despotique	despotisme	20	44	ique → isme	304	Xique→Xisme	2.2	ADJ	20	
+déstaliniser	déstalinisation	2	4	er → ation	1592	X→Xion	2.0	VERB	2	
+destiné	destiner	4	289	lemma		inflection	72.25	ADJ;VERB	4	
+destructif	destruction	14	235	if → ion	438	Xif→X	16.786	ADJ	14	
+détachable	détacher	4	226	able → er	639	Xable→X	56.5	ADJ	4	
+détaillant	détailler	1	70	lemma		inflection	70.0	ADJ;NOUN;VERB	1	
+détaillé	détailler	7	70	lemma		inflection	10.0	ADJ;VERB	7	
+détendu	détendre	5	49	lemma		inflection	9.8	ADJ;VERB	5	
+détériorer	détérioration	4	5	rer → ration	213	X→Xion	1.25	VERB	4	
+déterminant	déterminer	35	523	ant → er	661	X→X	14.943	ADJ;NOUN;VERB	35	
+déterminé	déterminer	63	523	lemma		inflection	8.302	ADJ;VERB	63	
+déterministe	déterminisme	27	78	niste → nisme	134	Xiste→Xisme	2.889	ADJ	27	
+détestable	détester	1	128	able → er	639	Xable→X	128.0	ADJ	1	
+détoner	détonation	2	9	ner → nation	96	X→Xion	4.5	VERB	2	
+dévaluer	dévaluation	4	11	uer → uation	22	X→Xion	2.75	VERB	4	
+dévier	déviation	31	135	er → ation	1592	X→Xion	4.355	VERB	31	
+dévitaliser	dévitalisation	1	2	er → ation	1592	X→Xion	2.0	VERB	1	
+dévorant	dévorer	17	38	lemma		inflection	2.235	ADJ;VERB	17	
+dévouer	dévouement	20	21	uer → uement	62	X→Xment	1.05	VERB	20	
+diaboliquement	diabolique	11	117	ment → ∅	1815	Xment→X	10.636	ADV	11	
+dialecticien	dialectique	16	681	icien → ique	110	Xien→X	42.562	ADJ;NOUN	16	shared_lemma_pos
+dialectiquement	dialectique	9	681	ment → ∅	1815	Xment→X	75.667	ADV	9	
+dialoguer	dialogue	43	530	er → e	260	X→X	12.326	VERB	43	
+dictatorial	dictateur	58	236	orial → eur	23	Xal→X	4.069	ADJ	58	
+différemment	différent	39	1194	emment → ent	45	Xment→X	30.615	ADV	39	
+difficilement	difficile	62	553	ment → ∅	1815	Xment→X	8.919	ADV	62	
+difformité	difforme	2	3	rmité → rme	10	Xité→X	1.5	NOUN	2	
+diffuser	diffusion	74	110	ser → sion	62	X→Xion	1.486	VERB	74	
+dignement	digne	5	332	ment → ∅	1815	Xment→X	66.4	ADV	5	
+dignité	digne	253	332	ité → e	365	Xité→X	1.312	NOUN	253	
+dilater	dilatation	4	5	ter → tation	204	X→Xion	1.25	VERB	4	
+dimensionner	dimension	1	663	ionner → ion	92	X→X	663.0	VERB	1	
+diplômer	diplôme	1	29	er → e	260	X→X	29.0	VERB	1	
+directement	direct	154	349	ment → ∅	1815	Xment→X	2.266	ADV	154	
+dirigeable	diriger	1	355	able → r	26	Xable→X	355.0	ADJ;NOUN	1	
+dirigeant	diriger	141	355	ant → r	23	X→X	2.518	ADJ;NOUN;VERB	141	
+discernable	discerner	6	36	able → er	639	Xable→X	6.0	ADJ	6	
+disciplinaire	discipline	7	473	aire → e	273	Xaire→X	67.571	ADJ	7	
+discipliner	discipline	53	473	er → e	260	X→X	8.925	VERB	53	
+discontinuité	discontinu	10	12	uité → u	14	Xité→X	1.2	NOUN	10	
+discorder	discorde	7	31	er → e	260	X→X	4.429	VERB	7	
+discrètement	discret	13	58	ment → ∅	1815	Xment→X	4.462	ADV	13	
+discrétionnaire	discrétion	3	25	naire → ∅	85	Xaire→X	8.333	ADJ	3	
+discutable	discuter	47	478	able → er	639	Xable→X	10.17	ADJ	47	
+dispendieusement	dispendieux	4	7	ment → ∅	1815	Xment→X	1.75	ADV	4	
+disponibilité	disponible	12	44	ilité → le	264	Xité→X	3.667	NOUN	12	
+disposé	disposer	1	447	lemma		inflection	447.0	ADJ;VERB	1	
+disproportionner	disproportion	7	10	ionner → ion	92	X→X	1.429	VERB	7	
+dissociatif	dissociation	1	64	atif → ation	200	Xif→X	64.0	ADJ	1	
+dissoner	dissonant	2	10	ner → nant	79	X→X	5.0	VERB	2	
+dissous	dissoudre	6	130	lemma		inflection	21.667	ADJ;VERB	6	
+dissuasif	dissuasion	3	8	sif → sion	81	Xif→X	2.667	ADJ	3	
+dissymétrique	dissymétrie	2	3	ique → ie	1328	Xique→X	1.5	ADJ	2	
+distancer	distance	5	240	er → e	260	X→X	48.0	VERB	5	
+distinctement	distinct	3	320	ment → ∅	1815	Xment→X	106.667	ADV	3	
+distinctif	distinction	28	323	if → ion	438	Xif→X	11.536	ADJ	28	
+distingué	distinguer	21	1027	lemma		inflection	48.905	ADJ;VERB	21	
+distraire	distraction	27	43	ire → ction	28	X→Xion	1.593	VERB	27	
+distraitement	distrait	10	13	ment → ∅	1815	Xment→X	1.3	ADV	10	
+distributif	distribuer	1	116	utif → uer	12	Xif→X	116.0	ADJ;NOUN	1	
+divaguer	divagation	9	17	uer → ation	18	X→Xion	1.889	VERB	9	
+diversement	divers	41	988	ment → ∅	1815	Xment→X	24.098	ADV	41	
+diversité	divers	918	988	ité → ∅	489	Xité→X	1.076	NOUN	918	
+divertir	divertissement	11	24	ir → issement	188	X→Xment	2.182	VERB	11	
+divinement	divin	1	619	ment → ∅	1815	Xment→X	619.0	ADV	1	
+diviser	division	412	421	ser → sion	62	X→Xion	1.022	VERB	412	
+divorcer	divorce	34	133	er → e	260	X→X	3.912	VERB	34	
+docilement	docile	3	14	ment → ∅	1815	Xment→X	4.667	ADV	3	
+doctrinal	doctrine	111	1538	nal → ne	26	Xal→X	13.856	ADJ	111	
+documenter	documentation	14	46	nter → ntation	56	X→Xion	3.286	VERB	14	
+dogmatique	dogme	113	391	atique → e	47	Xique→X	3.46	ADJ	113	
+domestiquer	domestique	20	54	er → e	260	X→X	2.7	VERB	20	
+dominant	dominer	77	880	lemma		inflection	11.429	ADJ;NOUN;VERB	77	
+dominante	dominer	9	880	ante → er	564	X→X	97.778	ADJ;NOUN	9	
+donné	donner	1	4409	lemma		inflection	4409.0	ADJ;VERB	1	
+doper	dopage	2	3	er → age	2018	X→Xage	1.5	VERB	2	short_stem
+dormant	dormir	8	207	lemma		inflection	25.875	ADJ;VERB	8	
+doser	dosage	10	31	ser → sage	145	X→Xage	3.1	VERB	10	short_stem
+douloureusement	douloureux	17	111	ment → ∅	1815	Xment→X	6.529	ADV	17	
+douteux	doute	70	443	eux → e	313	Xeux→X	6.329	ADJ	70	
+dramatiquement	dramatique	11	202	ment → ∅	1815	Xment→X	18.364	ADV	11	
+dramatiser	dramatique	11	202	atiser → atique	20	Xiser→X	18.364	VERB	11	
+dressé	dresser	1	408	lemma		inflection	408.0	ADJ;VERB	1	
+droguer	drogue	2	48	er → e	260	X→X	24.0	VERB	2	
+drôlement	drôle	2	61	ment → ∅	1815	Xment→X	30.5	ADV	2	
+druidique	druide	14	45	ique → e	714	Xique→X	3.214	ADJ	14	
+dualiste	dualisme	33	38	iste → isme	246	Xiste→Xisme	1.152	ADJ;NOUN	33	shared_lemma_pos
+dupliquer	duplication	1	4	quer → cation	62	X→Xion	4.0	VERB	1	
+durci	durcir	6	16	lemma		inflection	2.667	ADJ;VERB	6	
+dynastique	dynastie	15	39	ique → ie	1328	Xique→X	2.6	ADJ	15	
+dysfonctionnel	dysfonction	3	5	ionnel → ion	202	Xel→X	1.667	ADJ	3	
+ébaucher	ébauche	8	11	er → e	260	X→X	1.375	VERB	8	
+éblouir	éblouissant	13	30	r → ssant	71	X→X	2.308	VERB	13	
+ecclésiastiquement	ecclésiastique	2	111	ment → ∅	1815	Xment→X	55.5	ADV	2	
+échanger	échange	138	659	er → e	260	X→X	4.775	VERB	138	
+échappé	échapper	1	574	lemma		inflection	574.0	ADJ;VERB	1	
+éclairant	éclairer	16	247	lemma		inflection	15.438	ADJ;VERB	16	
+éclairé	éclairer	13	247	lemma		inflection	19.0	ADJ;VERB	13	
+éclipser	éclipse	8	37	er → e	260	X→X	4.625	VERB	8	
+écologiste	écologie	106	165	giste → gie	162	Xiste→X	1.557	ADJ;NOUN	106	shared_lemma_pos
+économiquement	économique	21	2016	ment → ∅	1815	Xment→X	96.0	ADV	21	
+économiser	économie	28	1023	miser → mie	17	Xiser→X	36.536	VERB	28	
+économiste	économie	201	1023	iste → ie	279	Xiste→X	5.09	NOUN	201	shared_lemma_pos
+écrasant	écraser	75	217	lemma		inflection	2.893	ADJ;VERB	75	
+écrasé	écraser	4	217	lemma		inflection	54.25	ADJ;VERB	4	
+écumer	écume	4	22	er → e	260	X→X	5.5	VERB	4	
+éditer	édition	29	315	er → ion	181	X→Xion	10.862	VERB	29	
+éducatif	éducation	102	810	atif → ation	200	Xif→X	7.941	ADJ	102	
+éducationnel	éducation	1	810	ionnel → ion	202	Xel→X	810.0	ADJ	1	
+éduquer	éducation	143	810	quer → cation	62	X→Xion	5.664	VERB	143	short_stem
+effarer	effarant	3	18	er → ant	661	X→X	6.0	VERB	3	
+efféminer	effémination	2	4	ner → nation	96	X→Xion	2.0	VERB	2	unknown_head
+efficacement	efficace	15	463	ment → ∅	1815	Xment→X	30.867	ADV	15	
+efficacité	efficace	285	463	ité → e	365	Xité→X	1.625	NOUN	285	
+effrayant	effrayer	62	112	lemma		inflection	1.806	ADJ;VERB	62	
+effrayé	effrayer	3	112	lemma		inflection	37.333	ADJ;VERB	3	
+égalé	égaler	1	49	lemma		inflection	49.0	ADJ;VERB	1	
+électif	élection	25	245	if → ion	438	Xif→X	9.8	ADJ	25	
+électoralement	électoral	1	143	ment → ∅	1815	Xment→X	143.0	ADV	1	
+électrique	électricité	79	137	que → cité	88	X→Xité	1.734	ADJ	79	
+électriser	électrisant	3	4	er → ant	661	X→X	1.333	VERB	3	
+électronicien	électronique	3	74	icien → ique	110	Xien→X	24.667	ADJ;NOUN	3	shared_lemma_pos
+éliminé	éliminer	1	195	lemma		inflection	195.0	ADJ;VERB	1	
+élitaire	élite	4	469	aire → e	273	Xaire→X	117.25	ADJ	4	
+elliptique	ellipse	2	15	tique → se	94	Xique→X	7.5	ADJ	2	
+élogieux	éloge	3	131	ieux → e	29	Xieux→X	43.667	ADJ	3	
+éloigné	éloigner	16	250	lemma		inflection	15.625	ADJ;VERB	16	
+éloquemment	éloquent	7	59	emment → ent	45	Xment→X	8.429	ADV	7	
+émanciper	émancipation	25	26	er → ation	1592	X→Xion	1.04	VERB	25	
+embarrassant	embarrasser	5	28	lemma		inflection	5.6	ADJ;VERB	5	
+embaucher	embauche	3	4	er → e	260	X→X	1.333	VERB	3	
+embouteiller	embouteillage	16	31	ller → llage	139	X→Xage	1.938	VERB	16	
+embrancher	embranchement	1	2	er → ement	1527	X→Xment	2.0	VERB	1	
+embrassé	embrasser	4	182	lemma		inflection	45.5	ADJ;VERB	4	
+émergé	émerger	7	25	lemma		inflection	3.571	ADJ;VERB	7	
+émettre	émission	35	65	ettre → ission	12	X→Xion	1.857	VERB	35	short_stem
+émietter	émiettement	2	7	er → ement	1527	X→Xment	3.5	VERB	2	
+émigrant	émigrer	9	40	ant → er	661	X→X	4.444	ADJ;NOUN;VERB	9	
+éminemment	éminent	22	34	emment → ent	45	Xment→X	1.545	ADV	22	
+émotionnel	émotion	1	189	ionnel → ion	202	Xel→X	189.0	ADJ	1	
+emphatique	emphase	13	17	tique → se	94	Xique→X	1.308	ADJ	13	
+empiéter	empiétement	4	22	er → ement	1527	X→Xment	5.5	VERB	4	
+emplâtrer	emplâtre	1	3	er → e	260	X→X	3.0	VERB	1	
+ému	émouvoir	34	114	lemma		inflection	3.353	ADJ;VERB	34	
+enchanté	enchanter	4	32	lemma		inflection	8.0	ADJ;VERB	4	
+enclaver	enclave	2	3	er → e	260	X→X	1.5	VERB	2	
+encombrant	encombrer	12	97	lemma		inflection	8.083	ADJ;VERB	12	
+encourageant	encourager	9	39	lemma		inflection	4.333	ADJ;VERB	9	
+encrer	encre	1	19	er → e	260	X→X	19.0	VERB	1	
+encyclopédique	encyclopédie	6	42	dique → die	19	Xique→X	7.0	ADJ	6	
+encyclopédiste	encyclopédie	17	42	iste → ie	279	Xiste→X	2.471	NOUN	17	shared_lemma_pos
+endormi	endormir	20	116	lemma		inflection	5.8	ADJ;VERB	20	
+énergique	énergie	61	976	gique → gie	362	Xique→X	16.0	ADJ	61	
+énervant	énerver	6	26	lemma		inflection	4.333	ADJ;VERB	6	
+enfanter	enfantement	7	12	er → ement	1527	X→Xment	1.714	VERB	7	
+engagé	engager	47	760	lemma		inflection	16.17	ADJ;NOUN;VERB	47	
+engageant	engager	4	760	lemma		inflection	190.0	ADJ;VERB	4	
+englobant	englober	14	154	lemma		inflection	11.0	ADJ;VERB	14	
+engorger	engorgement	3	6	er → ement	1527	X→Xment	2.0	VERB	3	
+engouer	engouement	1	14	uer → uement	62	X→Xment	14.0	VERB	1	
+énigmatique	énigme	35	37	atique → e	47	Xique→X	1.057	ADJ	35	
+énormément	énorme	16	334	ément → e	26	Xment→X	20.875	ADV	16	
+énormité	énorme	23	334	rmité → rme	10	Xité→X	14.522	NOUN	23	short_stem
+enquêter	enquête	16	258	er → e	260	X→X	16.125	VERB	16	
+enrichissant	enrichir	2	116	lemma		inflection	58.0	ADJ;VERB	2	
+enseigner	enseignement	285	468	er → ement	1527	X→Xment	1.642	VERB	285	
+entasser	entassement	18	21	er → ement	1527	X→Xment	1.167	VERB	18	
+entendu	entendre	22	2175	lemma		inflection	98.864	ADJ;VERB	22	
+enthousiasmer	enthousiasme	32	186	er → e	260	X→X	5.812	VERB	32	
+entièrement	entier	264	836	ment → ∅	1815	Xment→X	3.167	ADV	264	
+entraider	entraide	15	32	er → e	260	X→X	2.133	VERB	15	
+entrouvert	entrouvrir	6	18	lemma		inflection	3.0	ADJ;VERB	6	
+énumérable	énumération	3	32	rable → ration	46	Xable→Xion	10.667	ADJ	3	
+envahissant	envahir	15	187	lemma		inflection	12.467	ADJ;VERB	15	
+envier	envie	63	193	er → e	260	X→X	3.063	VERB	63	
+envieux	envie	2	193	eux → e	313	Xeux→X	96.5	ADJ	2	
+environnemental	environnement	1	180	ental → ent	22	Xal→X	180.0	ADJ	1	
+envisagé	envisager	7	248	lemma		inflection	35.429	ADJ;VERB	7	
+envisageable	envisager	1	248	able → r	26	Xable→X	248.0	ADJ	1	
+épancher	épanchement	5	6	er → ement	1527	X→Xment	1.2	VERB	5	
+épatant	épater	3	9	lemma		inflection	3.0	ADJ;VERB	3	
+épauler	épaule	2	88	er → e	260	X→X	44.0	VERB	2	
+éperdument	éperdu	9	19	ment → ∅	1815	Xment→X	2.111	ADV	9	
+épidémique	épidémie	8	29	émique → émie	27	Xique→X	3.625	ADJ	8	
+épidermique	épiderme	1	5	ique → e	714	Xique→X	5.0	ADJ	1	
+épingler	épingle	5	21	er → e	260	X→X	4.2	VERB	5	
+épisodique	épisode	10	89	ique → e	714	Xique→X	8.9	ADJ	10	
+épistémologique	épistémologie	3	12	gique → gie	362	Xique→X	4.0	ADJ	3	
+épouvantable	épouvanter	23	25	able → er	639	Xable→X	1.087	ADJ	23	
+épris	éprendre	2	33	lemma		inflection	16.5	ADJ;VERB	2	
+épuisable	épuiser	4	262	able → er	639	Xable→X	65.5	ADJ	4	
+épuisant	épuiser	34	262	lemma		inflection	7.706	ADJ;VERB	34	
+équiper	équipement	24	41	per → pement	29	X→Xment	1.708	VERB	24	
+équitablement	équitable	7	13	ment → ∅	1815	Xment→X	1.857	ADV	7	
+équivoquer	équivoque	5	202	er → e	260	X→X	40.4	VERB	5	
+érotiser	érotisation	1	4	tiser → tisation	90	X→Xion	4.0	VERB	1	short_stem
+éruptif	éruption	2	21	if → ion	438	Xif→X	10.5	ADJ	2	
+escalader	escalade	3	17	ader → ade	18	X→X	5.667	VERB	3	
+esclavagiste	esclavagisme	1	2	iste → isme	246	Xiste→Xisme	2.0	ADJ;NOUN	1	shared_lemma_pos
+espacer	espace	23	558	er → e	260	X→X	24.261	VERB	23	
+espionner	espion	2	19	ionner → ion	92	X→X	9.5	VERB	2	short_stem
+essentiellement	essentiel	327	618	ment → ∅	1815	Xment→X	1.89	ADV	327	
+esthéticien	esthétique	3	135	icien → ique	110	Xien→X	45.0	NOUN	3	shared_lemma_pos
+esthétiquement	esthétique	2	135	ment → ∅	1815	Xment→X	67.5	ADV	2	
+estimable	estimation	1	23	mable → mation	12	Xable→Xion	23.0	ADJ	1	
+étager	étage	27	232	er → e	260	X→X	8.593	VERB	27	
+étalager	étalage	3	24	er → e	260	X→X	8.0	VERB	3	
+étatique	état	193	6151	ique → ∅	189	Xique→X	31.87	ADJ	193	
+étatiste	étatisme	35	148	iste → isme	246	Xiste→Xisme	4.229	ADJ	35	
+éteint	éteindre	21	154	lemma		inflection	7.333	ADJ;VERB	21	
+étendu	étendre	70	384	lemma		inflection	5.486	ADJ;VERB	70	
+éternellement	éternel	61	703	ment → ∅	1815	Xment→X	11.525	ADV	61	
+ethniquement	ethnique	1	142	ment → ∅	1815	Xment→X	142.0	ADV	1	
+ethnographique	ethnographie	15	30	phique → phie	170	Xique→X	2.0	ADJ	15	
+ethnologique	ethnologie	1	2	gique → gie	362	Xique→X	2.0	ADJ	1	
+étoffer	étoffe	1	22	er → e	260	X→X	22.0	VERB	1	
+étoiler	étoile	6	106	er → e	260	X→X	17.667	VERB	6	
+étonné	étonner	11	421	lemma		inflection	38.273	ADJ;VERB	11	
+étouffant	étouffer	12	110	lemma		inflection	9.167	ADJ;VERB	12	
+étourdiment	étourdi	4	20	ment → ∅	1815	Xment→X	5.0	ADV	4	
+étrangement	étrange	71	378	ment → ∅	1815	Xment→X	5.324	ADV	71	
+étroitement	étroit	116	301	ment → ∅	1815	Xment→X	2.595	ADV	116	
+étroitesse	étroit	25	301	esse → ∅	31	Xesse→X	12.04	NOUN	25	
+étymologique	étymologie	46	101	gique → gie	362	Xique→X	2.196	ADJ	46	
+eugénique	eugénisme	16	25	ique → isme	304	Xique→Xisme	1.562	ADJ	16	
+européanisation	européaniser	5	21	manual: Rougemont		corpus family	4.2	NOUN	5	
+évaser	évasion	2	150	ser → sion	62	X→Xion	75.0	VERB	2	short_stem
+éventualité	éventuel	40	87	alité → el	120	Xité→X	2.175	NOUN	40	
+éventuellement	éventuel	33	87	ment → ∅	1815	Xment→X	2.636	ADV	33	
+évidemment	évident	358	513	emment → ent	45	Xment→X	1.433	ADV	358	
+évitable	éviter	3	386	able → er	639	Xable→X	128.667	ADJ	3	
+évoluer	évolution	54	786	uer → ution	23	X→Xion	14.556	VERB	54	
+évolutif	évolution	10	786	utif → ution	21	Xif→X	78.6	ADJ	10	
+exactitude	exact	57	392	itude → ∅	117	Xitude→X	6.877	NOUN	57	
+exagéré	exagérer	16	164	lemma		inflection	10.25	ADJ;VERB	16	
+excellemment	excellent	2	176	emment → ent	45	Xment→X	88.0	ADV	2	
+excepter	exception	16	246	pter → ption	13	X→Xion	15.375	VERB	16	
+exceptionnel	exception	131	246	ionnel → ion	202	Xel→X	1.878	ADJ	131	
+excessivement	excessif	10	153	ment → ∅	1815	Xment→X	15.3	ADV	10	
+excitant	exciter	43	185	ant → er	661	X→X	4.302	ADJ;NOUN;VERB	43	
+exclamer	exclamation	10	11	er → ation	1592	X→Xion	1.1	VERB	10	
+exclusivement	exclusif	60	126	ment → ∅	1815	Xment→X	2.1	ADV	60	
+excusable	excuser	6	159	able → er	639	Xable→X	26.5	ADJ	6	
+exécrer	exécration	3	13	rer → ration	213	X→Xion	4.333	VERB	3	
+exégétique	exégèse	4	13	étique → èse	53	Xique→X	3.25	ADJ	4	
+exemplairement	exemplaire	9	261	ment → ∅	1815	Xment→X	29.0	ADV	9	
+exigeant	exiger	62	798	lemma		inflection	12.871	ADJ;VERB	62	
+existant	exister	200	1903	stant → ster	12	X→X	9.515	ADJ;NOUN;VERB	200	short_stem
+existentialiste	existentialisme	27	32	iste → isme	246	Xiste→Xisme	1.185	NOUN	27	shared_lemma_pos
+existentiel	existence	88	1253	tiel → ce	56	Xiel→X	14.239	ADJ	88	
+expansif	expansion	5	227	nsif → nsion	10	Xif→X	45.4	ADJ	5	
+expédier	expédition	16	28	er → tion	26	X→Xion	1.75	VERB	16	
+expérimentalement	expérimental	4	22	ment → ∅	1815	Xment→X	5.5	ADV	4	
+explicable	expliquer	19	1286	cable → quer	15	Xable→X	67.684	ADJ	19	
+explicatif	explication	6	189	atif → ation	200	Xif→X	31.5	ADJ	6	
+explicitement	explicite	4	7	ment → ∅	1815	Xment→X	1.75	ADV	4	
+exploitant	exploiter	5	161	ant → er	661	X→X	32.2	ADJ;NOUN;VERB	5	
+exploser	explosion	23	198	ser → sion	62	X→Xion	8.609	VERB	23	
+exposable	exposer	1	260	able → er	639	Xable→X	260.0		1	unknown_form
+exposant	exposer	3	260	lemma		inflection	86.667	NOUN;VERB	3	
+expressif	expression	5	1024	sif → sion	81	Xif→X	204.8	ADJ	5	
+exprimer	expression	1000	1024	imer → ession	11	X→Xion	1.024	VERB	1000	
+exproprier	expropriation	4	8	er → ation	1592	X→Xion	2.0	VERB	4	
+exquisement	exquis	3	32	ment → ∅	1815	Xment→X	10.667	ADV	3	
+extensif	extension	7	119	nsif → nsion	10	Xif→X	17.0	ADJ	7	
+extérieurement	extérieur	8	633	ment → ∅	1815	Xment→X	79.125	ADV	8	
+extraordinairement	extraordinaire	7	133	ment → ∅	1815	Xment→X	19.0	ADV	7	
+extrapoler	extrapolation	1	11	ler → lation	124	X→Xion	11.0	VERB	1	
+extrêmement	extrême	114	509	ment → ∅	1815	Xment→X	4.465	ADV	114	
+fabuler	fabulation	1	8	uler → ulation	60	X→Xion	8.0	VERB	1	short_stem
+fâcheusement	fâcheux	5	23	ment → ∅	1815	Xment→X	4.6	ADV	5	
+facilement	facile	261	633	ment → ∅	1815	Xment→X	2.425	ADV	261	
+facticité	factice	1	16	ité → e	365	Xité→X	16.0	NOUN	1	
+factualité	factuel	1	6	alité → el	120	Xité→X	6.0	NOUN	1	
+faiblement	faible	21	347	ment → ∅	1815	Xment→X	16.524	ADV	21	
+faiblesse	faible	310	347	lesse → le	7	Xesse→X	1.119	NOUN	310	
+familièrement	familier	10	112	ment → ∅	1815	Xment→X	11.2	ADV	10	
+fanatiquement	fanatique	9	71	ment → ∅	1815	Xment→X	7.889	ADV	9	
+fantaisiste	fantaisie	28	119	iste → ie	279	Xiste→X	4.25	ADJ;NOUN	28	shared_lemma_pos
+fantasmagorique	fantasmagorie	1	13	ique → ie	1328	Xique→X	13.0	ADJ	1	
+fantasmatique	fantasme	1	24	atique → e	47	Xique→X	24.0	ADJ	1	
+farouchement	farouche	16	50	ment → ∅	1815	Xment→X	3.125	ADV	16	
+fascismes	fascisme
+fasciste	fascisme
+fascistes	fascisme
+fastidieusement	fastidieux	2	10	ment → ∅	1815	Xment→X	5.0	ADV	2	
+fatalisme	fatal	28	460	isme → ∅	201	Xisme→X	16.429	NOUN	28	
+fatiguer	fatigue	89	147	er → e	260	X→X	1.652	VERB	89	
+fauter	fauteur	1	56	uter → uteur	17	X→Xeur	56.0	VERB	1	short_stem
+fécondité	fécond	60	335	ité → ∅	489	Xité→X	5.583	NOUN	60	
+fédéralisation	fédéraliser	7	14	manual: Rougemont		corpus family	2.0	NOUN	7	
+fédératif	fédération	171	1331	atif → ation	200	Xif→X	7.784	ADJ	171	
+fédérer	fédération	405	1331	manual: Rougemont		corpus family	3.286	VERB	405	
+fédéraliste	fédéralisme
+fédéralistes	fédéralisme
+féerique	féerie	4	7	ique → ie	1328	Xique→X	1.75	ADJ	4	
+feint	feindre	14	110	lemma		inflection	7.857	ADJ;VERB	14	
+fenêtrer	fenêtre	4	206	er → e	260	X→X	51.5	VERB	4	
+fermé	fermer	37	346	lemma		inflection	9.351	ADJ;VERB	37	
+férocement	féroce	4	35	ment → ∅	1815	Xment→X	8.75	ADV	4	
+fertilité	fertile	16	34	ilité → ile	36	Xité→X	2.125	NOUN	16	
+fétichiste	fétichisme	4	8	iste → isme	246	Xiste→Xisme	2.0	NOUN	4	shared_lemma_pos
+feuillu	feuille	2	131	u → e	27	Xu→X	65.5	ADJ	2	
+feutrer	feutre	2	4	er → e	260	X→X	2.0	VERB	2	
+ficher	fiche	9	34	er → e	260	X→X	3.778	VERB	9	
+fictif	fiction	54	63	if → ion	438	Xif→X	1.167	ADJ	54	
+fidèlement	fidèle	46	338	ment → ∅	1815	Xment→X	7.348	ADV	46	
+fièrement	fier	5	95	ment → ∅	1815	Xment→X	19.0	ADV	5	
+fiévreusement	fiévreux	4	41	ment → ∅	1815	Xment→X	10.25	ADV	4	
+figé	figer	4	24	lemma		inflection	6.0	ADJ;VERB	4	
+figuratif	figurer	5	484	atif → er	109	Xif→X	96.8	ADJ;NOUN	5	
+financièrement	financier	6	202	ment → ∅	1815	Xment→X	33.667	ADV	6	
+fini	finir	81	575	lemma		inflection	7.099	ADJ;VERB	81	
+fiscalité	fiscal	18	39	calité → cal	17	Xité→X	2.167	NOUN	18	short_stem
+fissurer	fissure	1	13	er → e	260	X→X	13.0	VERB	1	
+flamboyer	flamboyant	9	22	yer → yant	16	X→X	2.444	VERB	9	
+fléchir	fléchissement	10	16	hir → hissement	14	X→Xment	1.6	VERB	10	
+floral	flore	1	6	ral → re	59	Xal→X	6.0	ADJ	1	short_stem
+flottant	flotter	11	44	lemma		inflection	4.0	ADJ;VERB	11	
+foisonner	foisonnement	16	18	er → ement	1527	X→Xment	1.125	VERB	16	
+folklorique	folklore	8	27	ique → e	714	Xique→X	3.375	ADJ	8	
+follement	fou	69	588	ment → ∅	1815	Xment→X	8.522	ADV	69	
+foncièrement	foncier	40	80	ment → ∅	1815	Xment→X	2.0	ADV	40	
+fonctionnel	fonction	67	659	ionnel → ion	202	Xel→X	9.836	ADJ	67	
+fonctionner	fonction	150	659	ionner → ion	92	X→X	4.393	VERB	150	
+fondamentalement	fondamental	22	1039	ment → ∅	1815	Xment→X	47.227	ADV	22	
+fondant	fonder	9	1282	dant → der	27	X→X	142.444	ADJ;NOUN;VERB	9	short_stem
+formel	forme	151	2400	el → e	23	Xel→X	15.894	ADJ	151	
+formuler	formule	446	1041	er → e	260	X→X	2.334	VERB	446	
+fortifiant	fortifier	1	34	ant → er	661	X→X	34.0	ADJ;NOUN;VERB	1	
+fortuitement	fortuit	3	41	ment → ∅	1815	Xment→X	13.667	ADV	3	
+fouler	foule	19	474	er → e	260	X→X	24.947	VERB	19	
+fractionnel	fraction	1	44	ionnel → ion	202	Xel→X	44.0	ADJ	1	
+fractionner	fraction	1	44	ionner → ion	92	X→X	44.0	VERB	1	
+fragilement	fragile	1	29	ment → ∅	1815	Xment→X	29.0	ADV	1	
+fragilité	fragile	6	29	ilité → ile	36	Xité→X	4.833	NOUN	6	
+fragmentaire	fragment	16	121	aire → ∅	76	Xaire→X	7.562	ADJ	16	
+frappant	frapper	161	490	lemma		inflection	3.043	ADJ;VERB	161	
+frappé	frapper	9	490	lemma		inflection	54.444	ADJ;VERB	9	
+fraternellement	fraternel	2	31	ment → ∅	1815	Xment→X	15.5	ADV	2	
+frauder	fraude	2	29	er → e	260	X→X	14.5	VERB	2	
+frémissant	frémir	7	18	lemma		inflection	2.571	ADJ;VERB	7	
+frénétiquement	frénétique	1	19	ment → ∅	1815	Xment→X	19.0	ADV	1	
+fréquemment	fréquent	42	161	emment → ent	45	Xment→X	3.833	ADV	42	
+fréquentatif	fréquentation	2	7	atif → ation	200	Xif→X	3.5	ADJ	2	
+fréquenté	fréquenter	4	43	lemma		inflection	10.75	ADJ;VERB	4	
+froidement	froid	28	271	ment → ∅	1815	Xment→X	9.679	ADV	28	
+frontal	front	4	174	tal → t	31	Xal→X	43.5	ADJ	4	
+frugalité	frugal	1	2	galité → gal	4	Xité→X	2.0	NOUN	1	short_stem
+fuguer	fugue	3	9	er → e	260	X→X	3.0	VERB	3	
+fulgurer	fulguration	4	5	rer → ration	213	X→Xion	1.25	VERB	4	
+furieusement	furieux	13	74	ment → ∅	1815	Xment→X	5.692	ADV	13	
+furtivement	furtif	5	41	ment → ∅	1815	Xment→X	8.2	ADV	5	
+fusionner	fusion	17	87	ionner → ion	92	X→X	5.118	VERB	17	short_stem
+futilité	futile	3	10	ilité → ile	36	Xité→X	3.333	NOUN	3	short_stem
+gagnant	gagner	9	767	ant → er	661	X→X	85.222	ADJ;NOUN;VERB	9	
+gagné	gagner	1	767	lemma		inflection	767.0	ADJ;VERB	1	
+gardé	garder	2	881	lemma		inflection	440.5	ADJ;VERB	2	
+garni	garnir	2	7	lemma		inflection	3.5	ADJ;VERB	2	
+gaspiller	gaspillage	12	85	ller → llage	139	X→Xage	7.083	VERB	12	
+gaver	gavage	4	5	er → age	2018	X→Xage	1.25	VERB	4	short_stem
+gazouiller	gazouillis	1	2	ler → lis	22	X→Xis	2.0	VERB	1	
+gênant	gêner	105	125	lemma		inflection	1.19	ADJ;VERB	105	
+gêné	gêner	24	125	lemma		inflection	5.208	ADJ;VERB	24	
+généalogique	généalogie	7	36	gique → gie	362	Xique→X	5.143	ADJ	7	
+généalogiste	généalogie	1	36	giste → gie	162	Xiste→X	36.0	NOUN	1	shared_lemma_pos
+généralisable	généralisation	1	32	able → ation	297	Xable→Xion	32.0	ADJ	1	
+généraliser	général	96	1931	iser → ∅	98	Xiser→X	20.115	VERB	96	
+généreusement	généreux	17	134	ment → ∅	1815	Xment→X	7.882	ADV	17	
+généticien	génétique	1	43	icien → ique	110	Xien→X	43.0	ADJ;NOUN	1	shared_lemma_pos
+génétiquement	génétique	2	43	ment → ∅	1815	Xment→X	21.5	ADV	2	
+géographiquement	géographique	18	233	ment → ∅	1815	Xment→X	12.944	ADV	18	
+géométrisme	géométrique	2	111	isme → ique	304	Xisme→Xique	55.5	NOUN	2	
+germer	germe	16	129	er → e	260	X→X	8.062	VERB	16	
+gifler	gifle	7	10	er → e	260	X→X	1.429	VERB	7	
+glacer	glace	10	46	er → e	260	X→X	4.6	VERB	10	
+glacial	glace	30	46	cial → ce	11	Xal→X	1.533	ADJ	30	short_stem
+glissant	glisser	1	145	lemma		inflection	145.0	ADJ;VERB	1	
+globalement	global	10	224	ment → ∅	1815	Xment→X	22.4	ADV	10	
+globaliser	global	2	224	iser → ∅	98	Xiser→X	112.0	VERB	2	
+globalité	global	3	224	ité → ∅	489	Xité→X	74.667	NOUN	3	
+glorieusement	glorieux	16	95	ment → ∅	1815	Xment→X	5.938	ADV	16	
+gloser	glose	4	5	er → e	260	X→X	1.25	VERB	4	
+gorger	gorge	2	41	er → e	260	X→X	20.5	VERB	2	
+goutter	goutte	1	60	er → e	260	X→X	60.0	VERB	1	
+gouvernemental	gouvernement	79	1131	ental → ent	22	Xal→X	14.316	ADJ	79	
+gracieusement	gracieux	4	12	ment → ∅	1815	Xment→X	3.0	ADV	4	
+gracilité	gracile	1	2	ilité → ile	36	Xité→X	2.0	NOUN	1	
+grandissant	grandir	18	109	lemma		inflection	6.056	ADJ;VERB	18	
+granitique	granit	6	35	ique → ∅	189	Xique→X	5.833	ADJ	6	
+graphiquement	graphique	1	17	ment → ∅	1815	Xment→X	17.0	ADV	1	
+gratuité	gratuit	38	153	uité → uit	2	Xité→X	4.026	NOUN	38	
+gratuitement	gratuit	25	153	ment → ∅	1815	Xment→X	6.12	ADV	25	
+gravitationnel	gravitation	1	6	ionnel → ion	202	Xel→X	6.0	ADJ	1	
+greffer	greffe	3	5	er → e	260	X→X	1.667	VERB	3	
+griller	grille	5	20	er → e	260	X→X	4.0	VERB	5	
+grimacer	grimace	3	12	er → e	260	X→X	4.0	VERB	3	
+grimpant	grimper	1	25	pant → per	12	X→X	25.0	ADJ;NOUN;VERB	1	
+gripper	grippe	3	6	er → e	260	X→X	2.0	VERB	3	
+griser	grisant	1	8	er → ant	661	X→X	8.0	VERB	1	
+gronder	grondement	6	8	er → ement	1527	X→Xment	1.333	VERB	6	
+grossi	grossir	1	4	lemma		inflection	4.0	ADJ;VERB	1	
+grossièrement	grossier	26	173	ment → ∅	1815	Xment→X	6.654	ADV	26	
+grossissant	grossir	1	4	lemma		inflection	4.0	ADJ;VERB	1	
+grotesquement	grotesque	2	29	ment → ∅	1815	Xment→X	14.5	ADV	2	
+grouillant	grouiller	7	12	lemma		inflection	1.714	ADJ;VERB	7	
+guérissable	guérir	1	230	ssable → r	31	Xable→X	230.0	ADJ	1	
+habilement	habile	12	63	ment → ∅	1815	Xment→X	5.25	ADV	12	
+habileté	habile	61	63	eté → e	27	Xté→X	1.033	NOUN	61	
+habillé	habiller	1	17	lemma		inflection	17.0	ADJ;VERB	1	
+habité	habiter	3	317	lemma		inflection	105.667	ADJ;VERB	3	
+habituellement	habituel	11	109	ment → ∅	1815	Xment→X	9.909	ADV	11	
+haineux	haine	13	333	neux → ne	46	Xeux→X	25.615	ADJ	13	short_stem
+haïssable	haïr	3	108	ssable → r	31	Xable→X	36.0	ADJ	3	short_stem
+haleter	haletant	10	19	er → ant	661	X→X	1.9	VERB	10	
+hanté	hanter	5	63	lemma		inflection	12.6	ADJ;VERB	5	
+harceler	harcelant	8	12	ler → lant	95	X→X	1.5	VERB	8	
+hardiment	hardi	13	71	ment → ∅	1815	Xment→X	5.462	ADV	13	
+hargneusement	hargneux	1	23	ment → ∅	1815	Xment→X	23.0	ADV	1	
+harmonieux	harmonie	45	246	nieux → nie	10	Xeux→X	5.467	ADJ	45	
+hasardeux	hasard	25	220	eux → ∅	74	Xeux→X	8.8	ADJ	25	
+hâtivement	hâtif	2	16	ment → ∅	1815	Xment→X	8.0	ADV	2	
+hégémonique	hégémonie	12	123	onique → onie	58	Xique→X	10.25	ADJ	12	
+herber	herbe	3	73	er → e	260	X→X	24.333	VERB	3	
+herbu	herbe	8	73	u → e	27	Xu→X	9.125	ADJ	8	
+hériter	héritage	52	228	er → age	2018	X→Xage	4.385	VERB	52	
+hermétiquement	hermétique	2	10	ment → ∅	1815	Xment→X	5.0	ADV	2	
+héroïque	héroïsme	120	134	que → sme	323	Xique→Xisme	1.117	ADJ	120	
+hésitant	hésiter	17	319	ant → er	661	X→X	18.765	ADJ;NOUN;VERB	17	
+hexagonal	hexagone	3	29	onal → one	14	Xal→X	9.667	ADJ	3	
+hideusement	hideux	1	9	ment → ∅	1815	Xment→X	9.0	ADV	1	
+hiérarchique	hiérarchie	4	196	hique → hie	209	Xique→X	49.0	ADJ	4	
+hiérarchisé	hiérarchiser	2	14	lemma		inflection	7.0	ADJ;VERB	2	
+hiérarchiste	hiérarchie	2	196	iste → ie	279	Xiste→X	98.0		2	unknown_form
+hilarité	hilare	2	12	ité → e	365	Xité→X	6.0	NOUN	2	
+historiciste	historicisme	1	6	iste → isme	246	Xiste→Xisme	6.0	ADJ;NOUN	1	shared_lemma_pos
+historiquement	historique	97	981	ment → ∅	1815	Xment→X	10.113	ADV	97	
+homéopathique	homéopathie	2	17	hique → hie	209	Xique→X	8.5	ADJ	2	
+homologuer	homologue	4	31	er → e	260	X→X	7.75	VERB	4	
+honnêtement	honnête	42	121	ment → ∅	1815	Xment→X	2.881	ADV	42	
+honnêteté	honnête	55	121	eté → e	27	Xté→X	2.2	NOUN	55	
+honnir	honneur	2	358	ir → eur	24	X→Xeur	179.0	VERB	2	
+honorable	honorer	39	99	able → er	639	Xable→X	2.538	ADJ	39	
+honteux	honte	81	137	eux → e	313	Xeux→X	1.691	ADJ	81	
+horizontalement	horizontal	5	28	ment → ∅	1815	Xment→X	5.6	ADV	5	
+hormonal	hormone	1	2	onal → one	14	Xal→X	2.0	ADJ	1	
+horriblement	horrible	30	38	ment → ∅	1815	Xment→X	1.267	ADV	30	
+horrifier	horrifiant	3	6	er → ant	661	X→X	2.0	VERB	3	
+hostilité	hostile	87	140	ilité → ile	36	Xité→X	1.609	NOUN	87	
+huiler	huile	5	25	er → e	260	X→X	5.0	VERB	5	
+huileux	huile	6	25	eux → e	313	Xeux→X	4.167	ADJ	6	
+humainement	humain	77	3118	ment → ∅	1815	Xment→X	40.494	ADV	77	
+humanisé	humaniser	7	53	manual: Rougemont		corpus family	7.571	ADJ;VERB	7	
+humblement	humble	9	65	ment → ∅	1815	Xment→X	7.222	ADV	9	
+humidité	humide	7	47	ité → e	365	Xité→X	6.714	NOUN	7	
+hygiénique	hygiène	15	135	énique → ène	30	Xique→X	9.0	ADJ	15	
+hypnotique	hypnose	10	34	tique → se	94	Xique→X	3.4	ADJ	10	
+hypocritement	hypocrite	1	66	ment → ∅	1815	Xment→X	66.0	ADV	1	
+hypothétique	hypothèse	24	245	étique → èse	53	Xique→X	10.208	ADJ	24	
+idéalement	idéal	35	1148	ment → ∅	1815	Xment→X	32.8	ADV	35	
+idéaliser	idéal	64	1148	iser → ∅	98	Xiser→X	17.938	VERB	64	
+idéaliste	idéalisme	113	122	iste → isme	246	Xiste→Xisme	1.08	ADJ;NOUN	113	shared_lemma_pos
+identiquement	identique	36	98	ment → ∅	1815	Xment→X	2.722	ADV	36	
+idéologique	idéologie	191	373	gique → gie	362	Xique→X	1.953	ADJ	191	
+idolâtrique	idolâtrie	2	46	ique → ie	1328	Xique→X	23.0	ADJ	2	
+idyllique	idylle	8	44	ique → e	714	Xique→X	5.5	ADJ	8	
+ignominieusement	ignominieux	1	7	ment → ∅	1815	Xment→X	7.0	ADV	1	
+ignorant	ignorer	37	879	lemma		inflection	23.757	ADJ;VERB	37	
+illégalité	illégal	5	9	galité → gal	4	Xité→X	1.8	NOUN	5	
+illuminatif	illumination	14	42	atif → ation	200	Xif→X	3.0	ADJ	14	
+illuministe	illuminisme	2	4	niste → nisme	134	Xiste→Xisme	2.0		2	unknown_form
+imager	image	2	793	er → e	260	X→X	396.5	VERB	2	
+imaginairement	imaginaire	2	73	ment → ∅	1815	Xment→X	36.5	ADV	2	
+imaginatif	imaginer	32	1343	atif → er	109	Xif→X	41.969	ADJ;NOUN	32	
+imitable	imitation	5	76	table → tation	51	Xable→Xion	15.2	ADJ	5	short_stem
+immanentisme	immanent	2	49	isme → ∅	201	Xisme→X	24.5	NOUN	2	
+immatérialiser	immatériel	2	20	aliser → el	41	Xiser→X	10.0	VERB	2	
+immatérialité	immatériel	2	20	alité → el	120	Xité→X	10.0	NOUN	2	
+immatériellement	immatériel	1	20	ment → ∅	1815	Xment→X	20.0	ADV	1	
+immédiatement	immédiat	197	643	ment → ∅	1815	Xment→X	3.264	ADV	197	
+immédiateté	immédiat	23	643	teté → t	2	Xté→X	27.957	NOUN	23	
+immémorialement	immémorial	1	3	ment → ∅	1815	Xment→X	3.0	ADV	1	
+immensément	immense	18	600	ément → e	26	Xment→X	33.333	ADV	18	
+immensité	immense	17	600	ité → e	365	Xité→X	35.294	NOUN	17	
+immergé	immerger	3	11	lemma		inflection	3.667	ADJ;VERB	3	
+immobilisme	immobile	3	117	isme → e	160	Xisme→X	39.0	NOUN	3	
+immobilité	immobile	37	117	ilité → ile	36	Xité→X	3.162	NOUN	37	
+immodérément	immodéré	1	6	ment → ∅	1815	Xment→X	6.0	ADV	1	
+immoralité	immoral	28	36	ité → ∅	489	Xité→X	1.286	NOUN	28	
+immun	immunité	1	2	 → ité	495	X→Xité	2.0	ADJ	1	
+immunitaire	immunité	1	2	aire → é	73	Xaire→X	2.0	ADJ	1	
+imparfaitement	imparfait	6	54	ment → ∅	1815	Xment→X	9.0	ADV	6	
+impartial	impartialité	28	43	 → ité	495	X→Xité	1.536	ADJ	28	
+impatiemment	impatient	6	32	emment → ent	45	Xment→X	5.333	ADV	6	
+impénétrabilité	impénétrable	2	25	ilité → le	264	Xité→X	12.5	NOUN	2	
+imperceptiblement	imperceptible	5	40	ment → ∅	1815	Xment→X	8.0	ADV	5	
+impérialiste	impérialisme	99	227	iste → isme	246	Xiste→Xisme	2.293	ADJ;NOUN	99	shared_lemma_pos
+impérieusement	impérieux	14	65	ment → ∅	1815	Xment→X	4.643	ADV	14	
+impersonnalité	impersonnel	1	69	alité → el	120	Xité→X	69.0	NOUN	1	
+impétuosité	impétueux	5	14	osité → eux	54	Xité→X	2.8	NOUN	5	
+impitoyablement	impitoyable	20	86	ment → ∅	1815	Xment→X	4.3	ADV	20	
+implacablement	implacable	2	46	ment → ∅	1815	Xment→X	23.0	ADV	2	
+implanter	implantation	26	29	nter → ntation	56	X→Xion	1.115	VERB	26	
+implicitement	implicite	29	33	ment → ∅	1815	Xment→X	1.138	ADV	29	
+impopularité	impopulaire	1	6	rité → ire	104	Xité→X	6.0	NOUN	1	
+imposable	imposer	1	1174	able → er	639	Xable→X	1174.0	ADJ	1	
+imposant	imposer	33	1174	lemma		inflection	35.576	ADJ;VERB	33	
+imposé	imposer	47	1174	lemma		inflection	24.979	ADJ;VERB	47	
+impossibilité	impossible	75	641	ilité → le	264	Xité→X	8.547	NOUN	75	
+imprégné	imprégner	1	31	lemma		inflection	31.0	ADJ;VERB	1	
+impressionnable	impressionner	1	48	able → er	639	Xable→X	48.0	ADJ	1	
+impressionnant	impressionner	35	48	lemma		inflection	1.371	ADJ;VERB	35	
+imprévisibilité	imprévisible	1	136	ilité → le	264	Xité→X	136.0	NOUN	1	
+imprévisiblement	imprévisible	1	136	ment → ∅	1815	Xment→X	136.0	ADV	1	
+improbabilité	improbable	1	68	ilité → le	264	Xité→X	68.0	NOUN	1	
+improprement	impropre	2	28	ment → ∅	1815	Xment→X	14.0	ADV	2	
+improvisé	improviser	7	64	lemma		inflection	9.143	ADJ;VERB	7	
+imprudemment	imprudent	13	32	emment → ent	45	Xment→X	2.462	ADV	13	
+impudemment	impudent	1	9	emment → ent	45	Xment→X	9.0	ADV	1	
+impudicité	impudique	11	13	cité → que	86	Xité→X	1.182	NOUN	11	
+impuni	impunité	5	8	 → té	89	X→Xté	1.6	ADJ	5	
+inauguré	inaugurer	1	137	lemma		inflection	137.0	ADJ;VERB	1	
+inauthenticité	inauthentique	2	5	cité → que	86	Xité→X	2.5	NOUN	2	
+incendier	incendie	5	54	er → e	260	X→X	10.8	VERB	5	
+incidemment	incident	6	96	emment → ent	45	Xment→X	16.0	ADV	6	
+incision	incisif	1	5	ion → if	434	Xion→Xif	5.0	NOUN	1	
+inclus	inclure	8	51	lemma		inflection	6.375	ADJ;VERB	8	
+inclusif	inclusion	2	10	sif → sion	81	Xif→X	5.0	ADJ	2	
+incommodité	incommode	2	10	ité → e	365	Xité→X	5.0	NOUN	2	
+incommunicabilité	incommunicable	3	10	ilité → le	264	Xité→X	3.333	NOUN	3	
+incomparablement	incomparable	8	77	ment → ∅	1815	Xment→X	9.625	ADV	8	
+incompatibilité	incompatible	19	163	ilité → le	264	Xité→X	8.579	NOUN	19	
+incomplètement	incomplet	1	36	ment → ∅	1815	Xment→X	36.0	ADV	1	
+incompréhensiblement	incompréhensible	1	49	ment → ∅	1815	Xment→X	49.0	ADV	1	
+inconditionnellement	inconditionnel	2	18	ment → ∅	1815	Xment→X	9.0	ADV	2	
+incongruité	incongru	6	12	uité → u	14	Xité→X	2.0	NOUN	6	
+inconsidérément	inconsidéré	5	6	ment → ∅	1815	Xment→X	1.2	ADV	5	
+incontestablement	incontestable	16	93	ment → ∅	1815	Xment→X	5.812	ADV	16	
+incorruptibilité	incorruptible	3	6	ilité → le	264	Xité→X	2.0	NOUN	3	
+incriminé	incriminer	3	14	lemma		inflection	4.667	ADJ;VERB	3	
+incroyablement	incroyable	18	79	ment → ∅	1815	Xment→X	4.389	ADV	18	
+indéfiniment	indéfini	59	122	ment → ∅	1815	Xment→X	2.068	ADV	59	
+indéfinissablement	indéfinissable	3	16	ment → ∅	1815	Xment→X	5.333	ADV	3	
+indépendamment	indépendant	3	321	amment → ant	42	Xment→X	107.0	ADV	3	
+indestructiblement	indestructible	1	17	ment → ∅	1815	Xment→X	17.0	ADV	1	
+indéterminable	indétermination	1	15	nable → nation	21	Xable→Xion	15.0	ADJ	1	
+indianiste	indianisme	5	7	iste → isme	246	Xiste→Xisme	1.4	ADJ;NOUN	5	shared_lemma_pos
+indicer	indication	3	71	er → ation	1592	X→Xion	23.667	VERB	3	
+indiciblement	indicible	8	85	ment → ∅	1815	Xment→X	10.625	ADV	8	
+indifféremment	indifférent	6	141	emment → ent	45	Xment→X	23.5	ADV	6	
+indignement	indigne	3	28	ment → ∅	1815	Xment→X	9.333	ADV	3	
+indigner	indignation	82	121	ner → nation	96	X→Xion	1.476	VERB	82	
+indignité	indigne	7	28	ité → e	365	Xité→X	4.0	NOUN	7	
+indiqué	indiquer	5	596	lemma		inflection	119.2	ADJ;VERB	5	
+indirectement	indirect	15	57	ment → ∅	1815	Xment→X	3.8	ADV	15	
+indiscutablement	indiscutable	11	69	ment → ∅	1815	Xment→X	6.273	ADV	11	
+indissolublement	indissoluble	14	17	ment → ∅	1815	Xment→X	1.214	ADV	14	
+indistinctement	indistinct	6	11	ment → ∅	1815	Xment→X	1.833	ADV	6	
+individualiser	individuel	19	635	aliser → el	41	Xiser→X	33.421	VERB	19	
+individuellement	individuel	12	635	ment → ∅	1815	Xment→X	52.917	ADV	12	
+indivisibilité	indivisible	1	91	ilité → le	264	Xité→X	91.0	NOUN	1	
+industrialiser	industriel	15	729	aliser → el	41	Xiser→X	48.6	VERB	15	
+industriellement	industriel	3	729	ment → ∅	1815	Xment→X	243.0	ADV	3	
+industrieux	industrie	3	601	eux → e	313	Xeux→X	200.333	ADJ	3	
+inébranlablement	inébranlable	5	12	ment → ∅	1815	Xment→X	2.4	ADV	5	
+inefficacité	inefficace	23	79	ité → e	365	Xité→X	3.435	NOUN	23	
+inégalement	inégal	20	71	ment → ∅	1815	Xment→X	3.55	ADV	20	
+inégalité	inégal	61	71	galité → gal	4	Xité→X	1.164	NOUN	61	short_stem
+inéluctablement	inéluctable	8	48	ment → ∅	1815	Xment→X	6.0	ADV	8	
+inépuisablement	inépuisable	2	57	ment → ∅	1815	Xment→X	28.5	ADV	2	
+inévitabilité	inévitable	1	350	ilité → le	264	Xité→X	350.0	NOUN	1	
+inévitablement	inévitable	32	350	ment → ∅	1815	Xment→X	10.938	ADV	32	
+inexactement	inexact	1	30	ment → ∅	1815	Xment→X	30.0	ADV	1	
+inexactitude	inexact	5	30	itude → ∅	117	Xitude→X	6.0	NOUN	5	
+inexcusablement	inexcusable	1	4	ment → ∅	1815	Xment→X	4.0	ADV	1	
+inexorablement	inexorable	22	44	ment → ∅	1815	Xment→X	2.0	ADV	22	
+inexplicablement	inexplicable	10	41	ment → ∅	1815	Xment→X	4.1	ADV	10	
+inexprimablement	inexprimable	2	21	ment → ∅	1815	Xment→X	10.5	ADV	2	
+inextricablement	inextricable	8	43	ment → ∅	1815	Xment→X	5.375	ADV	8	
+infaillibilité	infaillible	10	60	ilité → le	264	Xité→X	6.0	NOUN	10	
+infailliblement	infaillible	11	60	ment → ∅	1815	Xment→X	5.455	ADV	11	
+infatigablement	infatigable	1	10	ment → ∅	1815	Xment→X	10.0	ADV	1	
+infiniment	infini	167	471	ment → ∅	1815	Xment→X	2.82	ADV	167	
+influencer	influence	159	575	er → e	260	X→X	3.616	VERB	159	
+informatif	information	1	454	atif → ation	200	Xif→X	454.0	ADJ	1	
+informatiser	informatique	4	87	atiser → atique	20	Xiser→X	21.75	VERB	4	
+informer	information	202	454	er → ation	1592	X→Xion	2.248	VERB	202	
+ingénier	ingénieur	22	132	ier → ieur	24	X→Xeur	6.0	VERB	22	
+ingénieusement	ingénieux	2	56	ment → ∅	1815	Xment→X	28.0	ADV	2	
+ingéniosité	ingénieux	40	56	osité → eux	54	Xité→X	1.4	NOUN	40	
+ingénument	ingénu	4	8	ment → ∅	1815	Xment→X	2.0	ADV	4	
+inhabileté	inhabile	1	3	eté → e	27	Xté→X	3.0	NOUN	1	
+inhiber	inhibition	5	7	er → ition	31	X→Xion	1.4	VERB	5	
+inhumainement	inhumain	1	150	ment → ∅	1815	Xment→X	150.0	ADV	1	
+injurieux	injure	25	61	ieux → e	29	Xieux→X	2.44	ADJ	25	
+injustement	injuste	13	79	ment → ∅	1815	Xment→X	6.077	ADV	13	
+innocemment	innocent	9	108	emment → ent	45	Xment→X	12.0	ADV	9	
+innover	innovation	27	124	ver → vation	33	X→Xion	4.593	VERB	27	
+inoubliablement	inoubliable	1	25	ment → ∅	1815	Xment→X	25.0	ADV	1	
+inquiétant	inquiéter	89	209	lemma		inflection	2.348	ADJ;VERB	89	
+inscrit	inscrire	1	194	lemma		inflection	194.0	ADJ;NOUN;VERB	1	
+insensibilité	insensible	9	66	ilité → le	264	Xité→X	7.333	NOUN	9	
+insensiblement	insensible	17	66	ment → ∅	1815	Xment→X	3.882	ADV	17	
+inséparablement	inséparable	1	91	ment → ∅	1815	Xment→X	91.0	ADV	1	
+insidieusement	insidieux	3	13	ment → ∅	1815	Xment→X	4.333	ADV	3	
+insistant	insister	20	469	lemma		inflection	23.45	ADJ;VERB	20	
+insolemment	insolent	3	43	emment → ent	45	Xment→X	14.333	ADV	3	
+inspecter	inspection	7	9	ecter → ection	22	X→Xion	1.286	VERB	7	
+inspiré	inspirer	11	455	lemma		inflection	41.364	ADJ;NOUN;VERB	11	
+instabilité	instable	22	30	ilité → le	264	Xité→X	1.364	NOUN	22	
+instamment	instant	2	744	amment → ant	42	Xment→X	372.0	ADV	2	
+instantanément	instantané	25	97	ment → ∅	1815	Xment→X	3.88	ADV	25	
+instinctivement	instinctif	8	86	ment → ∅	1815	Xment→X	10.75	ADV	8	
+instinctuel	instinct	1	611	uel → ∅	11	Xuel→X	611.0	ADJ	1	
+instituer	institution	291	866	uer → ution	23	X→Xion	2.976	VERB	291	
+institutionnel	institution	55	866	ionnel → ion	202	Xel→X	15.745	ADJ	55	
+instructif	instruction	32	163	if → ion	438	Xif→X	5.094	ADJ	32	
+instruire	instruction	84	163	ire → ction	28	X→Xion	1.94	VERB	84	
+insuffisamment	insuffisant	7	107	amment → ant	42	Xment→X	15.286	ADV	7	
+insulter	insulte	22	27	er → e	260	X→X	1.227	VERB	22	
+insupportablement	insupportable	3	99	ment → ∅	1815	Xment→X	33.0	ADV	3	
+intangibilité	intangible	2	21	ilité → le	264	Xité→X	10.5	NOUN	2	
+intarissablement	intarissable	5	10	ment → ∅	1815	Xment→X	2.0	ADV	5	
+intégrable	intégration	2	145	rable → ration	46	Xable→Xion	72.5	ADJ	2	
+intégralement	intégral	51	102	ment → ∅	1815	Xment→X	2.0	ADV	51	
+intellectualiser	intellectuel	3	1420	aliser → el	41	Xiser→X	473.333	VERB	3	
+intellectuellement	intellectuel	11	1420	ment → ∅	1815	Xment→X	129.091	ADV	11	
+intelligemment	intelligent	3	155	emment → ent	45	Xment→X	51.667	ADV	3	
+intelligiblement	intelligible	2	66	ment → ∅	1815	Xment→X	33.0	ADV	2	
+intense	intensité	88	117	se → sité	62	X→Xité	1.33	ADJ	88	
+intensivement	intensif	1	22	ment → ∅	1815	Xment→X	22.0	ADV	1	
+intenter	intention	3	362	er → ion	181	X→Xion	120.667	VERB	3	
+intentionnel	intention	4	362	ionnel → ion	202	Xel→X	90.5	ADJ	4	
+interchanger	interchangeable	2	14	r → able	26	X→Xable	7.0	VERB	2	
+interdisciplinarité	interdisciplinaire	7	32	rité → ire	104	Xité→X	4.571	NOUN	7	
+intérieurement	intérieur	13	605	ment → ∅	1815	Xment→X	46.538	ADV	13	
+interminablement	interminable	11	46	ment → ∅	1815	Xment→X	4.182	ADV	11	
+internationaliser	international	3	645	iser → ∅	98	Xiser→X	215.0	VERB	3	
+internationaliste	internationalisme	7	22	iste → isme	246	Xiste→Xisme	3.143	ADJ;NOUN	7	shared_lemma_pos
+interpénétrer	interpénétration	5	8	rer → ration	213	X→Xion	1.6	VERB	5	
+interposé	interposer	4	18	lemma		inflection	4.5	ADJ;VERB	4	
+interprétable	interprétation	1	188	table → tation	51	Xable→Xion	188.0	ADJ	1	
+interprétant	interprétation	3	188	tant → tation	29	X→Xion	62.667	ADJ;VERB	3	
+interprétatif	interprétation	1	188	atif → ation	200	Xif→X	188.0	ADJ	1	
+interpréter	interprétation	171	188	ter → tation	204	X→Xion	1.099	VERB	171	
+interrogatif	interroger	2	214	atif → er	109	Xif→X	107.0	ADJ;NOUN	2	
+interrompu	interrompre	5	87	lemma		inflection	17.4	ADJ;VERB	5	
+intimement	intime	68	523	ment → ∅	1815	Xment→X	7.691	ADV	68	
+intoxiquer	intoxication	18	28	quer → cation	62	X→Xion	1.556	VERB	18	
+intriguer	intrigue	26	89	er → e	260	X→X	3.423	VERB	26	
+intrinsèquement	intrinsèque	3	37	ment → ∅	1815	Xment→X	12.333	ADV	3	
+intriquer	intrication	1	4	quer → cation	62	X→Xion	4.0	VERB	1	
+introductif	introduction	7	140	if → ion	438	Xif→X	20.0	ADJ	7	
+introspectif	introspection	4	10	if → ion	438	Xif→X	2.5	ADJ	4	
+intuitivement	intuitif	3	32	ment → ∅	1815	Xment→X	10.667	ADV	3	
+inutilement	inutile	11	212	ment → ∅	1815	Xment→X	19.273	ADV	11	
+invariabilité	invariable	3	43	ilité → le	264	Xité→X	14.333	NOUN	3	
+invariablement	invariable	7	43	ment → ∅	1815	Xment→X	6.143	ADV	7	
+invectiver	invective	3	13	er → e	260	X→X	4.333	VERB	3	
+inventif	inventer	17	686	tif → ter	19	Xif→X	40.353	ADJ;NOUN	17	
+inversement	inverse	32	281	ment → ∅	1815	Xment→X	8.781	ADV	32	
+investir	investissement	44	59	ir → issement	188	X→Xment	1.341	VERB	44	
+inviabilité	inviable	1	3	ilité → le	264	Xité→X	3.0		1	unknown_form;unknown_head
+invinciblement	invincible	2	48	ment → ∅	1815	Xment→X	24.0	ADV	2	
+inviolable	inviolabilité	13	16	le → ilité	264	X→Xité	1.231	ADJ	13	
+invisibilité	invisible	5	231	ilité → le	264	Xité→X	46.2	NOUN	5	
+invitant	inviter	5	222	lemma		inflection	44.4	ADJ;VERB	5	
+involontairement	involontaire	2	36	ment → ∅	1815	Xment→X	18.0	ADV	2	
+invraisemblablement	invraisemblable	1	61	ment → ∅	1815	Xment→X	61.0	ADV	1	
+ironique	ironie	72	241	onique → onie	58	Xique→X	3.347	ADJ	72	short_stem
+ironiste	ironie	2	241	iste → ie	279	Xiste→X	120.5	NOUN	2	shared_lemma_pos
+irrationaliste	irrationalisme	5	9	iste → isme	246	Xiste→Xisme	1.8	ADJ;NOUN	5	shared_lemma_pos
+irréductibilité	irréductible	1	130	ilité → le	264	Xité→X	130.0	NOUN	1	
+irréductiblement	irréductible	10	130	ment → ∅	1815	Xment→X	13.0	ADV	10	
+irréfutablement	irréfutable	1	35	ment → ∅	1815	Xment→X	35.0	ADV	1	
+irrégulièrement	irrégulier	12	30	ment → ∅	1815	Xment→X	2.5	ADV	12	
+irrémédiablement	irrémédiable	11	63	ment → ∅	1815	Xment→X	5.727	ADV	11	
+irresponsabilité	irresponsable	30	132	ilité → le	264	Xité→X	4.4	NOUN	30	
+irréversibilité	irréversible	7	80	ilité → le	264	Xité→X	11.429	NOUN	7	
+irréversiblement	irréversible	2	80	ment → ∅	1815	Xment→X	40.0	ADV	2	
+irrévocablement	irrévocable	11	30	ment → ∅	1815	Xment→X	2.727	ADV	11	
+irritant	irriter	36	81	lemma		inflection	2.25	ADJ;VERB	36	
+islamique	islam	9	101	ique → ∅	189	Xique→X	11.222	ADJ	9	
+isolant	isoler	1	363	ant → er	661	X→X	363.0	ADJ;NOUN;VERB	1	
+isolationniste	isolationnisme	8	15	iste → isme	246	Xiste→Xisme	1.875	ADJ;NOUN	8	shared_lemma_pos
+isolément	isolé	36	52	ment → ∅	1815	Xment→X	1.444	ADV	36	
+ivre	ivresse	43	129	 → sse	98	X→Xesse	3.0	ADJ	43	
+jaillissant	jaillir	2	75	lemma		inflection	37.5	ADJ;VERB	2	
+jalousement	jaloux	51	157	ment → ∅	1815	Xment→X	3.078	ADV	51	
+jardiner	jardinage	1	3	ner → nage	341	X→Xage	3.0	VERB	1	
+jeûner	jeûne	6	28	er → e	260	X→X	4.667	VERB	6	
+joliment	joli	10	99	ment → ∅	1815	Xment→X	9.9	ADV	10	
+jongler	jongleur	1	21	r → ur	1533	X→Xeur	21.0	VERB	1	
+journalistique	journaliste	25	210	ique → e	714	Xique→X	8.4	ADJ	25	
+jovialité	jovial	2	6	ité → ∅	489	Xité→X	3.0	NOUN	2	
+joyeusement	joyeux	17	107	ment → ∅	1815	Xment→X	6.294	ADV	17	
+jubiler	jubilation	6	7	ler → lation	124	X→Xion	1.167	VERB	6	
+judicieusement	judicieux	4	23	ment → ∅	1815	Xment→X	5.75	ADV	4	
+jumeler	jumelage	4	9	ler → lage	340	X→Xage	2.25	VERB	4	
+juridiquement	juridique	8	156	ment → ∅	1815	Xment→X	19.5	ADV	8	
+justifiable	justifier	13	581	able → er	639	Xable→X	44.692	ADJ	13	
+justifiant	justifier	1	581	lemma		inflection	581.0	ADJ;VERB	1	
+juvénilement	juvénile	1	24	ment → ∅	1815	Xment→X	24.0	ADV	1	
+juxtaposer	juxtaposition	20	29	ser → sition	22	X→Xion	1.45	VERB	20	
+karmique	karma	3	13	ique → a	28	Xique→X	4.333	ADJ	3	
+laborieusement	laborieux	4	19	ment → ∅	1815	Xment→X	4.75	ADV	4	
+lâchement	lâche	10	30	ment → ∅	1815	Xment→X	3.0	ADV	10	
+lacunaire	lacune	4	66	aire → e	273	Xaire→X	16.5	ADJ	4	
+laïc	laïciser	2	14	 → iser	98	X→Xiser	7.0	ADJ;NOUN	2	
+laiteux	lait	1	54	eux → ∅	74	Xeux→X	54.0	ADJ	1	
+lamentable	lamenter	22	29	able → er	639	Xable→X	1.318	ADJ	22	
+largement	large	247	446	ment → ∅	1815	Xment→X	1.806	ADV	247	
+latéralement	latéral	3	10	ment → ∅	1815	Xment→X	3.333	ADV	3	
+laxiste	laxisme	2	3	iste → isme	246	Xiste→Xisme	1.5	ADJ;NOUN	2	shared_lemma_pos;short_stem
+légalement	légal	25	178	ment → ∅	1815	Xment→X	7.12	ADV	25	
+légaliser	légal	6	178	iser → ∅	98	Xiser→X	29.667	VERB	6	
+légalité	légal	25	178	galité → gal	4	Xité→X	7.12	NOUN	25	short_stem
+légendaire	légende	54	445	aire → e	273	Xaire→X	8.241	ADJ	54	
+légèrement	léger	65	175	ment → ∅	1815	Xment→X	2.692	ADV	65	
+légitimement	légitime	5	182	ment → ∅	1815	Xment→X	36.4	ADV	5	
+léthargique	léthargie	3	7	gique → gie	362	Xique→X	2.333	ADJ	3	
+leurrer	leurre	3	11	er → e	260	X→X	3.667	VERB	3	
+lévitique	lévite	1	5	ique → e	714	Xique→X	5.0	ADJ	1	
+lexical	lexique	2	7	cal → que	14	Xal→X	3.5	ADJ	2	
+liant	lier	2	812	ant → er	661	X→X	406.0	ADJ;NOUN;VERB	2	short_stem
+libéralement	libéral	5	528	ment → ∅	1815	Xment→X	105.6	ADV	5	
+libérateur	libération	193	242	manual: Rougemont		corpus family	1.254	ADJ;NOUN	193	
+libéré	libérer	63	569	lemma		inflection	9.032	ADJ;VERB	63	
+libre	liberté
+libres	liberté
+licencieux	licence	1	64	ieux → e	29	Xieux→X	64.0	ADJ	1	
+ligner	ligne	3	492	er → e	260	X→X	164.0	VERB	3	
+liguer	ligue	26	388	er → e	260	X→X	14.923	VERB	26	
+limiter	limite	400	706	er → e	260	X→X	1.765	VERB	400	
+limpidité	limpide	3	12	ité → e	365	Xité→X	4.0	NOUN	3	
+lisibilité	lisible	2	34	ilité → le	264	Xité→X	17.0	NOUN	2	
+lisiblement	lisible	2	34	ment → ∅	1815	Xment→X	17.0	ADV	2	
+lisser	lisse	2	6	er → e	260	X→X	3.0	VERB	2	
+lister	liste	5	147	er → e	260	X→X	29.4	VERB	5	
+litigieux	litige	1	27	ieux → e	29	Xieux→X	27.0	ADJ	1	
+littérairement	littéraire	3	585	ment → ∅	1815	Xment→X	195.0	ADV	3	
+liturgique	liturgie	62	119	gique → gie	362	Xique→X	1.919	ADJ	62	
+liturgiste	liturgie	2	119	giste → gie	162	Xiste→X	59.5	NOUN	2	shared_lemma_pos
+livresque	livre	2	2098	sque → ∅	41	Xesque→X	1049.0	ADJ	2	
+localement	local	16	932	ment → ∅	1815	Xment→X	58.25	ADV	16	
+localiser	local	54	932	iser → ∅	98	Xiser→X	17.259	VERB	54	
+locomotion	locomotif	1	2	ion → if	434	Xion→Xif	2.0	NOUN	1	
+logicien	logique	20	548	icien → ique	110	Xien→X	27.4	ADJ;NOUN	20	shared_lemma_pos;short_stem
+logisticien	logistique	1	3	icien → ique	110	Xien→X	3.0	NOUN	1	shared_lemma_pos
+longitude	long	1	968	itude → ∅	117	Xitude→X	968.0	NOUN	1	
+louable	louer	14	215	able → er	639	Xable→X	15.357	ADJ	14	short_stem
+louanger	louange	1	62	er → e	260	X→X	62.0	VERB	1	
+loyalement	loyal	5	30	ment → ∅	1815	Xment→X	6.0	ADV	5	
+lu	lire	3	1478	lemma		inflection	492.667	ADJ;VERB	3	
+lucide	lucidité	127	133	de → dité	84	X→Xité	1.047	ADJ	127	
+lugubrement	lugubre	6	63	ment → ∅	1815	Xment→X	10.5	ADV	6	
+luisant	luire	41	55	lemma		inflection	1.341	ADJ;VERB	41	
+lunatique	lune	1	138	atique → e	47	Xique→X	138.0	ADJ	1	short_stem
+lutter	lutte	222	869	er → e	260	X→X	3.914	VERB	222	
+luxueusement	luxueux	11	38	ment → ∅	1815	Xment→X	3.455	ADV	11	
+luxurieux	luxure	10	32	ieux → e	29	Xieux→X	3.2	ADJ	10	
+lyriquement	lyrique	4	195	ment → ∅	1815	Xment→X	48.75	ADV	4	
+macérer	macération	5	10	rer → ration	213	X→Xion	2.0	VERB	5	
+machiavéliquement	machiavélique	1	14	ment → ∅	1815	Xment→X	14.0	ADV	1	
+machinal	machine	10	619	nal → ne	26	Xal→X	61.9	ADJ	10	
+machiner	machine	12	619	er → e	260	X→X	51.583	VERB	12	
+machinique	machine	2	619	ique → e	714	Xique→X	309.5	ADJ	2	
+macrocosmique	macrocosme	1	8	ique → e	714	Xique→X	8.0	ADJ	1	
+magique	magie	167	184	gique → gie	362	Xique→X	1.102	ADJ	167	short_stem
+magnétisme	magnétique	3	15	tisme → tique	108	Xisme→Xique	5.0	NOUN	3	
+magnifiquement	magnifique	22	93	ment → ∅	1815	Xment→X	4.227	ADV	22	
+maigrement	maigre	1	72	ment → ∅	1815	Xment→X	72.0	ADV	1	
+maîtriser	maîtrise	108	120	er → e	260	X→X	1.111	VERB	108	
+majoritaire	majorité	24	508	aire → é	73	Xaire→X	21.167	ADJ	24	
+maladroitement	maladroit	14	35	ment → ∅	1815	Xment→X	2.5	ADV	14	
+malaisément	malaisé	13	35	ment → ∅	1815	Xment→X	2.692	ADV	13	
+malencontreusement	malencontreux	2	8	ment → ∅	1815	Xment→X	4.0	ADV	2	
+malhonnêteté	malhonnête	3	7	eté → e	27	Xté→X	2.333	NOUN	3	
+malicieux	malice	32	68	ieux → e	29	Xieux→X	2.125	ADJ	32	
+mander	mandement	1	4	er → ement	1527	X→Xment	4.0	VERB	1	
+mangeable	manger	4	303	able → r	26	Xable→X	75.75	ADJ	4	
+manipulable	manipulation	2	22	lable → lation	18	Xable→Xion	11.0	ADJ	2	
+manœuvrer	manœuvre	10	83	er → e	260	X→X	8.3	VERB	10	
+manquant	manquer	1	864	lemma		inflection	864.0	ADJ;VERB	1	
+manufacturer	manufacture	3	10	er → e	260	X→X	3.333	VERB	3	
+marchander	marchandage	7	15	er → age	2018	X→Xage	2.143	VERB	7	
+marchant	marcher	4	422	lemma		inflection	105.5	ADJ;VERB	4	
+marécageux	marécage	9	31	eux → e	313	Xeux→X	3.444	ADJ	9	
+marginaliser	marginal	1	9	iser → ∅	98	Xiser→X	9.0	VERB	1	
+marier	mariage	239	1126	er → age	2018	X→Xage	4.711	VERB	239	
+marquant	marquer	41	710	lemma		inflection	17.317	ADJ;VERB	41	
+marqué	marquer	1	710	lemma		inflection	710.0	ADJ;VERB	1	
+martyriser	martyr	3	123	iser → ∅	98	Xiser→X	41.0	VERB	3	
+marxiste-léniniste	marxisme-léninisme	5	27	manual: Rougemont		corpus family	5.4	NOUN	5	
+masculiniser	masculin	1	37	iser → ∅	98	Xiser→X	37.0	VERB	1	
+masochiste	masochisme	33	42	iste → isme	246	Xiste→Xisme	1.273	ADJ;NOUN	33	shared_lemma_pos
+masquer	masque	96	138	er → e	260	X→X	1.438	VERB	96	
+massacrer	massacre	48	74	er → e	260	X→X	1.542	VERB	48	
+masser	massif	26	154	ser → sif	19	X→Xif	5.923	VERB	26	short_stem
+massivement	massif	5	154	ment → ∅	1815	Xment→X	30.8	ADV	5	
+matérialiser	matériel	21	1179	aliser → el	41	Xiser→X	56.143	VERB	21	
+matériellement	matériel	94	1179	ment → ∅	1815	Xment→X	12.543	ADV	94	
+mathématicien	mathématique	50	128	icien → ique	110	Xien→X	2.56	ADJ;NOUN	50	shared_lemma_pos
+mathématiquement	mathématique	2	128	ment → ∅	1815	Xment→X	64.0	ADV	2	
+mathématiser	mathématique	1	128	atiser → atique	20	Xiser→X	128.0	VERB	1	
+matinal	matin	9	550	nal → n	21	Xal→X	61.111	ADJ	9	
+méandrique	méandre	1	15	ique → e	714	Xique→X	15.0	ADJ	1	
+mécaniquement	mécanique	32	288	ment → ∅	1815	Xment→X	9.0	ADV	32	
+méchamment	méchant	16	152	amment → ant	42	Xment→X	9.5	ADV	16	
+mécher	méchant	4	152	her → hant	20	X→X	38.0	VERB	4	short_stem
+méconnu	méconnaître	10	96	lemma		inflection	9.6	ADJ;VERB	10	
+médiatiser	médiat	2	4	iser → ∅	98	Xiser→X	2.0	VERB	2	
+médiocrement	médiocre	14	94	ment → ∅	1815	Xment→X	6.714	ADV	14	
+méditer	méditation	120	144	ter → tation	204	X→Xion	1.2	VERB	120	
+méfier	méfiance	126	246	er → ance	79	X→Xance	1.952	VERB	126	
+mélancolique	mélancolie	49	89	ique → ie	1328	Xique→X	1.816	ADJ	49	
+mélanger	mélange	50	149	er → e	260	X→X	2.98	VERB	50	
+mêlé	mêler	8	392	lemma		inflection	49.0	ADJ;VERB	8	
+mélodieux	mélodie	5	73	eux → e	313	Xeux→X	14.6	ADJ	5	
+mélodique	mélodie	3	73	dique → die	19	Xique→X	24.333	ADJ	3	
+menaçant	menacer	61	704	lemma		inflection	11.541	ADJ;VERB	61	
+menée	mener	14	586	lemma		inflection	41.857	ADJ;NOUN;VERB	14	
+mensonger	mensonge	20	461	ger → ge	24	Xer→X	23.05	ADJ	20	
+méprisable	mépriser	42	171	able → er	639	Xable→X	4.071	ADJ	42	
+méprisant	mépriser	18	171	lemma		inflection	9.5	ADJ;VERB	18	
+mercantile	mercantilisme	3	5	e → isme	344	X→Xisme	1.667	ADJ	3	
+merveilleusement	merveilleux	49	171	ment → ∅	1815	Xment→X	3.49	ADV	49	
+métallurgique	métallurgie	1	13	gique → gie	362	Xique→X	13.0	ADJ	1	
+métamorphoser	métamorphose	13	77	er → e	260	X→X	5.923	VERB	13	
+métaphorique	métaphore	24	162	ique → e	714	Xique→X	6.75	ADJ	24	
+métaphysicien	métaphysique	16	269	icien → ique	110	Xien→X	16.812	ADJ;NOUN	16	shared_lemma_pos
+méthodique	méthode	66	808	ique → e	714	Xique→X	12.242	ADJ	66	
+méticuleusement	méticuleux	21	37	ment → ∅	1815	Xment→X	1.762	ADV	21	
+meubler	meuble	18	82	er → e	260	X→X	4.556	VERB	18	
+microcosmique	microcosme	2	48	ique → e	714	Xique→X	24.0	ADJ	2	
+militairement	militaire	23	896	ment → ∅	1815	Xment→X	38.957	ADV	23	
+militer	militant	77	239	er → ant	661	X→X	3.104	VERB	77	
+minéraliser	minéral	1	26	iser → ∅	98	Xiser→X	26.0	VERB	1	
+minuter	minute	4	80	er → e	260	X→X	20.0	VERB	4	
+minutieusement	minutieux	23	46	ment → ∅	1815	Xment→X	2.0	ADV	23	
+miraculeusement	miraculeux	5	53	ment → ∅	1815	Xment→X	10.6	ADV	5	
+misérablement	misérable	1	68	ment → ∅	1815	Xment→X	68.0	ADV	1	
+mitrailler	mitrailleur	9	27	r → ur	1533	X→Xeur	3.0	VERB	9	
+mobilisable	mobiliser	11	96	able → er	639	Xable→X	8.727	ADJ	11	
+modérément	modéré	4	39	ment → ∅	1815	Xment→X	9.75	ADV	4	
+modérer	modération	15	25	rer → ration	213	X→Xion	1.667	VERB	15	
+moderniste	modernisme	5	18	iste → isme	246	Xiste→Xisme	3.6	NOUN	5	shared_lemma_pos
+modestement	modeste	17	135	ment → ∅	1815	Xment→X	7.941	ADV	17	
+modifiable	modifier	3	281	able → er	639	Xable→X	93.667	ADJ	3	
+modifié	modifier	1	281	lemma		inflection	281.0	ADJ;VERB	1	
+moelleux	moelle	4	16	eux → e	313	Xeux→X	4.0	ADJ	4	
+moléculaire	molécule	2	4	aire → e	273	Xaire→X	2.0	ADJ	2	
+mollement	mou	1	23	ment → ∅	1815	Xment→X	23.0	ADV	1	
+momentanément	momentané	8	14	ment → ∅	1815	Xment→X	1.75	ADV	8	
+monadique	monade	1	14	ique → e	714	Xique→X	14.0	ADJ	1	
+monarchique	monarchie	26	131	hique → hie	209	Xique→X	5.038	ADJ	26	
+monarchiste	monarchie	6	131	iste → ie	279	Xiste→X	21.833	ADJ;NOUN	6	shared_lemma_pos
+mondial	monde	1019	6288	ial → e	42	Xal→X	6.171	ADJ	1019	
+monogamique	monogamie	5	13	mique → mie	166	Xique→X	2.6	ADJ	5	
+monologuer	monologue	5	17	er → e	260	X→X	3.4	VERB	5	
+monothéiste	monothéisme	4	9	iste → isme	246	Xiste→Xisme	2.25	ADJ;NOUN	4	shared_lemma_pos
+monstrueusement	monstrueux	1	116	ment → ∅	1815	Xment→X	116.0	ADV	1	
+monstruosité	monstrueux	15	116	osité → eux	54	Xité→X	7.733	NOUN	15	
+montagneux	montagne	16	179	neux → ne	46	Xeux→X	11.188	ADJ	16	
+montant	monter	29	416	ant → er	661	X→X	14.345	ADJ;NOUN;VERB	29	
+monumental	monument	66	88	ental → ent	22	Xal→X	1.333	ADJ	66	
+moralement	moral	121	1314	ment → ∅	1815	Xment→X	10.86	ADV	121	
+mordant	mordre	5	59	lemma		inflection	11.8	ADJ;VERB	5	
+morphologique	morphologie	1	3	gique → gie	362	Xique→X	3.0	ADJ	1	
+mortellement	mortel	34	440	ment → ∅	1815	Xment→X	12.941	ADV	34	
+mortifier	mortification	4	9	fier → fication	157	X→Xion	2.25	VERB	4	
+mouler	moule	6	16	er → e	260	X→X	2.667	VERB	6	
+mourant	mourir	4	1301	ant → ir	26	X→X	325.25	ADJ;NOUN;VERB	4	
+moyennement	moyen	1	2576	ment → ∅	1815	Xment→X	2576.0	ADV	1	
+mugir	mugissement	2	3	ir → issement	188	X→Xment	1.5	VERB	2	short_stem
+multilatéralement	multilatéral	1	19	ment → ∅	1815	Xment→X	19.0	ADV	1	
+multiplement	multiple	1	129	ment → ∅	1815	Xment→X	129.0	ADV	1	
+muni	munir	2	34	lemma		inflection	17.0	ADJ;VERB	2	
+mural	mur	4	223	al → ∅	75	Xal→X	55.75	ADJ	4	short_stem
+mûrement	mûr	3	46	ment → ∅	1815	Xment→X	15.333	ADV	3	
+musculaire	muscle	2	9	ulaire → le	14	Xaire→X	4.5	ADJ	2	
+musical	musique	145	698	cal → que	14	Xal→X	4.814	ADJ	145	
+musiquer	musique	2	698	er → e	260	X→X	349.0	VERB	2	
+mutuellement	mutuel	78	142	ment → ∅	1815	Xment→X	1.821	ADV	78	
+mystérieusement	mystérieux	24	225	ment → ∅	1815	Xment→X	9.375	ADV	24	
+mystifier	mystification	3	38	fier → fication	157	X→Xion	12.667	VERB	3	
+mystiquement	mystique	1	1499	ment → ∅	1815	Xment→X	1499.0	ADV	1	
+mythifier	mythification	4	7	fier → fication	157	X→Xion	1.75	VERB	4	
+mythique	mythe	152	1829	ique → e	714	Xique→X	12.033	ADJ	152	
+mythologique	mythologie	22	110	gique → gie	362	Xique→X	5.0	ADJ	22	
+naissant	naître	73	2074	lemma		inflection	28.411	ADJ;VERB	73	
+naïvement	naïf	38	249	ment → ∅	1815	Xment→X	6.553	ADV	38	
+napper	nappe	3	22	er → e	260	X→X	7.333	VERB	3	
+narcissique	narcissisme	6	35	ique → isme	304	Xique→Xisme	5.833	ADJ	6	
+narcissiste	narcissisme	3	35	iste → isme	246	Xiste→Xisme	11.667	ADJ	3	
+narrateur	narratif	4	9	eur → if	227	Xeur→Xif	2.25	NOUN	4	
+narration	narratif	3	9	ation → atif	198	Xion→Xif	3.0	NOUN	3	
+natif	nation	42	2983	atif → ation	200	Xif→X	71.024	ADJ	42	short_stem
+national-socialiste	national-socialisme	48	90	manual: Rougemont		corpus family	1.875	NOUN	48	
+nationale-socialiste	national-socialisme	39	90	manual: Rougemont		corpus family	2.308		39	
+nationalement	national	3	2332	ment → ∅	1815	Xment→X	777.333	ADV	3	
+nationales-socialistes	national-socialisme	6	90	manual: Rougemont		corpus family	15.0		6	
+nationalisé	nationalisation	7	46	manual: Rougemont		corpus family	6.571	ADJ;VERB	7	
+nationaliser	nationalisation	33	46	manual: Rougemont		corpus family	1.394	VERB	33	
+nationaliste	nationalisme	413	673	iste → isme	246	Xiste→Xisme	1.63	ADJ;NOUN	413	shared_lemma_pos
+naturaliser	naturel	11	1284	aliser → el	41	Xiser→X	116.727	VERB	11	
+naturiste	naturisme	4	10	iste → isme	246	Xiste→Xisme	2.5	NOUN	4	shared_lemma_pos
+naufrager	naufrage	1	19	er → e	260	X→X	19.0	VERB	1	
+naviguer	navigation	11	25	uer → ation	18	X→Xion	2.273	VERB	11	
+navrer	navrant	4	6	er → ant	661	X→X	1.5	VERB	4	
+né	naître	27	2074	lemma		inflection	76.815	ADJ;VERB	27	
+nécessairement	nécessaire	460	1256	ment → ∅	1815	Xment→X	2.73	ADV	460	
+négativement	négatif	6	306	ment → ∅	1815	Xment→X	51.0	ADV	6	
+négligé	négliger	19	274	lemma		inflection	14.421	ADJ;VERB	19	
+négligeable	négliger	43	274	able → r	26	Xable→X	6.372	ADJ	43	
+négligemment	négligent	5	9	emment → ent	45	Xment→X	1.8	ADV	5	
+négocier	négociation	30	53	er → ation	1592	X→Xion	1.767	VERB	30	
+neiger	neige	16	76	er → e	260	X→X	4.75	VERB	16	
+neigeux	neige	9	76	eux → e	313	Xeux→X	8.444	ADJ	9	
+nerveusement	nerveux	2	55	ment → ∅	1815	Xment→X	27.5	ADV	2	
+neurasthénique	neurasthénie	12	23	ique → ie	1328	Xique→X	1.917	ADJ	12	
+niable	nier	11	623	able → er	639	Xable→X	56.636	ADJ	11	short_stem
+nié	nier	5	623	lemma		inflection	124.6	ADJ;VERB	5	
+nihiliste	nihilisme	23	32	iste → isme	246	Xiste→Xisme	1.391	ADJ;NOUN	23	shared_lemma_pos
+nirvanique	nirvana	6	13	ique → a	28	Xique→X	2.167		6	unknown_form
+niveler	nivellement	11	29	ler → llement	28	X→Xment	2.636	VERB	11	
+noblement	noble	11	229	ment → ∅	1815	Xment→X	20.818	ADV	11	
+nocivité	nocif	17	30	vité → f	95	Xité→X	1.765	NOUN	17	
+nominalisme	nominal	2	5	isme → ∅	201	Xisme→X	2.5	NOUN	2	
+nominer	nomination	5	23	ner → nation	96	X→Xion	4.6	VERB	5	
+normalement	normal	135	544	ment → ∅	1815	Xment→X	4.03	ADV	135	
+normaliser	normal	10	544	iser → ∅	98	Xiser→X	54.4	VERB	10	
+normativité	normatif	1	21	vité → f	95	Xité→X	21.0	NOUN	1	
+nostalgiquement	nostalgique	2	57	ment → ∅	1815	Xment→X	28.5	ADV	2	
+noué	nouer	18	157	lemma		inflection	8.722	ADJ;VERB	18	
+nourri	nourrir	25	415	lemma		inflection	16.6	ADJ;VERB	25	
+nouvellement	nouveau	13	4119	ment → ∅	1815	Xment→X	316.846	ADV	13	
+nuageux	nuage	4	112	eux → e	313	Xeux→X	28.0	ADJ	4	
+nuancer	nuance	30	144	er → e	260	X→X	4.8	VERB	30	
+numériquement	numérique	6	18	ment → ∅	1815	Xment→X	3.0	ADV	6	
+nymphique	nymphe	2	5	ique → e	714	Xique→X	2.5		2	unknown_form
+obéissant	obéir	5	311	lemma		inflection	62.2	ADJ;VERB	5	
+objectivement	objectif	91	556	ment → ∅	1815	Xment→X	6.11	ADV	91	
+obligatoirement	obligatoire	14	126	ment → ∅	1815	Xment→X	9.0	ADV	14	
+obligeant	obliger	2	491	ant → r	23	X→X	245.5	ADJ;NOUN;VERB	2	
+obliquement	oblique	7	27	ment → ∅	1815	Xment→X	3.857	ADV	7	
+obscurantiste	obscurantisme	4	26	iste → isme	246	Xiste→Xisme	6.5	ADJ;NOUN	4	shared_lemma_pos
+obscurément	obscur	92	321	ément → e	26	Xment→X	3.489	ADV	92	
+obséder	obsession	95	116	éder → ession	10	X→Xion	1.221	VERB	95	short_stem
+observable	observer	3	461	able → er	639	Xable→X	153.667	ADJ	3	
+observant	observer	1	461	lemma		inflection	461.0	ADJ;NOUN;VERB	1	
+observé	observer	5	461	lemma		inflection	92.2	ADJ;VERB	5	
+obsessif	obsession	3	116	sif → sion	81	Xif→X	38.667	ADJ	3	
+obsessionnel	obsession	1	116	ionnel → ion	202	Xel→X	116.0	ADJ	1	
+obstinément	obstiné	16	35	ment → ∅	1815	Xment→X	2.188	ADV	16	
+occasionnel	occasion	27	481	ionnel → ion	202	Xel→X	17.815	ADJ	27	
+occasionner	occasion	6	481	ionner → ion	92	X→X	80.167	VERB	6	
+occidentaliser	occidental	17	1402	iser → ∅	98	Xiser→X	82.471	VERB	17	
+occupé	occuper	39	723	lemma		inflection	18.538	ADJ;VERB	39	
+océanique	océan	10	174	ique → ∅	189	Xique→X	17.4	ADJ	10	
+odieusement	odieux	1	31	ment → ∅	1815	Xment→X	31.0	ADV	1	
+œcuménicité	œcuménique	3	144	cité → que	86	Xité→X	48.0	NOUN	3	
+offenser	offensif	24	28	ser → sif	19	X→Xif	1.167	VERB	24	
+officialiser	officiel	1	456	aliser → el	41	Xiser→X	456.0	VERB	1	
+officiellement	officiel	96	456	ment → ∅	1815	Xment→X	4.75	ADV	96	
+officieux	office	9	120	ieux → e	29	Xieux→X	13.333	ADJ	9	
+oligarchique	oligarchie	4	22	hique → hie	209	Xique→X	5.5	ADJ	4	
+ombrager	ombrage	2	9	er → e	260	X→X	4.5	VERB	2	
+ombreux	ombre	2	395	reux → re	36	Xeux→X	197.5	ADJ	2	short_stem
+onaniste	onanisme	1	4	iste → isme	246	Xiste→Xisme	4.0	ADJ;NOUN	1	shared_lemma_pos
+onduler	ondulation	13	20	uler → ulation	60	X→Xion	1.538	VERB	13	short_stem
+opacité	opaque	2	19	cité → que	86	Xité→X	9.5	NOUN	2	short_stem
+opérant	opérer	1	386	lemma		inflection	386.0	ADJ;VERB	1	
+opératif	opération	7	225	atif → ation	200	Xif→X	32.143	ADJ	7	
+opérationnel	opération	21	225	ionnel → ion	202	Xel→X	10.714	ADJ	21	
+opéré	opérer	16	386	lemma		inflection	24.125	ADJ;NOUN;VERB	16	
+opiner	opinion	5	835	er → ion	181	X→Xion	167.0	VERB	5	
+opiniâtrement	opiniâtre	2	4	ment → ∅	1815	Xment→X	2.0	ADV	2	
+opiniâtreté	opiniâtre	1	4	eté → e	27	Xté→X	4.0	NOUN	1	
+opportunément	opportun	8	76	ément → e	26	Xment→X	9.5	ADV	8	
+opportuniste	opportunisme	39	50	iste → isme	246	Xiste→Xisme	1.282	ADJ;NOUN	39	shared_lemma_pos
+opportunité	opportun	38	76	nité → n	90	Xité→X	2.0	NOUN	38	
+opposable	opposer	2	1693	able → er	639	Xable→X	846.5	ADJ	2	
+opposant	opposer	62	1693	ant → er	661	X→X	27.306	ADJ;NOUN;VERB	62	
+oppressif	oppression	23	71	sif → sion	81	Xif→X	3.087	ADJ	23	
+opprimer	oppression	67	71	imer → ession	11	X→Xion	1.06	VERB	67	
+opter	option	29	164	pter → ption	13	X→Xion	5.655	VERB	29	short_stem
+optimaliser	optimal	2	14	iser → ∅	98	Xiser→X	7.0	VERB	2	
+optimiser	optimisation	1	4	er → ation	1592	X→Xion	4.0	VERB	1	
+optionnel	option	2	164	ionnel → ion	202	Xel→X	82.0	ADJ	2	short_stem
+orageux	orage	31	88	eux → e	313	Xeux→X	2.839	ADJ	31	
+oralement	oral	2	17	ment → ∅	1815	Xment→X	8.5	ADV	2	
+orbiter	orbite	2	11	er → e	260	X→X	5.5	VERB	2	
+orchestral	orchestre	1	73	tral → tre	11	Xal→X	73.0	ADJ	1	
+orchestrer	orchestre	7	73	er → e	260	X→X	10.429	VERB	7	
+ordinairement	ordinaire	22	154	ment → ∅	1815	Xment→X	7.0	ADV	22	
+ordonnancer	ordonnance	4	61	er → e	260	X→X	15.25	VERB	4	
+ordonné	ordonner	13	335	lemma		inflection	25.769	ADJ;VERB	13	
+ordurier	ordure	4	20	rier → re	57	Xier→X	5.0	ADJ	4	
+organiser	organisation	626	681	er → ation	1592	X→Xion	1.088	VERB	626	
+orientaliser	oriental	1	251	iser → ∅	98	Xiser→X	251.0	VERB	1	
+orienté	orienter	4	321	lemma		inflection	80.25	ADJ;VERB	4	
+originaire	origine	15	1468	aire → e	273	Xaire→X	97.867	ADJ	15	
+originel	origine	293	1468	el → e	23	Xel→X	5.01	ADJ	293	
+ornemental	ornement	2	55	ental → ent	22	Xal→X	27.5	ADJ	2	
+osciller	oscillation	11	25	ler → lation	124	X→Xion	2.273	VERB	11	
+osé	oser	3	744	lemma		inflection	248.0	ADJ;VERB	3	
+osmotique	osmose	1	8	tique → se	94	Xique→X	8.0	ADJ	1	
+outiller	outillage	2	10	ller → llage	139	X→Xage	5.0	VERB	2	
+outrager	outrage	3	21	er → e	260	X→X	7.0	VERB	3	
+outrageux	outrage	1	21	eux → e	313	Xeux→X	21.0	ADJ	1	
+outrancier	outrance	1	23	ier → e	435	Xier→X	23.0	ADJ	1	
+ouvert	ouvrir	204	986	lemma		inflection	4.833	ADJ;VERB	204	
+# ouvrager	ouvrage	10	961	er → e	260	X→X	96.1	VERB	10	
+ovationner	ovation	2	4	ionner → ion	92	X→X	2.0	VERB	2	
+ozoner	ozone	4	22	er → e	260	X→X	5.5	VERB	4	
+pacificateur	pacifier	9	16	manual: Rougemont		corpus family	1.778	ADJ;NOUN	9	
+pacification	pacifier	7	16	manual: Rougemont		corpus family	2.286	NOUN	7	
+pacifié	pacifier	9	16	manual: Rougemont		corpus family	1.778	ADJ;VERB	9	
+pacifiquement	pacifique	2	152	ment → ∅	1815	Xment→X	76.0	ADV	2	
+paisiblement	paisible	22	74	ment → ∅	1815	Xment→X	3.364	ADV	22	
+pallier	palliatif	1	3	er → atif	109	X→Xif	3.0	VERB	1	
+palpitant	palpiter	6	20	lemma		inflection	3.333	ADJ;VERB	6	
+pangermanique	pangermanisme	1	2	anique → anisme	10	Xique→Xisme	2.0	ADJ	1	
+panslave	panslavisme	2	4	e → isme	344	X→Xisme	2.0	ADJ	2	
+panthéiste	panthéisme	6	10	iste → isme	246	Xiste→Xisme	1.667	ADJ;NOUN	6	shared_lemma_pos
+papal	pape	17	225	al → e	230	Xal→X	13.235	ADJ	17	short_stem
+parabolique	parabole	5	114	ique → e	714	Xique→X	22.8	ADJ	5	
+parachuter	parachute	4	7	er → e	260	X→X	1.75	VERB	4	
+parader	parade	2	42	ader → ade	18	X→X	21.0	VERB	2	short_stem
+paradoxal	paradoxe	186	460	al → e	230	Xal→X	2.473	ADJ	186	
+parallèlement	parallèle	44	156	ment → ∅	1815	Xment→X	3.545	ADV	44	
+paralléliste	parallélisme	1	61	iste → isme	246	Xiste→Xisme	61.0	ADJ	1	
+paralysant	paralyser	14	116	lemma		inflection	8.286	ADJ;VERB	14	
+paralytique	paralyser	2	116	tique → ser	10	Xique→X	58.0	ADJ;NOUN	2	
+parapher	paraphe	2	5	er → e	260	X→X	2.5	VERB	2	
+parasiter	parasite	1	24	er → e	260	X→X	24.0	VERB	1	
+parcellaire	parcelle	6	32	aire → e	273	Xaire→X	5.333	ADJ	6	
+pardonnable	pardonner	6	120	able → er	639	Xable→X	20.0	ADJ	6	
+parjurer	parjure	1	4	er → e	260	X→X	4.0	VERB	1	
+parlant	parler	10	4462	lemma		inflection	446.2	ADJ;VERB	10	
+parlé	parler	7	4462	lemma		inflection	637.429	ADJ;VERB	7	
+parodique	parodie	1	6	dique → die	19	Xique→X	6.0	ADJ	1	
+paroissial	paroisse	4	90	ial → e	42	Xal→X	22.5	ADJ	4	
+partagé	partager	9	333	lemma		inflection	37.0	ADJ;VERB	9	
+participatif	participation	1	393	atif → ation	200	Xif→X	393.0	ADJ	1	
+participer	participation	331	393	er → ation	1592	X→Xion	1.187	VERB	331	
+particulariser	particularité	3	42	iser → ité	199	Xiser→Xité	14.0	VERB	3	
+partiellement	partiel	55	125	ment → ∅	1815	Xment→X	2.273	ADV	55	
+parvenu	parvenir	17	433	lemma		inflection	25.471	ADJ;NOUN;VERB	17	
+passionnel	passion	137	3154	ionnel → ion	202	Xel→X	23.022	ADJ	137	
+passionnément	passionné	60	127	ment → ∅	1815	Xment→X	2.117	ADV	60	
+passivement	passif	10	80	ment → ∅	1815	Xment→X	8.0	ADV	10	
+pasticher	pastiche	3	12	er → e	260	X→X	4.0	VERB	3	
+paternellement	paternel	2	18	ment → ∅	1815	Xment→X	9.0	ADV	2	
+pâteux	pâte	1	5	eux → e	313	Xeux→X	5.0	ADJ	1	short_stem
+pathétiquement	pathétique	8	99	ment → ∅	1815	Xment→X	12.375	ADV	8	
+patiemment	patient	18	51	emment → ent	45	Xment→X	2.833	ADV	18	
+patriarcat	patriarcal	2	29	t → l	60	Xat→Xal	14.5	NOUN	2	
+patronal	patron	26	77	nal → n	21	Xal→X	2.962	ADJ	26	
+pâturer	pâturage	3	27	er → age	2018	X→Xage	9.0	VERB	3	
+pauvrement	pauvre	10	428	ment → ∅	1815	Xment→X	42.8	ADV	10	
+payable	payer	2	503	able → er	639	Xable→X	251.5	ADJ	2	short_stem
+payant	payer	16	503	lemma		inflection	31.438	ADJ;VERB	16	
+pédaler	pédale	6	8	er → e	260	X→X	1.333	VERB	6	
+peiner	peine	13	372	er → e	260	X→X	28.615	VERB	13	
+peint	peindre	33	141	lemma		inflection	4.273	ADJ;VERB	33	
+péjoration	péjoratif	1	6	ation → atif	198	Xion→Xif	6.0	NOUN	1	
+pénaliser	pénal	5	17	iser → ∅	98	Xiser→X	3.4	VERB	5	
+penchant	pencher	35	90	hant → her	20	X→X	2.571	ADJ;NOUN;VERB	35	
+pendulaire	pendule	10	13	aire → e	273	Xaire→X	1.3	ADJ	10	
+pénétrant	pénétrer	47	234	lemma		inflection	4.979	ADJ;VERB	47	
+pénétré	pénétrer	5	234	lemma		inflection	46.8	ADJ;VERB	5	
+péniblement	pénible	8	48	ment → ∅	1815	Xment→X	6.0	ADV	8	
+perçant	percer	6	75	lemma		inflection	12.5	ADJ;VERB	6	
+percher	perche	1	6	er → e	260	X→X	6.0	VERB	1	
+perdant	perdre	11	2332	ant → re	23	X→X	212.0	ADJ;NOUN;VERB	11	
+pérégriner	pérégrination	2	4	ner → nation	96	X→Xion	2.0	VERB	2	
+perfectionner	perfection	31	101	ionner → ion	92	X→X	3.258	VERB	31	
+périssable	périr	5	120	ssable → r	31	Xable→X	24.0	ADJ	5	
+perler	perle	5	24	er → e	260	X→X	4.8	VERB	5	
+permissif	permission	1	53	sif → sion	81	Xif→X	53.0	ADJ	1	
+permuter	permutation	6	15	ter → tation	204	X→Xion	2.5	VERB	6	
+pérorer	péroraison	2	5	er → aison	26	X→Xaison	2.5	VERB	2	
+perpétuellement	perpétuel	51	339	ment → ∅	1815	Xment→X	6.647	ADV	51	
+persévérant	persévérer	4	39	ant → er	661	X→X	9.75	ADJ;NOUN;VERB	4	
+personnaliste	personnalisme
+personnalistes	personnalisme
+persuadé	persuader	5	239	lemma		inflection	47.8	ADJ;VERB	5	
+persuasif	persuasion	6	19	sif → sion	81	Xif→X	3.167	ADJ	6	
+pesant	peser	61	200	ant → er	661	X→X	3.279	ADJ;NOUN;VERB	61	short_stem
+pétiller	pétillant	1	2	ler → lant	95	X→X	2.0	VERB	1	
+pharaonique	pharaon	1	18	ique → ∅	189	Xique→X	18.0	ADJ	1	
+phénoménologique	phénoménologie	1	10	gique → gie	362	Xique→X	10.0	ADJ	1	
+philanthropique	philanthrope	30	47	ique → e	714	Xique→X	1.567	ADJ	30	
+philologique	philologie	1	9	gique → gie	362	Xique→X	9.0	ADJ	1	
+philosopher	philosophe	15	624	er → e	260	X→X	41.6	VERB	15	
+philosophique	philosophie	368	605	phique → phie	170	Xique→X	1.644	ADJ	368	
+photographier	photographie	10	25	hier → hie	24	X→X	2.5	VERB	10	
+photographique	photographie	6	25	phique → phie	170	Xique→X	4.167	ADJ	6	
+physicien	physique	139	793	icien → ique	110	Xien→X	5.705	NOUN	139	shared_lemma_pos
+physiognomoniste	physiognomonie	4	6	iste → ie	279	Xiste→X	1.5	NOUN	4	shared_lemma_pos
+physiologiquement	physiologique	3	73	ment → ∅	1815	Xment→X	24.333	ADV	3	
+physiologisme	physiologique	2	73	ogisme → ogique	19	Xisme→Xique	36.5		2	unknown_form
+physionomique	physionomie	9	18	mique → mie	166	Xique→X	2.0	ADJ	9	
+physionomiste	physionomie	6	18	iste → ie	34	Xiste→X	3.0	ADJ	6	
+picturalité	pictural	1	13	ité → ∅	489	Xité→X	13.0		1	unknown_form
+pieusement	pieux	7	87	ment → ∅	1815	Xment→X	12.429	ADV	7	
+piller	pillage	34	35	ller → llage	139	X→Xage	1.029	VERB	34	short_stem
+piloter	pilote	12	17	er → e	260	X→X	1.417	VERB	12	
+piocher	pioche	6	9	er → e	260	X→X	1.5	VERB	6	
+piquant	piquer	9	59	uant → uer	20	X→X	6.556	ADJ;NOUN;VERB	9	short_stem
+pister	piste	4	58	er → e	260	X→X	14.5	VERB	4	
+pitoyablement	pitoyable	2	48	ment → ∅	1815	Xment→X	24.0	ADV	2	
+placé	placer	2	422	lemma		inflection	211.0	ADJ;VERB	2	
+placidité	placide	1	6	ité → e	365	Xité→X	6.0	NOUN	1	
+planifier	planification	12	30	fier → fication	157	X→Xion	2.5	VERB	12	
+plaquer	plaque	16	17	er → e	260	X→X	1.062	VERB	16	
+platement	plat	10	146	ment → ∅	1815	Xment→X	14.6	ADV	10	
+plébiscitaire	plébiscite	5	33	aire → e	273	Xaire→X	6.6	ADJ	5	
+plébisciter	plébiscite	6	33	er → e	260	X→X	5.5	VERB	6	
+ploutocratique	ploutocrate	3	14	ique → e	714	Xique→X	4.667	ADJ	3	
+plural	pluralité	1	117	 → ité	495	X→Xité	117.0	ADJ	1	
+poétiquement	poétique	3	249	ment → ∅	1815	Xment→X	83.0	ADV	3	
+pointu	pointe	34	80	u → e	27	Xu→X	2.353	ADJ	34	
+polémiquer	polémique	2	303	er → e	260	X→X	151.5	VERB	2	
+policer	police	1	326	er → e	260	X→X	326.0	VERB	1	
+poliment	poli	28	132	ment → ∅	1815	Xment→X	4.714	ADV	28	
+politesse	poli	58	132	tesse → ∅	11	Xesse→X	2.276	NOUN	58	
+politiquement	politique	103	6333	ment → ∅	1815	Xment→X	61.485	ADV	103	
+politologique	politologie	1	6	gique → gie	362	Xique→X	6.0	ADJ	1	
+polluer	pollution	45	276	uer → ution	23	X→Xion	6.133	VERB	45	
+polyphonique	polyphonie	3	4	onique → onie	58	Xique→X	1.333	ADJ	3	
+polythéiste	polythéisme	3	8	iste → isme	246	Xiste→Xisme	2.667	ADJ;NOUN	3	shared_lemma_pos
+pomper	pompe	2	29	er → e	260	X→X	14.5	VERB	2	
+pompeux	pompe	11	29	eux → e	313	Xeux→X	2.636	ADJ	11	
+ponctualité	ponctuel	1	9	alité → el	120	Xité→X	9.0	NOUN	1	
+ponctuellement	ponctuel	1	9	ment → ∅	1815	Xment→X	9.0	ADV	1	
+pornographique	pornographie	4	11	phique → phie	170	Xique→X	2.75	ADJ	4	
+portant	porter	1	1582	lemma		inflection	1582.0	ADJ;VERB	1	
+portatif	porter	4	1582	atif → er	109	Xif→X	395.5	ADJ	4	
+porté	porter	4	1582	lemma		inflection	395.5	ADJ;VERB	4	
+posé	poser	15	1973	lemma		inflection	131.533	ADJ;VERB	15	
+positivement	positif	9	251	ment → ∅	1815	Xment→X	27.889	ADV	9	
+possédant	posséder	28	634	dant → der	27	X→X	22.643	ADJ;NOUN;VERB	28	
+possessif	possession	2	182	sif → sion	81	Xif→X	91.0	ADJ	2	
+possiblement	possible	14	1740	ment → ∅	1815	Xment→X	124.286	ADV	14	
+postal	poste	14	150	tal → te	21	Xal→X	10.714	ADJ	14	short_stem
+potentialiser	potentiel	4	82	aliser → el	41	Xiser→X	20.5	VERB	4	
+potentiellement	potentiel	10	82	ment → ∅	1815	Xment→X	8.2	ADV	10	
+poudrer	poudre	1	17	er → e	260	X→X	17.0	VERB	1	
+poussé	pousser	12	707	lemma		inflection	58.917	ADJ;VERB	12	
+pragmatiste	pragmatisme	2	13	iste → isme	246	Xiste→Xisme	6.5	NOUN	2	shared_lemma_pos
+pratiquement	pratique	520	950	ment → ∅	1815	Xment→X	1.827	ADV	520	
+pratiquer	pratique	178	950	er → e	260	X→X	5.337	VERB	178	
+préalablement	préalable	26	121	ment → ∅	1815	Xment→X	4.654	ADV	26	
+précautionneux	précaution	1	93	neux → ∅	30	Xeux→X	93.0	ADJ	1	
+précédemment	précédent	11	201	emment → ent	45	Xment→X	18.273	ADV	11	
+précieusement	précieux	1	178	ment → ∅	1815	Xment→X	178.0	ADV	1	
+préétabli	préétablir	2	15	lemma		inflection	7.5	ADJ;VERB	2	
+préexister	préexistant	10	11	ster → stant	12	X→X	1.1	VERB	10	
+préfacer	préface	3	109	er → e	260	X→X	36.333	VERB	3	
+préférable	préférer	31	470	able → er	639	Xable→X	15.161	ADJ	31	
+préféré	préférer	22	470	lemma		inflection	21.364	ADJ;VERB	22	
+préférentiel	préférence	2	109	tiel → ce	56	Xiel→X	54.5	ADJ	2	
+préformé	préformer	2	12	lemma		inflection	6.0	ADJ;VERB	2	
+prématurément	prématuré	1	72	ment → ∅	1815	Xment→X	72.0	ADV	1	
+prenant	prendre	1	3663	lemma		inflection	3663.0	ADJ;VERB	1	
+présager	présage	1	4	er → e	260	X→X	4.0	VERB	1	
+présenté	présenter	1	728	lemma		inflection	728.0	ADJ;VERB	1	
+présentement	présent	15	902	ment → ∅	1815	Xment→X	60.133	ADV	15	
+présidentiel	présidence	17	55	tiel → ce	56	Xiel→X	3.235	ADJ	17	
+présomptif	présomption	1	8	if → ion	438	Xif→X	8.0	ADJ	1	
+pressenti	pressentir	11	189	lemma		inflection	17.182	ADJ;VERB	11	
+prester	prestation	1	5	ter → tation	204	X→Xion	5.0	VERB	1	
+prestigieux	prestige	54	289	ieux → e	29	Xieux→X	5.352	ADJ	54	
+présumé	présumer	2	9	lemma		inflection	4.5	ADJ;VERB	2	
+présupposer	présupposition	7	13	ser → sition	22	X→Xion	1.857	VERB	7	
+prêté	prêter	3	261	lemma		inflection	87.0	ADJ;VERB	3	
+prétendu	prétendre	98	857	lemma		inflection	8.745	ADJ;VERB	98	
+prétexter	prétexte	39	349	er → e	260	X→X	8.949	VERB	39	
+prévention	préventif	17	36	ion → if	434	Xion→Xif	2.118	NOUN	17	
+préventivement	préventif	1	36	ment → ∅	1815	Xment→X	36.0	ADV	1	
+prévisibilité	prévisible	2	68	ilité → le	264	Xité→X	34.0	NOUN	2	
+prévisionnel	prévision	19	225	ionnel → ion	202	Xel→X	11.842	ADJ	19	
+prévoyant	prévoir	4	905	lemma		inflection	226.25	ADJ;VERB	4	
+primairement	primaire	3	80	ment → ∅	1815	Xment→X	26.667	ADV	3	
+primitivement	primitif	11	458	ment → ∅	1815	Xment→X	41.636	ADV	11	
+princier	prince	16	493	ier → e	435	Xier→X	30.812	ADJ	16	
+principalement	principal	60	820	ment → ∅	1815	Xment→X	13.667	ADV	60	
+pris	prendre	1	3663	lemma		inflection	3663.0	ADJ;VERB	1	
+privatif	privation	7	30	atif → ation	200	Xif→X	4.286	ADJ	7	
+probabilité	probable	25	220	ilité → le	264	Xité→X	8.8	NOUN	25	
+probe	probité	4	15	e → ité	888	X→Xité	3.75	ADJ;VERB	4	
+prochainement	prochain	22	983	ment → ∅	1815	Xment→X	44.682	ADV	22	
+procréer	procréation	16	40	er → ation	1592	X→Xion	2.5	VERB	16	
+prodigieusement	prodigieux	5	53	ment → ∅	1815	Xment→X	10.6	ADV	5	
+productif	production	25	538	if → ion	438	Xif→X	21.52	ADJ	25	
+profaner	profanation	25	56	ner → nation	96	X→Xion	2.24	VERB	25	
+professionnellement	professionnel	4	259	ment → ∅	1815	Xment→X	64.75	ADV	4	
+professoral	professeur	9	512	oral → eur	12	Xal→X	56.889	ADJ	9	
+profitable	profiter	19	101	able → er	639	Xable→X	5.316	ADJ	19	
+# progresser	progressif	69	123	ser → sif	19	X→Xif	1.783	VERB	69	
+# progression	progressif	50	123	ion → if	434	Xion→Xif	2.46	NOUN	50	
+progressivement	progressif	78	123	ment → ∅	1815	Xment→X	1.577	ADV	78	
+prohiber	prohibition	6	14	er → ition	31	X→Xion	2.333	VERB	6	
+prohibitif	prohibition	3	14	itif → ition	23	Xif→Xion	4.667	ADJ	3	
+prolongé	prolonger	1	250	lemma		inflection	250.0	ADJ;VERB	1	
+promptement	prompt	6	29	ment → ∅	1815	Xment→X	4.833	ADV	6	
+promptitude	prompt	1	29	itude → ∅	117	Xitude→X	29.0	NOUN	1	
+promu	promouvoir	1	72	lemma		inflection	72.0	ADJ;VERB	1	
+proportionnel	proportion	20	188	ionnel → ion	202	Xel→X	9.4	ADJ	20	
+proportionner	proportion	9	188	ionner → ion	92	X→X	20.889	VERB	9	
+proposé	proposer	19	1347	lemma		inflection	70.895	ADJ;VERB	19	
+prosaïquement	prosaïque	9	13	ment → ∅	1815	Xment→X	1.444	ADV	9	
+prosaïsme	prosaïque	2	13	sme → que	323	Xisme→Xique	6.5	NOUN	2	
+prosodique	prosodie	1	7	dique → die	19	Xique→X	7.0	ADJ	1	
+prospection	prospectif	6	45	ion → if	434	Xion→Xif	7.5	NOUN	6	
+prostituer	prostitution	5	23	uer → ution	23	X→Xion	4.6	VERB	5	
+protestataire	protester	2	147	ataire → er	12	Xaire→X	73.5	ADJ;NOUN	2	
+prototyper	prototype	1	35	er → e	260	X→X	35.0	VERB	1	
+proverbial	proverbe	20	94	ial → e	42	Xal→X	4.7	ADJ	20	
+providentiel	providence	23	116	tiel → ce	56	Xiel→X	5.043	ADJ	23	
+provisoirement	provisoire	80	134	ment → ∅	1815	Xment→X	1.675	ADV	80	
+prudemment	prudent	33	145	emment → ent	45	Xment→X	4.394	ADV	33	
+psychanalyser	psychanalyse	4	124	er → e	260	X→X	31.0	VERB	4	
+psychanalytique	psychanalyse	2	124	tique → se	94	Xique→X	62.0	ADJ	2	
+psychiatrique	psychiatre	8	20	ique → e	714	Xique→X	2.5	ADJ	8	
+psychiquement	psychique	2	95	ment → ∅	1815	Xment→X	47.5	ADV	2	
+psychisme	psychique	6	95	isme → ique	304	Xisme→Xique	15.833	NOUN	6	
+psychologiquement	psychologique	19	341	ment → ∅	1815	Xment→X	17.947	ADV	19	
+publiquement	public	64	1298	ment → ∅	1815	Xment→X	20.281	ADV	64	
+puer	puant	1	5	er → ant	661	X→X	5.0	VERB	1	short_stem
+puérilement	puéril	3	64	ment → ∅	1815	Xment→X	21.333	ADV	3	
+puissamment	puissant	50	554	amment → ant	42	Xment→X	11.08	ADV	50	
+punitif	punition	2	16	itif → ition	23	Xif→Xion	8.0	ADJ	2	short_stem
+purement	pur	521	1141	ment → ∅	1815	Xment→X	2.19	ADV	521	
+purgatif	purger	6	11	atif → er	109	Xif→X	1.833	ADJ;NOUN	6	
+pyramidal	pyramide	2	7	dal → de	35	Xal→X	3.5	ADJ	2	
+pythien	pythie	1	9	en → e	66	Xien→X	9.0	ADJ	1	
+qualificatif	qualifier	11	365	catif → er	13	Xif→X	33.182	ADJ;NOUN	11	
+qualitativement	qualitatif	1	53	ment → ∅	1815	Xment→X	53.0	ADV	1	
+quantitativement	quantitatif	8	110	ment → ∅	1815	Xment→X	13.75	ADV	8	
+quereller	querelleur	1	2	ler → leur	34	X→Xeur	2.0	VERB	1	
+questionner	question	50	2622	ionner → ion	92	X→X	52.44	VERB	50	
+quêter	quête	12	155	er → e	260	X→X	12.917	VERB	12	
+quotidiennement	quotidien	37	444	ment → ∅	1815	Xment→X	12.0	ADV	37	
+rabâcher	rabâchage	2	3	er → age	2018	X→Xage	1.5	VERB	2	
+raboteux	rabot	1	4	eux → ∅	74	Xeux→X	4.0	ADJ	1	
+racial	race	51	498	cial → ce	11	Xal→X	9.765	ADJ	51	short_stem
+raciner	racine	10	225	er → e	260	X→X	22.5	VERB	10	
+raciste	racisme	40	49	iste → isme	246	Xiste→Xisme	1.225	ADJ;NOUN	40	shared_lemma_pos;short_stem
+radicalement	radical	251	313	ment → ∅	1815	Xment→X	1.247	ADV	251	
+radicaliser	radical	10	313	iser → ∅	98	Xiser→X	31.3	VERB	10	
+radiodiffuser	radiodiffusion	3	5	ser → sion	62	X→Xion	1.667	VERB	3	
+raffiner	raffinement	24	47	er → ement	1527	X→Xment	1.958	VERB	24	
+railleur	railler	11	47	leur → ler	34	Xeur→X	4.273	ADJ;NOUN	11	
+raisonnablement	raisonnable	14	217	ment → ∅	1815	Xment→X	15.5	ADV	14	
+ramassé	ramasser	2	35	lemma		inflection	17.5	ADJ;VERB	2	
+ramifier	ramification	4	6	fier → fication	157	X→Xion	1.5	VERB	4	
+rapidement	rapide	331	394	ment → ∅	1815	Xment→X	1.19	ADV	331	
+rapproché	rapprocher	1	207	lemma		inflection	207.0	ADJ;VERB	1	
+rarement	rare	167	343	ment → ∅	1815	Xment→X	2.054	ADV	167	
+rareté	rare	12	343	eté → e	27	Xté→X	28.583	NOUN	12	short_stem
+rassembleur	rassembler	4	195	leur → ler	34	Xeur→X	48.75	ADJ;NOUN	4	
+rassurant	rassurer	50	190	lemma		inflection	3.8	ADJ;VERB	50	
+rationnellement	rationnel	19	243	ment → ∅	1815	Xment→X	12.789	ADV	19	
+raturer	rature	1	8	er → e	260	X→X	8.0	VERB	1	
+ravager	ravage	24	37	er → e	260	X→X	1.542	VERB	24	
+ravissant	ravir	15	52	ssant → r	71	X→X	3.467	ADJ;NOUN;VERB	15	
+ravitailler	ravitaillement	1	10	er → ement	1527	X→Xment	10.0	VERB	1	
+rayonnant	rayonnement	49	116	ant → ement	394	X→Xment	2.367	ADJ;VERB	49	
+rayonner	rayonnement	78	116	er → ement	1527	X→Xment	1.487	VERB	78	
+réalisable	réalisation	49	316	able → ation	297	Xable→Xion	6.449	ADJ	49	
+réarmer	réarmement	10	24	er → ement	1527	X→Xment	2.4	VERB	10	
+rebeller	rebelle	11	16	er → e	260	X→X	1.455	VERB	11	
+récapitulatif	récapituler	1	10	atif → er	109	Xif→X	10.0	ADJ;NOUN	1	
+récemment	récent	244	396	emment → ent	45	Xment→X	1.623	ADV	244	short_stem
+réceptif	réception	9	16	if → ion	438	Xif→X	1.778	ADJ	9	
+récessif	récession	1	3	sif → sion	81	Xif→X	3.0	ADJ	1	
+rechanger	rechange	1	3	er → e	260	X→X	3.0	VERB	1	
+rechercher	recherche	224	1103	er → e	260	X→X	4.924	VERB	224	
+récidiver	récidive	2	3	er → e	260	X→X	1.5	VERB	2	
+réciprocité	réciproque	15	105	cité → que	86	Xité→X	7.0	NOUN	15	
+réciproquement	réciproque	36	105	ment → ∅	1815	Xment→X	2.917	ADV	36	
+récolter	récolte	11	23	er → e	260	X→X	2.091	VERB	11	
+récompenser	récompense	9	25	er → e	260	X→X	2.778	VERB	9	
+réconfortant	réconforter	11	15	ant → er	661	X→X	1.364	ADJ;NOUN;VERB	11	
+reconnaissant	reconnaître	14	1231	lemma		inflection	87.929	ADJ;VERB	14	
+reconnu	reconnaître	5	1231	lemma		inflection	246.2	ADJ;VERB	5	
+reconstruire	reconstruction	23	45	ire → ction	28	X→Xion	1.957	VERB	23	
+recouvert	recouvrir	2	115	lemma		inflection	57.5	ADJ;VERB	2	
+récréatif	récréation	4	5	atif → ation	200	Xif→X	1.25	ADJ	4	
+récréer	récréation	2	5	er → ation	1592	X→Xion	2.5	VERB	2	
+récriminer	récrimination	4	8	ner → nation	96	X→Xion	2.0	VERB	4	
+recueilli	recueillir	1	79	lemma		inflection	79.0	ADJ;VERB	1	
+recycler	recyclage	5	13	ler → lage	340	X→Xage	2.6	VERB	5	
+redistribuer	redistribution	6	12	uer → ution	23	X→Xion	2.0	VERB	6	
+redoutable	redouter	80	265	able → er	639	Xable→X	3.312	ADJ	80	
+réductif	réduction	2	124	if → ion	438	Xif→X	62.0	ADJ	2	
+rééduquer	rééducation	5	10	quer → cation	62	X→Xion	2.0	VERB	5	
+refait	refaire	1	184	lemma		inflection	184.0	ADJ;VERB	1	
+référentiel	référence	19	80	tiel → ce	56	Xiel→X	4.211	ADJ	19	
+réflexif	réflexion	5	269	if → ion	438	Xif→X	53.8	ADJ	5	
+réformateur	réforme	64	492	manual: Rougemont		corpus family	7.688	ADJ;NOUN	64	
+réformation	réforme	30	492	manual: Rougemont		corpus family	16.4	NOUN	30	
+réformiste	réformisme	14	15	iste → isme	246	Xiste→Xisme	1.071	ADJ;NOUN	14	shared_lemma_pos
+regardant	regarder	4	700	dant → der	27	X→X	175.0	ADJ;NOUN;VERB	4	
+régional	région	743	2828	nal → n	21	Xal→X	3.806	ADJ	743	
+régionaliser	régionalisation	11	58	er → ation	1592	X→Xion	5.273	VERB	11	
+réglé	régler	3	277	lemma		inflection	92.333	ADJ;VERB	3	
+réglementairement	réglementaire	2	5	ment → ∅	1815	Xment→X	2.5	ADV	2	
+réglementer	réglementation	23	24	nter → ntation	56	X→Xion	1.043	VERB	23	
+régnant	régner	48	449	lemma		inflection	9.354	ADJ;VERB	48	
+régresser	régression	5	20	sser → ssion	17	X→Xion	4.0	VERB	5	
+régressif	régression	18	20	sif → sion	81	Xif→X	1.111	ADJ	18	
+regrettable	regretter	6	100	able → er	639	Xable→X	16.667	ADJ	6	
+régulariser	régularité	6	11	iser → ité	199	Xiser→Xité	1.833	VERB	6	
+réguler	régulation	5	17	uler → ulation	60	X→Xion	3.4	VERB	5	short_stem
+régulièrement	régulier	100	117	ment → ∅	1815	Xment→X	1.17	ADV	100	
+réincarner	réincarnation	4	6	ner → nation	96	X→Xion	1.5	VERB	4	
+réitérable	réitérer	2	45	able → er	639	Xable→X	22.5	ADJ	2	
+rejetable	rejeter	1	282	able → er	639	Xable→X	282.0	ADJ	1	
+rejoint	rejoindre	5	445	lemma		inflection	89.0	ADJ;VERB	5	
+réjouissant	réjouir	15	106	lemma		inflection	7.067	ADJ;VERB	15	
+relâché	relâcher	1	60	lemma		inflection	60.0	ADJ;VERB	1	
+relancer	relance	12	24	er → e	260	X→X	2.0	VERB	12	
+relationnel	relation	1	975	ionnel → ion	202	Xel→X	975.0	ADJ	1	
+relativement	relatif	91	259	ment → ∅	1815	Xment→X	2.846	ADV	91	
+relativiser	relativité	18	36	iser → ité	199	Xiser→Xité	2.0	VERB	18	
+reliable	relier	1	285	able → er	639	Xable→X	285.0	ADJ	1	
+religieusement	religieux	28	1570	ment → ∅	1815	Xment→X	56.071	ADV	28	
+remarquable	remarquer	202	447	able → er	639	Xable→X	2.213	ADJ;NOUN	202	
+remémoré	remémorer	1	18	lemma		inflection	18.0	ADJ;VERB	1	
+remontant	remonter	4	333	lemma		inflection	83.25	ADJ;NOUN;VERB	4	
+remorquer	remorque	2	8	er → e	260	X→X	4.0	VERB	2	
+rempli	remplir	1	208	lemma		inflection	208.0	ADJ;VERB	1	
+remuant	remuer	1	16	lemma		inflection	16.0	ADJ;VERB	1	
+renaissant	renaître	32	173	lemma		inflection	5.406	ADJ;VERB	32	
+renouvelable	renouveler	27	300	able → er	639	Xable→X	11.111	ADJ	27	
+rentable	rentabilité	42	46	le → ilité	264	X→Xité	1.095	ADJ	42	
+renter	rente	4	9	er → e	260	X→X	2.25	VERB	4	
+réorganiser	réorganisation	7	8	er → ation	1592	X→Xion	1.143	VERB	7	
+répandu	répandre	27	350	lemma		inflection	12.963	ADJ;VERB	27	
+répartir	répartition	80	96	ir → ition	14	X→Xion	1.2	VERB	80	
+repêcher	repêchage	1	2	er → age	2018	X→Xage	2.0	VERB	1	
+repérable	repérer	4	45	able → er	639	Xable→X	11.25	ADJ	4	
+répété	répéter	1	814	lemma		inflection	814.0	ADJ;VERB	1	
+répétitif	répétition	2	63	itif → ition	23	Xif→Xion	31.5	ADJ	2	
+répliquer	réplique	44	61	er → e	260	X→X	1.386	VERB	44	
+repoussant	repousser	2	158	lemma		inflection	79.0	ADJ;VERB	2	
+représentatif	représentation	34	97	atif → ation	200	Xif→X	2.853	ADJ	34	
+répressif	répression	20	46	sif → sion	81	Xif→X	2.3	ADJ	20	
+réprimer	répression	45	46	imer → ession	11	X→Xion	1.022	VERB	45	
+résidentiel	résidence	2	37	tiel → ce	56	Xiel→X	18.5	ADJ	2	
+résister	résistance	321	658	ter → tance	11	X→Xance	2.05	VERB	321	
+résolu	résoudre	5	654	lemma		inflection	130.8	ADJ;VERB	5	
+respectable	respecter	40	327	able → er	639	Xable→X	8.175	ADJ	40	
+respectueusement	respectueux	5	51	ment → ∅	1815	Xment→X	10.2	ADV	5	
+resplendissant	resplendir	10	18	lemma		inflection	1.8	ADJ;VERB	10	
+responsable	responsabilité
+restant	rester	7	3026	stant → ster	12	X→X	432.286	ADJ;NOUN;VERB	7	short_stem
+restrictif	restriction	13	40	if → ion	438	Xif→X	3.077	ADJ	13	
+résultant	résulter	4	761	ant → er	661	X→X	190.25	ADJ;NOUN;VERB	4	
+résultante	résulter	105	761	ante → er	564	X→X	7.248	ADJ;NOUN	105	
+retardataire	retarder	2	68	ataire → er	12	Xaire→X	34.0	ADJ;NOUN	2	
+retentissant	retentir	16	57	lemma		inflection	3.562	ADJ;VERB	16	
+retoucher	retouche	10	21	er → e	260	X→X	2.1	VERB	10	
+retraiter	retraitement	13	24	er → ement	1527	X→Xment	1.846	VERB	13	
+rétroactif	rétroaction	2	11	if → ion	438	Xif→X	5.5	ADJ	2	
+rétrospectivement	rétrospectif	3	15	ment → ∅	1815	Xment→X	5.0	ADV	3	
+réussi	réussir	6	609	lemma		inflection	101.5	ADJ;VERB	6	
+revenant	revenir	5	1103	ant → ir	26	X→X	220.6	ADJ;NOUN;VERB	5	
+revendicatif	revendication	2	254	atif → ation	200	Xif→X	127.0	ADJ	2	
+revendiquer	revendication	232	254	quer → cation	62	X→Xion	1.095	VERB	232	
+révérenciel	révérence	1	15	ciel → ce	36	Xiel→X	15.0	ADJ	1	
+réviser	révision	39	73	ser → sion	62	X→Xion	1.872	VERB	39	
+révoquer	révocation	21	24	quer → cation	62	X→Xion	1.143	VERB	21	
+revu	revoir	3	217	lemma		inflection	72.333	ADJ;VERB	3	
+rhétoricien	rhétorique	1	407	icien → ique	110	Xien→X	407.0	ADJ;NOUN	1	shared_lemma_pos
+riant	rire	7	348	lemma		inflection	49.714	ADJ;VERB	7	
+richement	riche	23	428	ment → ∅	1815	Xment→X	18.609	ADV	23	
+ridiculement	ridicule	20	189	ment → ∅	1815	Xment→X	9.45	ADV	20	
+rigidement	rigide	2	118	ment → ∅	1815	Xment→X	59.0	ADV	2	
+rigidité	rigide	10	118	ité → e	365	Xité→X	11.8	NOUN	10	
+rigoureusement	rigoureux	67	116	ment → ∅	1815	Xment→X	1.731	ADV	67	
+risquer	risque	497	905	er → e	260	X→X	1.821	VERB	497	
+ristourner	ristourne	1	2	er → e	260	X→X	2.0	VERB	1	
+ritualiste	ritualisme	4	7	iste → isme	246	Xiste→Xisme	1.75	NOUN	4	shared_lemma_pos
+rituellement	rituel	6	91	ment → ∅	1815	Xment→X	15.167	ADV	6	
+riveter	riveteuse	1	2	r → use	909	X→Xeuse	2.0	VERB	1	
+robotiser	robotisation	1	5	tiser → tisation	90	X→Xion	5.0	VERB	1	
+robustesse	robuste	1	27	tesse → te	9	Xesse→X	27.0	NOUN	1	
+romancer	romance	16	73	er → e	260	X→X	4.562	VERB	16	
+romaniser	roman	8	1166	iser → ∅	98	Xiser→X	145.75	VERB	8	
+ronchonner	ronchonneur	1	3	r → ur	1533	X→Xeur	3.0	VERB	1	
+roter	rotation	1	9	ter → tation	204	X→Xion	9.0	VERB	1	short_stem
+rouiller	rouille	1	2	er → e	260	X→X	2.0	VERB	1	
+roulant	rouler	4	99	ulant → uler	16	X→X	24.75	ADJ;NOUN;VERB	4	short_stem
+rouspéter	rouspétance	5	13	ter → tance	11	X→Xance	2.6	VERB	5	
+rouvert	rouvrir	1	24	lemma		inflection	24.0	ADJ;VERB	1	
+royalement	royal	2	109	ment → ∅	1815	Xment→X	54.5	ADV	2	
+rudesse	rude	12	29	esse → e	53	Xesse→X	2.417	NOUN	12	short_stem
+rudimentaire	rudiment	26	35	aire → ∅	76	Xaire→X	1.346	ADJ	26	
+rugir	rugissant	5	8	r → ssant	71	X→X	1.6	VERB	5	
+ruiner	ruine	192	328	er → e	260	X→X	1.708	VERB	192	
+ruineux	ruine	28	328	neux → ne	46	Xeux→X	11.714	ADJ	28	short_stem
+ruisseler	ruisselant	5	18	ler → lant	95	X→X	3.6	VERB	5	
+ruminant	ruminer	1	4	ant → er	661	X→X	4.0	ADJ;NOUN;VERB	1	
+rythmer	rythme	38	439	er → e	260	X→X	11.553	VERB	38	
+rythmique	rythme	23	439	ique → e	714	Xique→X	19.087	ADJ	23	
+sabbatique	sabbat	4	13	ique → ∅	189	Xique→X	3.25	ADJ	4	
+sabler	sable	4	40	er → e	260	X→X	10.0	VERB	4	
+sabrer	sabre	2	17	er → e	260	X→X	8.5	VERB	2	
+sacrificiel	sacrifice	6	348	ciel → ce	36	Xiel→X	58.0	ADJ	6	
+sagace	sagacité	1	2	e → ité	888	X→Xité	2.0	ADJ	1	
+sagement	sage	12	246	ment → ∅	1815	Xment→X	20.5	ADV	12	
+saillir	saillant	1	2	ir → ant	26	X→X	2.0	VERB	1	
+sainement	sain	4	182	ment → ∅	1815	Xment→X	45.5	ADV	4	
+saisi	saisir	3	444	lemma		inflection	148.0	ADJ;VERB	3	
+saisissable	saisir	4	444	ssable → r	31	Xable→X	111.0	ADJ	4	
+saisissant	saisir	19	444	ssant → r	71	X→X	23.368	ADJ;NOUN;VERB	19	
+salivaire	salive	1	2	aire → e	273	Xaire→X	2.0	ADJ	1	
+salubrité	salubre	2	13	ité → e	365	Xité→X	6.5	NOUN	2	
+sanctionner	sanction	49	87	ionner → ion	92	X→X	1.776	VERB	49	
+sarcastiquement	sarcastique	1	16	ment → ∅	1815	Xment→X	16.0	ADV	1	
+sataniquement	satanique	1	41	ment → ∅	1815	Xment→X	41.0	ADV	1	
+saucer	sauce	2	12	er → e	260	X→X	6.0	VERB	2	
+sauvagement	sauvage	2	224	ment → ∅	1815	Xment→X	112.0	ADV	2	
+savamment	savant	12	583	amment → ant	42	Xment→X	48.583	ADV	12	short_stem
+scandaleux	scandale	115	234	eux → e	313	Xeux→X	2.035	ADJ	115	
+scénique	scène	4	302	énique → ène	30	Xique→X	75.5	ADJ	4	short_stem
+schizophrénique	schizophrénie	1	14	ique → ie	1328	Xique→X	14.0	ADJ	1	
+scientifiquement	scientifique	23	618	ment → ∅	1815	Xment→X	26.87	ADV	23	
+scolariser	scolarité	4	8	iser → ité	199	Xiser→Xité	2.0	VERB	4	
+scrupuleux	scrupule	45	198	uleux → ule	22	Xeux→X	4.4	ADJ	45	
+secondairement	secondaire	2	107	ment → ∅	1815	Xment→X	53.5	ADV	2	
+secondement	second	14	103	ment → ∅	1815	Xment→X	7.357	ADV	14	
+secourable	secourir	2	31	able → ir	11	Xable→X	15.5	ADJ	2	
+secrètement	secret	86	1496	ment → ∅	1815	Xment→X	17.395	ADV	86	
+sectionner	section	2	97	ionner → ion	92	X→X	48.5	VERB	2	
+sectoriel	secteur	10	97	oriel → eur	10	Xiel→X	9.7	ADJ	10	
+séculairement	séculaire	7	161	ment → ∅	1815	Xment→X	23.0	ADV	7	
+séculariser	sécularisation	25	34	er → ation	1592	X→Xion	1.36	VERB	25	
+sécuriser	sécurité	12	304	iser → ité	199	Xiser→Xité	25.333	VERB	12	
+sédimenter	sédimentation	1	2	nter → ntation	56	X→Xion	2.0	VERB	1	
+séduisant	séduire	20	148	lemma		inflection	7.4	ADJ;VERB	20	
+sélectif	sélection	8	12	if → ion	438	Xif→X	1.5	ADJ	8	
+semblable	sembler	267	1718	able → er	639	Xable→X	6.434	ADJ;NOUN	267	
+sémiologique	sémiologie	2	11	gique → gie	362	Xique→X	5.5	ADJ	2	
+sénatorial	sénateur	2	30	orial → eur	23	Xal→X	15.0	ADJ	2	
+sénilité	sénile	2	12	ilité → ile	36	Xité→X	6.0	NOUN	2	short_stem
+sensibiliser	sensible	22	291	iliser → le	17	Xiser→X	13.227	VERB	22	
+sensibilité	sensible	135	291	ilité → le	264	Xité→X	2.156	NOUN	135	
+sensiblement	sensible	28	291	ment → ∅	1815	Xment→X	10.393	ADV	28	
+sensiblerie	sensible	6	291	rie → ∅	283	Xerie→X	48.5	NOUN	6	
+sensuellement	sensuel	2	106	ment → ∅	1815	Xment→X	53.0	ADV	2	
+sentencieux	sentence	14	44	ieux → e	29	Xieux→X	3.143	ADJ	14	
+sentimentalement	sentimental	8	320	ment → ∅	1815	Xment→X	40.0	ADV	8	
+séparé	séparer	16	735	lemma		inflection	45.938	ADJ;VERB	16	
+sereinement	serein	13	50	ment → ∅	1815	Xment→X	3.846	ADV	13	
+sériel	série	5	464	el → e	23	Xel→X	92.8	ADJ	5	
+sérieusement	sérieux	219	1135	ment → ∅	1815	Xment→X	5.183	ADV	219	
+serviable	servir	1	1368	able → r	26	Xable→X	1368.0	ADJ	1	
+servilement	servile	1	19	ment → ∅	1815	Xment→X	19.0	ADV	1	
+sévèrement	sévère	25	102	ment → ∅	1815	Xment→X	4.08	ADV	25	
+sexualité	sexuel	173	368	alité → el	120	Xité→X	2.127	NOUN	173	
+sexuellement	sexuel	8	368	ment → ∅	1815	Xment→X	46.0	ADV	8	
+signalé	signaler	2	195	lemma		inflection	97.5	ADJ;VERB	2	
+signifiant	signifier	16	1070	ant → er	661	X→X	66.875	ADJ;NOUN;VERB	16	
+silencieusement	silencieux	1	97	ment → ∅	1815	Xment→X	97.0	ADV	1	
+simplement	simple	1438	1538	ment → ∅	1815	Xment→X	1.07	ADV	1438	
+simplisme	simpliste	14	70	sme → ste	481	Xisme→Xiste	5.0	NOUN	14	
+simuler	simulation	1	5	uler → ulation	60	X→Xion	5.0	VERB	1	short_stem
+simultanéité	simultané	9	90	néité → né	3	Xité→X	10.0	NOUN	9	
+sincèrement	sincère	56	184	ment → ∅	1815	Xment→X	3.286	ADV	56	
+singer	singe	21	65	er → e	260	X→X	3.095	VERB	21	
+singulièrement	singulier	25	174	ment → ∅	1815	Xment→X	6.96	ADV	25	
+sinuosité	sinueux	3	23	osité → eux	54	Xité→X	7.667	NOUN	3	
+sis	seoir	1	3	lemma		inflection	3.0	ADJ;VERB	1	
+situer	situation	344	1173	uer → uation	22	X→Xion	3.41	VERB	344	short_stem
+sobrement	sobre	15	103	ment → ∅	1815	Xment→X	6.867	ADV	15	
+sociable	sociabilité	4	12	le → ilité	264	X→Xité	3.0	ADJ	4	
+socialement	social	35	2598	ment → ∅	1815	Xment→X	74.229	ADV	35	
+socialisant	socialiser	9	30	manual: Rougemont		corpus family	3.333	ADJ;NOUN;VERB	9	
+socialisation	socialiser	20	30	manual: Rougemont		corpus family	1.5	NOUN	20	
+socialisé	socialiser	6	30	manual: Rougemont		corpus family	5.0	ADJ;VERB	6	
+sociologiquement	sociologique	2	132	ment → ∅	1815	Xment→X	66.0	ADV	2	
+soigné	soigner	5	47	lemma		inflection	9.4	ADJ;VERB	5	
+solaire	soleil	129	324	manual: Rougemont		corpus family	2.512	ADJ	129	
+solennellement	solennel	36	122	ment → ∅	1815	Xment→X	3.389	ADV	36	
+solidement	solide	75	271	ment → ∅	1815	Xment→X	3.613	ADV	75	
+solipsiste	solipsisme	1	2	iste → isme	246	Xiste→Xisme	2.0	ADJ;NOUN	1	shared_lemma_pos
+sombrement	sombre	5	260	ment → ∅	1815	Xment→X	52.0	ADV	5	
+sommairement	sommaire	19	48	ment → ∅	1815	Xment→X	2.526	ADV	19	
+somptueusement	somptueux	1	20	ment → ∅	1815	Xment→X	20.0	ADV	1	
+sonder	sondage	24	47	er → age	2018	X→Xage	1.958	VERB	24	
+sonorité	sonore	5	44	ité → e	365	Xité→X	8.8	NOUN	5	
+sophiste	sophisme	13	121	iste → isme	246	Xiste→Xisme	9.308	ADJ;NOUN	13	shared_lemma_pos
+sortable	sortir	2	1022	able → ir	11	Xable→X	511.0	ADJ	2	
+sortant	sortir	3	1022	ant → ir	26	X→X	340.667	ADJ;NOUN;VERB	3	
+sottement	sot	6	41	ment → ∅	1815	Xment→X	6.833	ADV	6	
+soucieux	souci	88	392	eux → ∅	74	Xeux→X	4.455	ADJ	88	
+soudaineté	soudain	10	529	neté → n	4	Xté→X	52.9	NOUN	10	
+souffler	souffle	78	109	er → e	260	X→X	1.397	VERB	78	
+souffrant	souffrir	14	593	lemma		inflection	42.357	ADJ;VERB	14	
+souhaitable	souhaiter	79	326	able → er	639	Xable→X	4.127	ADJ	79	
+soulager	soulagement	24	36	er → ement	1527	X→Xment	1.5	VERB	24	
+soupçonneux	soupçon	2	31	neux → ∅	30	Xeux→X	15.5	ADJ	2	
+souplesse	souple	33	77	lesse → le	7	Xesse→X	2.333	NOUN	33	
+sourcilier	sourcil	2	13	ier → ∅	132	Xier→X	6.5	ADJ	2	
+sourdement	sourd	33	144	ment → ∅	1815	Xment→X	4.364	ADV	33	
+souriant	sourire	27	292	lemma		inflection	10.815	ADJ;VERB	27	
+sournoisement	sournois	32	60	ment → ∅	1815	Xment→X	1.875	ADV	32	
+soutenable	soutenir	13	520	able → ir	11	Xable→X	40.0	ADJ	13	
+soutenu	soutenir	9	520	lemma		inflection	57.778	ADJ;VERB	9	
+souverainement	souverain	14	642	ment → ∅	1815	Xment→X	45.857	ADV	14	
+spatialement	spatial	1	28	ment → ∅	1815	Xment→X	28.0	ADV	1	
+spécialement	spécial	106	207	ment → ∅	1815	Xment→X	1.953	ADV	106	
+spécificité	spécifique	21	240	cité → que	86	Xité→X	11.429	NOUN	21	
+spécifiquement	spécifique	117	240	ment → ∅	1815	Xment→X	2.051	ADV	117	
+spectral	spectre	4	19	tral → tre	11	Xal→X	4.75	ADJ	4	
+spéculatif	spéculation	24	92	atif → ation	200	Xif→X	3.833	ADJ	24	
+spéculer	spéculation	19	92	uler → ulation	60	X→Xion	4.842	VERB	19	
+sphérique	sphère	3	70	érique → ère	28	Xique→X	23.333	ADJ	3	short_stem
+# spiral	spire	3	9	ral → re	59	Xal→X	3.0	ADJ	3	short_stem
+spirituellement	spirituel	62	2179	ment → ∅	1815	Xment→X	35.145	ADV	62	
+spolier	spoliation	3	6	er → ation	1592	X→Xion	2.0	VERB	3	
+spontanéité	spontané	46	157	néité → né	3	Xité→X	3.413	NOUN	46	
+spontanément	spontané	76	157	ment → ∅	1815	Xment→X	2.066	ADV	76	
+sporadiquement	sporadique	2	9	ment → ∅	1815	Xment→X	4.5	ADV	2	
+stationnaire	station	1	54	naire → ∅	85	Xaire→X	54.0	ADJ	1	
+statisticien	statistique	7	227	icien → ique	110	Xien→X	32.429	NOUN	7	shared_lemma_pos
+statistiquement	statistique	4	227	ment → ∅	1815	Xment→X	56.75	ADV	4	
+stato-nationale	stato-national
+stato-nationales	stato-national
+stato-nationalisme	stato-national
+stato-nationalismes	stato-national
+stato-nationaliste	stato-national
+stato-nationalistes	stato-national
+stato-nationaux	stato-national
+stéréotyper	stéréotype	11	17	er → e	260	X→X	1.545	VERB	11	
+stérilisant	stériliser	19	67	lemma		inflection	3.526	ADJ;VERB	19	
+stérilité	stérile	19	113	ilité → ile	36	Xité→X	5.947	NOUN	19	
+stimulant	stimuler	12	33	ulant → uler	16	X→X	2.75	ADJ;NOUN;VERB	12	
+stratégique	stratégie	64	118	égique → égie	10	Xique→X	1.844	ADJ	64	
+stratégiste	stratégie	3	118	giste → gie	162	Xiste→X	39.333	NOUN	3	shared_lemma_pos
+stratifier	stratification	2	3	fier → fication	157	X→Xion	1.5	VERB	2	
+stratosphérique	stratosphère	4	11	érique → ère	28	Xique→X	2.75	ADJ	4	
+strié	strier	2	8	lemma		inflection	4.0	ADJ;VERB	2	
+strophique	strophe	1	26	ique → e	714	Xique→X	26.0		1	unknown_form
+structural	structure	4	641	ural → ure	29	Xal→X	160.25	ADJ	4	
+structurel	structure	20	641	el → e	23	Xel→X	32.05	ADJ	20	
+stupéfaire	stupéfaction	2	19	ire → ction	28	X→Xion	9.5	VERB	2	
+stupéfier	stupéfiant	20	49	er → ant	661	X→X	2.45	VERB	20	
+stupidement	stupide	12	81	ment → ∅	1815	Xment→X	6.75	ADV	12	
+styler	style	5	738	er → e	260	X→X	147.6	VERB	5	
+suavement	suave	4	13	ment → ∅	1815	Xment→X	3.25	ADV	4	
+suavité	suave	5	13	ité → e	365	Xité→X	2.6	NOUN	5	
+subdiviser	subdivision	9	10	ser → sion	62	X→Xion	1.111	VERB	9	
+subjectivement	subjectif	2	51	ment → ∅	1815	Xment→X	25.5	ADV	2	
+subjectivisme	subjectif	9	51	visme → f	17	Xisme→X	5.667	NOUN	9	
+subjectivité	subjectif	17	51	vité → f	95	Xité→X	3.0	NOUN	17	
+sublimer	sublimation	28	46	er → ation	1592	X→Xion	1.643	VERB	28	
+subsistant	subsister	26	375	lemma		inflection	14.423	ADJ;VERB	26	
+substantiel	substance	27	180	tiel → ce	56	Xiel→X	6.667	ADJ	27	
+subtilement	subtil	5	127	ment → ∅	1815	Xment→X	25.4	ADV	5	
+subtilité	subtil	36	127	ité → ∅	489	Xité→X	3.528	NOUN	36	
+subventionner	subvention	12	73	ionner → ion	92	X→X	6.083	VERB	12	
+subversion	subversif	30	115	rsion → rsif	11	Xion→Xif	3.833	NOUN	30	
+successivement	successif	81	125	ment → ∅	1815	Xment→X	1.543	ADV	81	
+successoral	successeur	1	59	oral → eur	12	Xal→X	59.0	ADJ	1	
+succinctement	succinct	2	8	ment → ∅	1815	Xment→X	4.0	ADV	2	
+sucrer	sucre	1	9	er → e	260	X→X	9.0	VERB	1	
+suffisamment	suffisant	100	183	amment → ant	42	Xment→X	1.83	ADV	100	
+suggestif	suggestion	14	56	if → ion	438	Xif→X	4.0	ADJ	14	
+suicider	suicide	20	91	er → e	260	X→X	4.55	VERB	20	
+suivi	suivre	10	1260	lemma		inflection	126.0	ADJ;NOUN;VERB	10	
+superbement	superbe	8	30	ment → ∅	1815	Xment→X	3.75	ADV	8	
+superficialité	superficiel	3	79	alité → el	120	Xité→X	26.333	NOUN	3	
+superficiellement	superficiel	13	79	ment → ∅	1815	Xment→X	6.077	ADV	13	
+supérieurement	supérieur	6	480	ment → ∅	1815	Xment→X	80.0	ADV	6	
+superposable	superposer	23	32	able → er	639	Xable→X	1.391	ADJ	23	
+superposé	superposer	3	32	lemma		inflection	10.667	ADJ;VERB	3	
+suppléant	suppléer	3	19	ant → er	661	X→X	6.333	ADJ;NOUN;VERB	3	
+supportable	supporter	16	153	able → er	639	Xable→X	9.562	ADJ	16	
+supposé	supposer	3	867	lemma		inflection	289.0	ADJ;VERB	3	
+suprêmement	suprême	3	490	ment → ∅	1815	Xment→X	163.333	ADV	3	
+surabondamment	surabondant	3	5	amment → ant	42	Xment→X	1.667	ADV	3	
+sûrement	sûr	86	403	ment → ∅	1815	Xment→X	4.686	ADV	86	
+surgi	surgir	16	124	lemma		inflection	7.75	ADJ;VERB	16	
+surpris	surprendre	12	216	lemma		inflection	18.0	ADJ;VERB	12	
+survivant	survivre	39	239	ant → re	23	X→X	6.128	ADJ;NOUN;VERB	39	
+susceptibilité	susceptible	18	105	ilité → le	264	Xité→X	5.833	NOUN	18	
+suspendu	suspendre	26	92	lemma		inflection	3.538	ADJ;VERB	26	
+symbiotique	symbiose	1	17	tique → se	94	Xique→X	17.0	ADJ	1	
+symboliquement	symbolique	50	301	ment → ∅	1815	Xment→X	6.02	ADV	50	
+symboliste	symbolisme	19	73	iste → isme	246	Xiste→Xisme	3.842	ADJ;NOUN	19	shared_lemma_pos
+symétriquement	symétrique	9	12	ment → ∅	1815	Xment→X	1.333	ADV	9	
+sympathique	sympathie	63	109	hique → hie	209	Xique→X	1.73	ADJ	63	
+sympathiser	sympathisant	6	14	er → ant	661	X→X	2.333	VERB	6	
+symphonique	symphonie	7	28	onique → onie	58	Xique→X	4.0	ADJ	7	
+synchroniser	synchronisation	3	5	er → ation	1592	X→Xion	1.667	VERB	3	
+syncrétiste	syncrétisme	2	3	iste → isme	246	Xiste→Xisme	1.5	ADJ;NOUN	2	shared_lemma_pos
+syndical	syndicat	33	165	l → t	60	Xal→Xat	5.0	ADJ	33	
+synodal	synode	2	18	dal → de	35	Xal→X	9.0	ADJ	2	
+synthétique	synthèse	73	372	étique → èse	53	Xique→X	5.096	ADJ	73	
+systématiquement	systématique	46	194	ment → ∅	1815	Xment→X	4.217	ADV	46	
+systématiser	systématique	6	194	atiser → atique	20	Xiser→X	32.333	VERB	6	
+systémique	système	8	1276	émique → ème	12	Xique→X	159.5	ADJ	8	
+tabler	table	15	300	er → e	260	X→X	20.0	VERB	15	
+tacher	tache	1	28	er → e	260	X→X	28.0	VERB	1	
+tâcher	tâche	68	715	er → e	260	X→X	10.515	VERB	68	
+tacitement	tacite	31	38	ment → ∅	1815	Xment→X	1.226	ADV	31	
+tactiquement	tactique	3	295	ment → ∅	1815	Xment→X	98.333	ADV	3	
+tailler	taille	37	139	er → e	260	X→X	3.757	VERB	37	
+tangiblement	tangible	1	55	ment → ∅	1815	Xment→X	55.0	ADV	1	
+tapant	taper	3	37	lemma		inflection	12.333	ADJ;VERB	3	
+tardivement	tardif	21	74	ment → ∅	1815	Xment→X	3.524	ADV	21	
+tarifaire	tarif	8	37	aire → ∅	76	Xaire→X	4.625	ADJ	8	
+tâtonnant	tâtonnement	5	7	ant → ement	394	X→Xment	1.4	ADJ;VERB	5	
+tâtonner	tâtonnement	2	7	er → ement	1527	X→Xment	3.5	VERB	2	
+tautologique	tautologie	4	9	gique → gie	362	Xique→X	2.25	ADJ	4	
+taxé	taxer	3	45	lemma		inflection	15.0	ADJ;VERB	3	
+techniquement	technique	24	1962	ment → ∅	1815	Xment→X	81.75	ADV	24	
+technocratique	technocratie	11	18	ique → ie	1328	Xique→X	1.636	ADJ	11	
+technologique	technologie	112	133	gique → gie	362	Xique→X	1.188	ADJ	112	
+télécommander	télécommande	1	2	er → e	260	X→X	2.0	VERB	1	
+télépathique	télépathie	2	10	hique → hie	209	Xique→X	5.0	ADJ	2	
+téléphoner	téléphone	24	151	er → e	260	X→X	6.292	VERB	24	
+téléphonique	téléphone	9	151	ique → e	714	Xique→X	16.778	ADJ	9	
+témoigner	témoignage	257	275	ner → nage	341	X→Xage	1.07	VERB	257	
+tempéré	tempérer	19	42	lemma		inflection	2.211	ADJ;VERB	19	
+tempêter	tempête	2	101	er → e	260	X→X	50.5	VERB	2	
+temporairement	temporaire	5	58	ment → ∅	1815	Xment→X	11.6	ADV	5	
+temporellement	temporel	3	155	ment → ∅	1815	Xment→X	51.667	ADV	3	
+tenable	tenir	10	2395	able → ir	11	Xable→X	239.5	ADJ	10	short_stem
+tenant	tenir	73	2395	ant → ir	26	X→X	32.808	ADJ;NOUN;VERB	73	short_stem
+tendancieux	tendance	7	515	ieux → e	29	Xieux→X	73.571	ADJ	7	
+tendrement	tendre	2	945	ment → ∅	1815	Xment→X	472.5	ADV	2	
+tendresse	tendre	89	945	esse → e	53	Xesse→X	10.618	NOUN	89	
+tendu	tendre	65	945	lemma		inflection	14.538	ADJ;VERB	65	
+tentant	tenter	23	1144	lemma		inflection	49.739	ADJ;VERB	23	
+tergiverser	tergiversation	2	3	er → ation	1592	X→Xion	1.5	VERB	2	
+terminologique	terminologie	1	20	gique → gie	362	Xique→X	20.0	ADJ	1	
+terni	ternir	3	8	lemma		inflection	2.667	ADJ;VERB	3	
+terriblement	terrible	57	182	ment → ∅	1815	Xment→X	3.193	ADV	57	
+terrifier	terrifiant	13	21	er → ant	661	X→X	1.615	VERB	13	
+territorialement	territorial	5	97	ment → ∅	1815	Xment→X	19.4	ADV	5	
+terroriste	terrorisme	25	47	iste → isme	246	Xiste→Xisme	1.88	ADJ;NOUN	25	shared_lemma_pos
+textuellement	textuel	2	3	ment → ∅	1815	Xment→X	1.5	ADV	2	
+théâtral	théâtre	47	261	tral → tre	11	Xal→X	5.553	ADJ	47	
+théologique	théologie	256	432	gique → gie	362	Xique→X	1.688	ADJ	256	
+théophanique	théophanie	2	3	ique → ie	1328	Xique→X	1.5		2	unknown_form
+théorique	théorie	206	524	ique → ie	1328	Xique→X	2.544	ADJ	206	
+théosophique	théosophie	1	2	phique → phie	170	Xique→X	2.0	ADJ	1	
+timbrer	timbre	7	17	er → e	260	X→X	2.429	VERB	7	
+timidement	timide	6	45	ment → ∅	1815	Xment→X	7.5	ADV	6	
+tiré	tirer	4	1228	lemma		inflection	307.0	ADJ;VERB	4	
+titanesque	titan	1	2	esque → ∅	56	Xesque→X	2.0	ADJ	1	
+titrer	titre	4	659	er → e	260	X→X	164.75	VERB	4	
+tolérable	tolérer	23	179	able → er	639	Xable→X	7.783	ADJ	23	
+tolérant	tolérer	25	179	lemma		inflection	7.16	ADJ;VERB	25	
+tombal	tombe	6	46	al → e	230	Xal→X	7.667	ADJ	6	
+tombant	tomber	4	578	lemma		inflection	144.5	ADJ;VERB	4	
+tombé	tomber	16	578	lemma		inflection	36.125	ADJ;VERB	16	
+tonal	ton	5	998	nal → n	21	Xal→X	199.6	ADJ	5	short_stem
+torturer	torture	32	74	er → e	260	X→X	2.312	VERB	32	
+totalement	total	297	774	ment → ∅	1815	Xment→X	2.606	ADV	297	
+touchant	toucher	67	627	lemma		inflection	9.358	ADJ;VERB	67	
+touché	toucher	2	627	lemma		inflection	313.5	ADJ;VERB	2	
+touristique	touriste	17	39	ique → e	714	Xique→X	2.294	ADJ	17	
+tournant	tourner	72	545	ant → er	661	X→X	7.569	ADJ;NOUN;VERB	72	
+tourné	tourner	5	545	lemma		inflection	109.0	ADJ;VERB	5	
+tracer	trace	101	241	er → e	260	X→X	2.386	VERB	101	
+tracter	tractation	2	5	ter → tation	204	X→Xion	2.5	VERB	2	
+traditionnel	tradition	421	1021	ionnel → ion	202	Xel→X	2.425	ADJ	421	
+tragiquement	tragique	21	440	ment → ∅	1815	Xment→X	20.952	ADV	21	
+traînant	traîner	15	91	lemma		inflection	6.067	ADJ;VERB	15	
+traitant	traiter	1	535	lemma		inflection	535.0	ADJ;VERB	1	
+tranchant	trancher	13	144	hant → her	20	X→X	11.077	ADJ;NOUN;VERB	13	
+tranché	trancher	12	144	lemma		inflection	12.0	ADJ;VERB	12	
+tranquillement	tranquille	49	95	ment → ∅	1815	Xment→X	1.939	ADV	49	
+tranquillisant	tranquilliser	3	10	ant → er	661	X→X	3.333	ADJ;NOUN;VERB	3	
+tranquillité	tranquille	41	95	lité → le	67	Xité→X	2.317	NOUN	41	
+transdisciplinarité	transdisciplinaire	1	3	rité → ire	104	Xité→X	3.0	NOUN	1	
+transférable	transférer	1	27	able → er	639	Xable→X	27.0	ADJ	1	
+transformable	transformation	1	180	mable → mation	12	Xable→Xion	180.0	ADJ	1	
+transfuser	transfusion	1	2	ser → sion	62	X→Xion	2.0	VERB	1	
+transgresser	transgression	9	23	sser → ssion	17	X→Xion	2.556	VERB	9	
+transiter	transition	2	104	er → ion	181	X→Xion	52.0	VERB	2	
+transmigrer	transmigration	4	11	rer → ration	213	X→Xion	2.75	VERB	4	
+transmuter	transmutation	8	20	ter → tation	204	X→Xion	2.5	VERB	8	
+transportable	transporter	10	157	able → er	639	Xable→X	15.7	ADJ	10	
+travailleur	travailler	196	631	leur → ler	34	Xeur→X	3.219	ADJ;NOUN	196	
+traversable	traverser	2	331	able → er	639	Xable→X	165.5	ADJ	2	
+tremblant	trembler	13	79	ant → er	661	X→X	6.077	ADJ;NOUN;VERB	13	
+trembleur	trembler	2	79	leur → ler	34	Xeur→X	39.5	ADJ;NOUN	2	
+tressaillir	tressaillement	2	4	ir → ement	14	X→Xment	2.0	VERB	2	
+triangulaire	triangle	8	25	ulaire → le	14	Xaire→X	3.125	ADJ	8	
+trimestriel	trimestre	2	4	iel → e	47	Xiel→X	2.0	ADJ	2	
+triomphal	triomphe	12	356	al → e	230	Xal→X	29.667	ADJ	12	
+triompher	triomphe	308	356	er → e	260	X→X	1.156	VERB	308	
+tripler	triple	14	52	er → e	260	X→X	3.714	VERB	14	
+tristement	triste	20	115	ment → ∅	1815	Xment→X	5.75	ADV	20	
+trivialité	trivial	6	10	ité → ∅	489	Xité→X	1.667	NOUN	6	
+trompé	tromper	1	525	lemma		inflection	525.0	ADJ;VERB	1	
+trôner	trône	5	44	er → e	260	X→X	8.8	VERB	5	
+tropaire	trope	1	8	aire → e	273	Xaire→X	8.0		1	unknown_form
+trouvé	trouver	2	4500	lemma		inflection	2250.0	ADJ;VERB	2	
+turbiner	turbine	4	40	er → e	260	X→X	10.0	VERB	4	
+typique	type	254	934	ique → e	714	Xique→X	3.677	ADJ	254	short_stem
+tyrannique	tyrannie	93	353	ique → ie	1328	Xique→X	3.796	ADJ	93	
+ubique	ubiquité	2	9	e → ité	888	X→Xité	4.5	ADJ	2	
+ultérieurement	ultérieur	3	36	ment → ∅	1815	Xment→X	12.0	ADV	3	
+unanimement	unanime	3	139	ment → ∅	1815	Xment→X	46.333	ADV	3	
+unanimité	unanime	49	139	mité → me	33	Xité→X	2.837	NOUN	49	
+uni	unir	299	1012	lemma		inflection	3.385	ADJ;VERB	299	
+unifiant	unifier	16	249	lemma		inflection	15.562	ADJ;VERB	16	
+uniformément	uniforme	15	259	ément → e	26	Xment→X	17.267	ADV	15	
+uniformiser	uniformité	92	125	iser → ité	199	Xiser→Xité	1.359	VERB	92	
+unilatéralement	unilatéral	1	11	ment → ∅	1815	Xment→X	11.0	ADV	1	
+unilatéralité	unilatéral	2	11	ité → ∅	489	Xité→X	5.5	NOUN	2	
+universaliser	universel	11	909	aliser → el	41	Xiser→X	82.636	VERB	11	
+universalité	universel	41	909	alité → el	120	Xité→X	22.171	NOUN	41	
+universellement	universel	19	909	ment → ∅	1815	Xment→X	47.842	ADV	19	
+urbaniser	urbanisation	6	30	er → ation	1592	X→Xion	5.0	VERB	6	
+urbaniste	urbanisme	18	72	iste → isme	246	Xiste→Xisme	4.0	NOUN	18	shared_lemma_pos
+user	usage	172	525	ser → sage	145	X→Xage	3.052	VERB	172	short_stem
+usurper	usurpation	33	47	er → ation	1592	X→Xion	1.424	VERB	33	
+utilement	utile	50	465	ment → ∅	1815	Xment→X	9.3	ADV	50	
+utilisable	utiliser	39	463	able → er	639	Xable→X	11.872	ADJ	39	
+utilitariste	utilitarisme	7	30	iste → isme	246	Xiste→Xisme	4.286	NOUN	7	shared_lemma_pos
+utilité	utile	181	465	ilité → ile	36	Xité→X	2.569	NOUN	181	short_stem
+utopique	utopie	106	544	ique → ie	1328	Xique→X	5.132	ADJ	106	
+utopiste	utopie	69	544	iste → ie	279	Xiste→X	7.884	NOUN	69	shared_lemma_pos
+vacciner	vaccination	2	7	ner → nation	96	X→Xion	3.5	VERB	2	
+vaciller	vacillant	6	8	ler → lant	95	X→X	1.333	VERB	6	
+vagabonder	vagabondage	8	11	er → age	2018	X→Xage	1.375	VERB	8	
+vaguer	vague	2	396	er → e	260	X→X	198.0	VERB	2	
+vaillamment	vaillant	5	11	amment → ant	42	Xment→X	2.2	ADV	5	
+vainement	vain	26	322	ment → ∅	1815	Xment→X	12.385	ADV	26	
+valablement	valable	15	323	ment → ∅	1815	Xment→X	21.533	ADV	15	
+valeureux	valeur	5	1612	reux → r	11	Xeux→X	322.4	ADJ	5	
+vassaliser	vassal	3	46	iser → ∅	98	Xiser→X	15.333	VERB	3	
+vaudevillesque	vaudeville	5	6	sque → ∅	41	Xesque→X	1.2	ADJ	5	
+véhiculer	véhicule	2	29	er → e	260	X→X	14.5	VERB	2	
+vénalité	vénal	2	7	ité → ∅	489	Xité→X	3.5	NOUN	2	
+vénérable	vénérer	23	60	able → er	639	Xable→X	2.609	ADJ;NOUN	23	
+ventru	ventre	4	43	u → e	27	Xu→X	10.75	ADJ	4	
+venu	venir	2	5193	lemma		inflection	2596.5	ADJ;VERB	2	
+verbalement	verbal	3	99	ment → ∅	1815	Xment→X	33.0	ADV	3	
+verbalisme	verbal	4	99	isme → ∅	201	Xisme→X	24.75	NOUN	4	
+verbeux	verbe	16	98	eux → e	313	Xeux→X	6.125	ADJ	16	
+verdoyer	verdoyant	1	5	yer → yant	16	X→X	5.0	VERB	1	
+vérifiable	vérifier	70	267	able → er	639	Xable→X	3.814	ADJ	70	
+vérifié	vérifier	1	267	lemma		inflection	267.0	ADJ;VERB	1	
+véritablement	véritable	125	1033	ment → ∅	1815	Xment→X	8.264	ADV	125	
+verticalement	vertical	6	40	ment → ∅	1815	Xment→X	6.667	ADV	6	
+vertigineusement	vertigineux	4	56	ment → ∅	1815	Xment→X	14.0	ADV	4	
+vertueux	vertu	56	903	eux → ∅	74	Xeux→X	16.125	ADJ	56	
+viabilité	viable	1	45	ilité → le	264	Xité→X	45.0	NOUN	1	
+vicié	vicier	1	10	lemma		inflection	10.0	ADJ;VERB	1	
+vicieux	vice	68	225	ieux → e	29	Xieux→X	3.309	ADJ	68	short_stem
+victorieusement	victorieux	11	63	ment → ∅	1815	Xment→X	5.727	ADV	11	
+vieilli	vieillir	12	21	lemma		inflection	1.75	ADJ;VERB	12	
+vigoureusement	vigoureux	8	38	ment → ∅	1815	Xment→X	4.75	ADV	8	
+vilement	vil	3	21	ment → ∅	1815	Xment→X	7.0	ADV	3	
+vineux	vin	1	134	eux → ∅	74	Xeux→X	134.0	ADJ	1	short_stem
+violemment	violent	76	312	emment → ent	45	Xment→X	4.105	ADV	76	
+virilement	viril	1	60	ment → ∅	1815	Xment→X	60.0	ADV	1	
+viriliser	viril	6	60	iser → ∅	98	Xiser→X	10.0	VERB	6	
+virilité	viril	14	60	ité → ∅	489	Xité→X	4.286	NOUN	14	
+virtualiser	virtuel	2	101	aliser → el	41	Xiser→X	50.5	VERB	2	
+virtualité	virtuel	25	101	alité → el	120	Xité→X	4.04	NOUN	25	
+virtuellement	virtuel	37	101	ment → ∅	1815	Xment→X	2.73	ADV	37	
+visé	viser	5	298	lemma		inflection	59.6	ADJ;VERB	5	
+visibilité	visible	1	318	ilité → le	264	Xité→X	318.0	NOUN	1	
+visiblement	visible	84	318	ment → ∅	1815	Xment→X	3.786	ADV	84	
+visiter	visite	65	82	er → e	260	X→X	1.262	VERB	65	
+visualiser	visuel	3	17	aliser → el	41	Xiser→X	5.667	VERB	3	
+vitalement	vital	25	515	ment → ∅	1815	Xment→X	20.6	ADV	25	
+vitrer	vitre	3	23	er → e	260	X→X	7.667	VERB	3	
+vitrifier	vitrification	1	5	fier → fication	157	X→Xion	5.0	VERB	1	
+vivement	vif	75	353	ment → ∅	1815	Xment→X	4.707	ADV	75	
+vivifiant	vivifier	9	20	lemma		inflection	2.222	ADJ;VERB	9	
+vocalise	vocal	1	4	ise → ∅	147	Xise→X	4.0	NOUN;VERB	1	
+vociférer	vociférant	4	9	er → ant	661	X→X	2.25	VERB	4	
+voisiner	voisinage	3	58	ner → nage	341	X→Xage	19.333	VERB	3	
+voiturer	voiture	2	268	er → e	260	X→X	134.0	VERB	2	
+volatil	volatiliser	4	13	l → liser	78	X→Xiser	3.25	ADJ	4	
+volcanique	volcan	13	14	ique → ∅	189	Xique→X	1.077	ADJ	13	
+voleur	voler	13	190	leur → ler	34	Xeur→X	14.615	ADJ;NOUN	13	short_stem
+volontairement	volontaire	68	147	ment → ∅	1815	Xment→X	2.162	ADV	68	
+voluptueusement	voluptueux	10	56	ment → ∅	1815	Xment→X	5.6	ADV	10	
+voué	vouer	4	125	lemma		inflection	31.25	ADJ;VERB	4	
+voulu	vouloir	2	6500	lemma		inflection	3250.0	ADJ;VERB	2	
+voûter	voûte	15	39	er → e	260	X→X	2.6	VERB	15	
+voyager	voyage	116	398	er → e	260	X→X	3.431	VERB	116	
+vraisemblablement	vraisemblable	11	63	ment → ∅	1815	Xment→X	5.727	ADV	11	
+vulgairement	vulgaire	2	199	ment → ∅	1815	Xment→X	99.5	ADV	2	
+vulnérabilité	vulnérable	15	32	ilité → le	264	Xité→X	2.133	NOUN	15	

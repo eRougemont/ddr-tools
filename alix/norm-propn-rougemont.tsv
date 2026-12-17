@@ -1,0 +1,364 @@
+form	head	form_freq	head_freq	rule	families	construction	ratio	form_pos	family_freq
+abrahamique	Abraham	9	53	ique → ∅	10	Xique	5.889	ADJ:9	9
+adamique	Adam	1	62	ique → ∅	10	Xique	62.0	ADJ:1	1
+adlérien	Adler	1	9	érien → er	66	Xien	9.0	ADJ:1	1
+africain	Afrique	60	329	cain → que	15	Xain	5.483	ADJ:55;NOUN:5	60
+albanais	Albanie	2	7	ais → ∅	17	Xais	3.5	ADJ:1;NOUN:1	2
+algérien	Algérie	13	43	ien → ie	204	Xien	3.308	ADJ:13	13
+Allemand	Allemagne
+Allemande	Allemagne
+Allemandes	Allemagne
+Allemands	Allemagne
+alpestre	Alpes	60	64	estre → es	1	Xestre	1.067	ADJ:60	60
+alsacien	Alsace	27	69	ien → e	486	Xien	2.556	ADJ:14;NOUN:13	27
+althusien	Althusius	1	29	ien → ius	13	Xien	29.0	ADJ:1	1
+Américain	États-Unis
+Américaine	États-Unis
+Américaines	États-Unis
+Américains	États-Unis
+Angleterre	Grande-Bretagne
+aristotélicien	Aristote	3	81	élicien → e	1	Xien	27.0	ADJ:3	3
+arménien	Arménie	8	8	ien → ie	204	Xien	1.0	NOUN:8	8
+arthurien	Arthur	9	64	ien → ∅	1310	Xien	7.111	ADJ:9	9
+asiatique	Asie	102	655	atique → e	1	Xatique	6.422	ADJ:100;NOUN:2	102
+athénien	Athènes	5	102	énien → ènes	3	Xien	20.4	NOUN:3;ADJ:2	5
+augustinien	Augustin	5	78	ien → ∅	1310	Xien	15.6	ADJ:5	5
+augustinisme	Augustin	3	78	isme → ∅	170	Xisme	26.0	NOUN:3	3
+australien	Australie	4	21	ien → ie	204	Xien	5.25	ADJ:2;NOUN:2	4
+autrichien	Autriche	92	152	ien → e	486	Xien	1.652	ADJ:77;NOUN:15	92
+avicennienne	Avicenne	1	14	ienne → e	486	Xien	14.0	ADJ:1	1
+babylonien	Babylone	12	17	ien → e	486	Xien	1.417	ADJ:12	12
+badois	Bade	4	13	ois → e	17	Xois	3.25	VERB:3;NOUN:1	4
+bâlois	Bâle	18	206	ois → e	17	Xois	11.444	ADJ:18	18
+balzacien	Balzac	1	37	ien → ∅	1310	Xien	37.0	ADJ:1	1
+barthien	Barth	8	182	ien → ∅	1310	Xien	22.75	ADJ:4;NOUN:4	30
+barthienne	Barth	12	182	ienne → ∅	1310	Xien	15.167	ADJ:12	30
+barthiennes	Barth	1	182	iennes → ∅	1310	Xien	182.0	ADJ:1	30
+barthiens	Barth	9	182	iens → ∅	1310	Xien	20.222	NOUN:7;ADJ:2	30
+barthisme	Barth	3	182	isme → ∅	170	Xisme	60.667	NOUN:3	3
+baudelairien	Baudelaire	5	98	ien → e	486	Xien	19.6	ADJ:5	5
+bavarois	Bavière	7	25	arois → ière	1	Xois	3.571	ADJ:5;NOUN:2	7
+belge	Belgique
+belges	Belgique
+bergsonien	Bergson	1	31	ien → ∅	1310	Xien	31.0	NOUN:1	1
+bergsonisme	Bergson	1	31	isme → ∅	170	Xisme	31.0	NOUN:1	1
+berlinois	Berlin	8	167	ois → ∅	13	Xois	20.875	ADJ:8	8
+bernois	Berne	32	261	ois → e	17	Xois	8.156	ADJ:29;NOUN:3	32
+bismarckien	Bismarck	2	27	ien → ∅	1310	Xien	13.5	ADJ:2	2
+blumiste	Blum	1	36	iste → ∅	110	Xiste	36.0	NOUN:1	1
+bodinienne	Bodin	1	41	ienne → ∅	1310	Xien	41.0	NOUN:1	1
+bonapartisme	Bonaparte	1	47	isme → e	87	Xisme	47.0	NOUN:1	1
+bonapartiste	Bonaparte	1	47	iste → e	56	Xiste	47.0	NOUN:1	1
+bouddhisme	Bouddha	65	43	isme → a	19	Xisme	0.662	NOUN:65	65
+brandebourgeois	Brandebourg	4	5	eois → ∅	6	Xois	1.25	ADJ:4	4
+brésilien	Brésil	7	23	ien → ∅	1310	Xien	3.286	NOUN:5;ADJ:2	7
+burgondien	Burgondes	2	7	ien → es	101	Xien	3.5	NOUN:2	3
+byzantin	Byzance	32	67	tin → ce	2	Xin	2.094	ADJ:31;NOUN:1	32
+californien	Californie	6	23	ien → ie	204	Xien	3.833	ADJ:6	6
+calvinien	Calvin	1	244	ien → ∅	1310	Xien	244.0	ADJ:1	13
+calvinienne	Calvin	12	244	ienne → ∅	1310	Xien	20.333	ADJ:12	13
+calvinisme	Calvin	52	244	isme → ∅	170	Xisme	4.692	NOUN:52	52
+calviniste	Calvin	148	244	iste → ∅	110	Xiste	1.649	ADJ:117;NOUN:31	148
+cambodgien	Cambodge	2	6	ien → e	486	Xien	3.0	ADJ:2	2
+canadien	Canada	23	41	ien → a	114	Xien	1.783	ADJ:14;NOUN:9	23
+carrollien	Carroll	1	14	ien → ∅	1310	Xien	14.0	ADJ:1	1
+cartésien	Descartes	72	137	cartésien → descartes	1	Xien	1.903	ADJ:69;NOUN:3	72
+catalan	Catalogne	55	39	an → ogne	1	Xan	0.709	NOUN:37;ADJ:18	55
+Cec	CEC
+césarien	César	3	60	ien → ∅	1310	Xien	20.0	ADJ:3	3
+césarisme	César	3	60	isme → ∅	170	Xisme	20.0	NOUN:3	3
+champenois	Champagne	5	33	enois → agne	1	Xois	6.6	ADJ:3;NOUN:2	5
+chinois	Chine	162	289	ois → e	17	Xois	1.784	ADJ:89;NOUN:73	162
+churchilliens	Churchill	1	202	iens → ∅	1310	Xien	202.0	NOUN:1	1
+cicéronien	Cicéron	1	11	ien → ∅	1310	Xien	11.0	ADJ:1	1
+copernicien	Copernic	3	6	ien → ∅	1310	Xien	2.0	ADJ:3	3
+coranique	Coran	4	11	ique → ∅	10	Xique	2.75	ADJ:4	4
+coréen	Corée	1	26	éen → ée	98	Xéen	26.0	ADJ:1	1
+corinthien	Corinthe	2	6	ien → e	486	Xien	3.0	ADJ:2	2
+crétois	Crète	16	51	étois → ète	1	Xois	3.188	ADJ:9;NOUN:7	16
+dadaïsme	Dada	2	15	ïsme → ∅	13	Xisme	7.5	NOUN:2	2
+danubien	Danube	3	69	ien → e	486	Xien	23.0	ADJ:3	3
+darwinien	Darwin	3	5	ien → ∅	1310	Xien	1.667	NOUN:2;ADJ:1	3
+darwinisme	Darwin	2	5	isme → ∅	170	Xisme	2.5	NOUN:2	2
+eckhartiens	Eckhart	3	103	iens → ∅	1310	Xien	34.333	ADJ:3	3
+écossais	Écosse	23	58	ais → e	20	Xais	2.522	NOUN:12;ADJ:11	23
+Édit	Édit de Nantes
+égyptien	Égypte	60	108	ien → e	486	Xien	1.8	ADJ:34;NOUN:26	60
+einsteinien	Einstein	2	112	ien → ∅	1310	Xien	56.0	ADJ:2	2
+éphésien	Éphèse	1	11	ésien → èse	9	Xien	11.0	NOUN:1	1
+eschylien	Eschyle	1	10	ien → e	486	Xien	10.0	ADJ:1	2
+eschylienne	Eschyle	1	10	ienne → e	486	Xien	10.0	ADJ:1	2
+Espagnol	Espagne
+Espagnols	Espagne
+éthiopien	Éthiopie	3	15	ien → ie	204	Xien	5.0	NOUN:3	3
+euclidien	Euclide	3	7	ien → e	486	Xien	2.333	ADJ:3	3
+Europæ	Europe
+Europé	Europe	
+européen	Europe
+Européen	Europe
+européenne	Europe
+Européenne	Europe
+européennes	Europe
+Européennes	Europe
+européens	Europe
+Européens	Europe
+européisme	Europe	12	18618	éisme → e	5	Xéisme	1551.5	NOUN:12	12
+européiste	Europe	29	18618	éiste → e	1	Xiste	642.0	NOUN:17;ADJ:12	29
+faustien	Faust	9	96	ien → ∅	1310	Xien	10.667	ADJ:9	9
+finlandais	Finlande	4	24	ais → e	20	Xais	6.0	ADJ:3;NOUN:1	4
+florentin	Florence	5	44	tin → ce	2	Xin	8.8	ADJ:4;NOUN:1	5
+fordien	Ford	2	175	ien → ∅	1310	Xien	87.5	ADJ:2	2
+fordiser	Ford	2	175	iser → ∅	12	Xiser	87.5	VERB:2	2
+fordisme	Ford	1	175	isme → ∅	170	Xisme	175.0	NOUN:1	1
+fordiste	Ford	1	175	iste → ∅	110	Xiste	175.0	NOUN:1	1
+fouriérisme	Fourier	2	32	érisme → er	12	Xisme	16.0	NOUN:2	2
+fouriériste	Fourier	6	32	ériste → er	5	Xiste	5.333	ADJ:4;NOUN:1;VERB:1	6
+Français	France
+français	France	138	5013	çais → ce	1	Xais	36.326	ADJ:83;NOUN:55	138
+Française	France
+Françaises	France
+francien	France	1	5013	ien → e	486	Xien	5013.0	ADJ:1	1
+franciser	France	1	5013	iser → e	6	Xiser	5013.0	VERB:1	1
+franquiste	Franco	7	37	quiste → co	1	Xiste	5.286	ADJ:6;NOUN:1	7
+freudien	Freud	37	224	ien → ∅	1310	Xien	6.054	ADJ:37	37
+freudisme	Freud	16	224	isme → ∅	170	Xisme	14.0	NOUN:16	16
+fribourgeois	Fribourg	4	58	eois → ∅	6	Xois	14.5	ADJ:4	5
+fribourgeoise	Fribourg	1	58	eoise → ∅	6	Xois	58.0	ADJ:1	5
+gaullien	de Gaulle	10	166	ien → e	486	Xien	16.6	ADJ:10	10
+gaullisme	Gaulle	4	166	isme → e	87	Xisme	41.5	NOUN:4	4
+gaulliste	Gaulle	31	166	iste → e	56	Xiste	5.355	NOUN:16;ADJ:15	31
+gaulois	Gaule	18	28	ois → e	17	Xois	1.556	ADJ:17;NOUN:1	18
+genevois	Genève	44	921	evois → ève	1	Xois	20.932	ADJ:33;NOUN:11	44
+gidien	Gide	2	314	ien → e	486	Xien	157.0	ADJ:2	5
+gidienne	Gide	2	314	ienne → e	486	Xien	157.0	ADJ:2	5
+gidiennes	Gide	1	314	iennes → e	486	Xien	314.0	ADJ:1	5
+gidisme	Gide	1	314	isme → e	87	Xisme	314.0	NOUN:1	1
+giscardien	Giscard	1	13	ien → ∅	1310	Xien	13.0	ADJ:1	3
+giscardiens	Giscard	2	13	iens → ∅	1310	Xien	6.5	ADJ:1;NOUN:1	3
+goethéen	Goethe	21	440	éen → e	49	Xéen	20.952	ADJ:21	46
+goethéenne	Goethe	22	440	éenne → e	49	Xéen	20.0	ADJ:21;NOUN:1	46
+goethéennes	Goethe	2	440	éennes → e	49	Xéen	220.0	ADJ:2	46
+goethéens	Goethe	1	440	éens → e	49	Xéen	440.0	ADJ:1	46
+graaliques	Graal	2	59	iques → ∅	10	Xique	29.5	ADJ:2	2
+grégorien	Grégoire	9	26	rien → ire	5	Xien	2.889	ADJ:9	9
+gutenbergien	Gutenberg	3	6	ien → ∅	1310	Xien	2.0	ADJ:3	3
+hambourgeois	Hambourg	1	15	eois → ∅	6	Xois	15.0	ADJ:1	1
+hamlétisme	Hamlet	3	106	étisme → et	5	Xisme	35.333	NOUN:3	3
+hegelien	Hegel
+hégélien	Hegel
+hégélien	Hegel	53	244	égélien → egel	1	Xien	4.604	ADJ:53	53
+hegeliens	Hegel
+héraclitéen	Héraclite	1	40	éen → e	49	Xéen	40.0	ADJ:1	1
+herdérienne	Herder	2	31	érienne → er	66	Xien	15.5	ADJ:2	3
+herdériennes	Herder	1	31	ériennes → er	66	Xien	31.0	ADJ:1	3
+hippocratique	Hippocrate	1	18	ique → e	15	Xique	18.0	ADJ:1	1
+hiroshimien	Hiroshima	1	66	ien → a	114	Xien	66.0	ADJ:1	1
+hitlérien	Hitler	206	944	érien → er	66	Xien	4.583	ADJ:206	206
+hitlérisme	Hitler	136	944	érisme → er	12	Xisme	6.941	NOUN:136	136
+hölderlinien	Hölderlin	1	91	ien → ∅	1310	Xien	91.0	ADJ:1	1
+hollandais	Pays-Bas
+hollandaise	Pays-Bas
+hollandaises	Pays-Bas
+hongrois	Hongrie	136	159	ois → ie	1	Xois	1.169	ADJ:90;NOUN:46	136
+hugolien	Hugo	2	122	lien → ∅	24	Xien	61.0	ADJ:2	2
+Illich	Ivan Illich	
+indien	Inde	100	360	ien → e	486	Xien	3.6	NOUN:57;ADJ:43	100
+indonésien	Indonésie	12	13	ien → ie	204	Xien	1.083	ADJ:10;NOUN:2	12
+ionien	Ionie	6	17	ien → ie	204	Xien	2.833	ADJ:6	6
+iranien	Iran	53	63	ien → ∅	1310	Xien	1.189	ADJ:44;NOUN:9	53
+irlandais	Irlande	71	90	ais → e	20	Xais	1.268	ADJ:52;NOUN:19	71
+isocratique	Isocrate	1	11	ique → e	15	Xique	11.0	ADJ:1	1
+israélite	Israël	11	123	élite → ël	2	Xite	11.182	ADJ:7;NOUN:4	11
+italien	Italie
+italienne	Italie
+italiennes	Italie
+italiens	Italie
+jacobisme	Jacob	1	81	isme → ∅	170	Xisme	81.0	NOUN:1	1
+jacobite	Jacob	1	81	ite → ∅	97	Xite	81.0	ADJ:1	1
+japonais	Japon	58	112	ais → ∅	17	Xais	1.931	ADJ:30;NOUN:28	58
+joachimites	Joachim	2	20	ites → ∅	97	Xite	10.0	NOUN:2	2
+jungien	Jung	3	107	ien → ∅	1310	Xien	35.667	ADJ:3	3
+jupitérien	Jupiter	1	16	érien → er	66	Xien	16.0	ADJ:1	1
+jurassien	Jura	10	89	ssien → ∅	15	Xien	8.9	ADJ:8;NOUN:2	10
+kahnienne	Kahn	2	34	ienne → ∅	1310	Xien	17.0	ADJ:2	2
+kantien	Kant	13	83	ien → ∅	1310	Xien	6.385	ADJ:13	13
+kantisme	Kant	2	83	isme → ∅	170	Xisme	41.5	NOUN:2	2
+kassnérienne	Kassner	2	159	érienne → er	66	Xien	79.5	ADJ:2	2
+kierkegaardien	Kierkegaard	12	825	ien → ∅	1310	Xien	68.75	ADJ:12	33
+kierkegaardienne	Kierkegaard	18	825	ienne → ∅	1310	Xien	45.833	ADJ:18	33
+kierkegaardiennes	Kierkegaard	1	825	iennes → ∅	1310	Xien	825.0	ADJ:1	33
+kierkegaardiens	Kierkegaard	2	825	iens → ∅	1310	Xien	412.5	NOUN:2	33
+labouristes	Labour	1	11	istes → ∅	110	Xiste	11.0	ADJ:1	1
+lakiste	Lake	4	14	iste → e	56	Xiste	3.5	NOUN:4	4
+languedocien	Languedoc	15	68	ien → ∅	1310	Xien	4.533	ADJ:11;ADP:3;NOUN:1	15
+lausannois	Lausanne	3	244	ois → e	17	Xois	81.333	ADJ:3	3
+lémanique	Léman	5	80	ique → ∅	10	Xique	16.0	ADJ:5	5
+léninisme	Lénine	2	198	isme → e	87	Xisme	99.0	NOUN:2	2
+léniniste	Lénine	17	198	iste → e	56	Xiste	11.647	ADJ:13;NOUN:4	17
+libanais	Liban	1	8	ais → ∅	17	Xais	8.0	ADJ:1	1
+libyen	Libye	1	9	yen → ye	20	Xyen	9.0	ADJ:1	1
+lillois	Lille	3	19	ois → e	17	Xois	6.333	NOUN:3	3
+londonien	Londres	9	220	onien → res	1	Xien	24.444	ADJ:9	9
+lucernois	Lucerne	2	41	ois → e	17	Xois	20.5	ADJ:2	4
+lucernoise	Lucerne	2	41	oise → e	17	Xois	20.5	ADJ:2	4
+luciférien	Lucifer	4	33	érien → er	66	Xien	8.25	ADJ:4	4
+luthérien	Luther	122	249	érien → er	66	Xien	2.041	ADJ:79;NOUN:43	122
+luthérisme	Luther	1	249	érisme → er	12	Xisme	249.0	NOUN:1	1
+luxembourgeois	Luxembourg	4	66	eois → ∅	6	Xois	16.5	ADJ:4	4
+lyonnais	Lyon	6	65	nais → ∅	12	Xais	10.833	ADJ:6	6
+machiavélien	Machiavel	1	33	élien → el	27	Xien	33.0	ADJ:1	2
+machiavélienne	Machiavel	1	33	élienne → el	27	Xien	33.0	ADJ:1	2
+machiavélisme	Machiavel	4	33	élisme → el	6	Xisme	8.25	NOUN:4	4
+mahometain	Mahomet	1	10	ain → ∅	89	Xain	10.0	NOUN:1	1
+mahométisme	Mahomet	1	10	étisme → et	5	Xisme	10.0	NOUN:1	1
+mallarméen	Mallarmé	1	8	éen → é	347	Xéen	8.0	ADJ:1	3
+mallarméens	Mallarmé	2	8	éens → é	347	Xéen	4.0	NOUN:2	3
+maltais	Malte	1	17	ais → e	20	Xais	17.0	ADJ:1	1
+maoïsme	Mao	7	32	ïsme → ∅	13	Xisme	4.571	NOUN:7	7
+maoïste	Mao	13	32	ïste → ∅	7	Xiste	2.462	ADJ:9;NOUN:4	13
+marcusien	Marcuse	3	9	ien → e	486	Xien	3.0	ADJ:3	3
+marocain	Maroc	2	5	ain → ∅	89	Xain	2.5	ADJ:2	2
+marseillais	Marseille	1	35	ais → e	20	Xais	35.0	NOUN:1	1
+marxien	Marx	3	1356	ien → ∅	1310	Xien	452.0	ADJ:3	3
+marxisme	Marx	1	1356	isme → ∅	170	Xisme	1356.0	NOUN:1	1
+marxiste	Marx
+marxistes	Marx
+maurrassien	Maurras	2	40	sien → ∅	355	Xien	20.0	ADJ:2	5
+maurrassiens	Maurras	3	40	siens → ∅	355	Xien	13.333	NOUN:2;ADJ:1	5
+mazzinien	Mazzini	2	36	ien → i	128	Xien	18.0	ADJ:2	3
+mazziniens	Mazzini	1	36	iens → i	128	Xien	36.0	NOUN:1	3
+méditerranéen	Méditerranée	21	52	éen → ée	98	Xéen	2.476	ADJ:20;NOUN:1	21
+mexicain	Mexique	5	42	cain → que	15	Xain	8.4	ADJ:5	5
+milanais	Milan	5	42	ais → ∅	17	Xais	8.4	ADJ:3;NOUN:2	5
+mithraïsme	Mithra	2	5	ïsme → ∅	13	Xisme	2.5	NOUN:2	2
+moliniste	Molina	2	8	iste → a	25	Xiste	4.0	NOUN:2	2
+molotoviens	Molotov	1	44	iens → ∅	1310	Xien	44.0	ADJ:1	1
+munichois	Munich	2	50	ois → ∅	13	Xois	25.0	ADJ:2	2
+mussolinien	Mussolini	2	92	ien → i	128	Xien	46.0	ADJ:2	2
+napoléonien	Napoléon	83	309	ien → ∅	1310	Xien	3.723	ADJ:83	83
+napolitain	Naples	9	24	olitain → les	2	Xain	2.667	ADJ:9	9
+narcissiste	Narcisse	3	5	iste → e	56	Xiste	1.667	ADJ:3	3
+nervalien	Nerval	1	28	ien → ∅	1310	Xien	28.0	ADJ:1	4
+nervalienne	Nerval	3	28	ienne → ∅	1310	Xien	9.333	ADJ:3	4
+neuchâtelois	Neuchâtel	45	237	ois → ∅	13	Xois	5.267	ADJ:40;ADV:5	45
+newtonien	Newton	1	17	ien → ∅	1310	Xien	17.0	ADJ:1	1
+nietzschéen	Nietzsche	59	513	éen → e	49	Xéen	8.695	ADJ:47;NOUN:12	59
+nietzschéisme	Nietzsche	8	513	éisme → e	5	Xéisme	64.125	NOUN:8	8
+norvégien	Norvège	20	43	égien → ège	1	Xien	2.15	NOUN:14;ADJ:6	20
+nrf	NRF	
+Nrf	NRF	
+O.N.	L’Ordre nouveau	
+œdipien	Œdipe	17	18	ien → e	486	Xien	1.059	ADJ:17	17
+olympien	Olympe	2	11	ien → e	486	Xien	5.5	ADJ:2	2
+olympisme	Olympe	1	11	isme → e	87	Xisme	11.0	NOUN:1	1
+orwellien	Orwell	1	39	ien → ∅	1310	Xien	39.0	ADJ:1	1
+othonien	Othon	1	8	ien → ∅	1310	Xien	8.0	ADJ:1	1
+oxfordien	Oxford	2	69	ien → ∅	1310	Xien	34.5	ADJ:2	2
+palestinien	Palestine	8	8	ien → e	486	Xien	1.0	NOUN:6;ADJ:2	8
+paracelsien	Paracelse	2	84	ien → e	486	Xien	42.0	ADJ:1;NOUN:1	3
+paracelsienne	Paracelse	1	84	ienne → e	486	Xien	84.0	ADJ:1	3
+parisien	Paris	117	1340	ien → ∅	1310	Xien	11.453	ADJ:112;NOUN:5	117
+pascalien	Pascal	5	120	ien → ∅	1310	Xien	24.0	ADJ:5	5
+paulien	Paul	1	513	ien → ∅	1310	Xien	513.0	ADJ:1	1
+paulinien	Paul	31	513	inien → ∅	1	Xien	16.548	ADJ:31	31
+pauliste	Paul	3	513	iste → ∅	110	Xiste	171.0	ADJ:3	3
+persique	Perse	7	74	ique → e	15	Xique	10.571	ADJ:7	7
+pétainiste	Pétain	1	19	iste → ∅	110	Xiste	19.0	ADJ:1	1
+pétrarquiser	Pétrarque	1	111	iser → e	6	Xiser	111.0	VERB:1	1
+pétrarquisme	Pétrarque	7	111	isme → e	87	Xisme	15.857	NOUN:7	7
+piémontais	Piémont	2	10	ais → ∅	17	Xais	5.0	ADJ:1;NOUN:1	2
+platonicien	Platon	60	89	icien → ∅	1	Xien	1.483	ADJ:60	60
+platonique	Platon	11	89	ique → ∅	10	Xique	8.091	ADJ:11	11
+platonisme	Platon	23	89	isme → ∅	170	Xisme	3.87	NOUN:23	23
+plotinien	Plotin	6	20	ien → ∅	1310	Xien	3.333	ADJ:6	6
+plutonien	Pluton	7	14	ien → ∅	1310	Xien	2.0	ADJ:5;NOUN:2	7
+polonais	Pologne	127	156	nais → gne	2	Xais	1.228	ADJ:69;NOUN:58	127
+polynésien	Polynésie	10	5	ien → ie	204	Xien	0.5	ADJ:8;NOUN:2	10
+portugais	Portugal	25	45	ais → al	1	Xais	1.8	ADJ:14;NOUN:11	25
+prométhéen	Prométhée	17	42	éen → ée	98	Xéen	2.471	ADJ:17	17
+proudhonien	Proudhon	27	149	ien → ∅	1310	Xien	5.519	ADJ:23;NOUN:4	27
+proustien	Proust	4	68	ien → ∅	1310	Xien	17.0	ADJ:4	4
+prussien	Prusse	57	61	ien → e	486	Xien	1.07	ADJ:39;NOUN:18	57
+rabelaisien	Rabelais	1	6	ien → ∅	1310	Xien	6.0	ADJ:1	1
+ramuzien	Ramuz	11	307	ien → ∅	1310	Xien	27.909	ADJ:11	16
+ramuzienne	Ramuz	1	307	ienne → ∅	1310	Xien	307.0	ADJ:1	16
+ramuziens	Ramuz	4	307	iens → ∅	1310	Xien	76.75	ADJ:3;NOUN:1	16
+renanisme	Renan	1	65	isme → ∅	170	Xisme	65.0	NOUN:1	1
+rhénan	Rhin	50	145	énan → in	1	Xan	2.9	ADJ:49;NOUN:1	50
+rilkéen	Rilke	2	76	éen → e	49	Xéen	38.0	ADJ:2	2
+rilkienne	Rilke	1	76	ienne → e	486	Xien	76.0	ADJ:1	1
+romain	Rome	624	558	ain → e	44	Xain	0.894	ADJ:482;NOUN:142	624
+rousseauisme	Rousseau	5	316	isme → ∅	170	Xisme	63.2	NOUN:5	5
+rousseauiste	Rousseau	14	316	iste → ∅	110	Xiste	22.571	ADJ:12;NOUN:2	14
+russe	Russie
+Russe	Russie
+russes	Russie
+Russes	Russie
+russien	Russie	1	1707	ien → ie	204	Xien	1707.0	ADJ:1	1
+sadisme	Sade	17	60	isme → e	87	Xisme	3.529	NOUN:17	17
+sarrois	Sarre	1	20	ois → e	17	Xois	20.0	ADJ:1	1
+sartrien	Sartre	2	193	ien → e	486	Xien	96.5	ADJ:2	2
+satanique	Satan	41	198	ique → ∅	10	Xique	4.829	ADJ:41	41
+satanisme	Satan	2	198	isme → ∅	170	Xisme	99.0	NOUN:2	2
+saussurien	Saussure	4	45	ien → e	486	Xien	11.25	ADJ:4	4
+savoyard	Savoie	11	61	yard → ie	1	Xard	5.545	ADJ:7;NOUN:4	11
+schelerien	Scheler	1	12	ien → ∅	1310	Xien	12.0	ADJ:1	1
+shakespearien	Shakespeare	5	68	ien → e	486	Xien	13.6	ADJ:5	5
+shivaïsme	Shiva	2	14	ïsme → ∅	13	Xisme	7.0	NOUN:2	2
+sibérien	Sibérie	9	12	ien → ie	204	Xien	1.333	ADJ:9	9
+sicilien	Sicile	12	20	ien → e	486	Xien	1.667	ADJ:11;NOUN:1	12
+siennois	Sienne	2	13	ois → e	17	Xois	6.5	ADJ:2	2
+sionisme	Sion	1	7	isme → ∅	170	Xisme	7.0	NOUN:1	1
+sioniste	Sion	2	7	iste → ∅	110	Xiste	3.5	ADJ:1;NOUN:1	2
+socratique	Socrate	19	41	ique → e	15	Xique	2.158	ADJ:19	19
+sorbonnique	Sorbonne	1	76	ique → e	15	Xique	76.0	ADJ:1	1
+sorélien	Sorel	3	75	élien → el	27	Xien	25.0	ADJ:3	5
+sorélienne	Sorel	2	75	élienne → el	27	Xien	37.5	ADJ:2	5
+stalinien	Staline	148	383	ien → e	486	Xien	2.588	ADJ:148	148
+staliniser	Staline	1	383	iser → e	6	Xiser	383.0	VERB:1	1
+stalinisme	Staline	98	383	isme → e	87	Xisme	3.908	NOUN:98	98
+stalinistes	Staline	2	383	istes → e	56	Xiste	191.5	NOUN:2	2
+stendhalien	Stendhal	3	58	ien → ∅	1310	Xien	19.333	ADJ:3	3
+suédois	Suède	51	83	édois → ède	1	Xois	1.627	NOUN:26;ADJ:25	51
+suisse	Suisse
+suisses	Suisse
+Suisses	Suisse
+Suisses	Suisse
+suissois	Suisse	1	5214	ois → e	17	Xois	5214.0	NOUN:1	1
+sumérien	Sumer	10	20	érien → er	66	Xien	2.0	NOUN:10	10
+swedenborgienne	Swedenborg	1	49	ienne → ∅	1310	Xien	49.0	ADJ:1	1
+syrien	Syrie	4	9	ien → ie	204	Xien	2.25	ADJ:4	4
+tainien	Taine	2	5	ien → e	486	Xien	2.5	NOUN:2	2
+tayloriser	Taylor	4	15	iser → ∅	12	Xiser	3.75	VERB:4	4
+taylorisme	Taylor	7	15	isme → ∅	170	Xisme	2.143	NOUN:7	7
+tessinois	Tessin	6	35	ois → ∅	13	Xois	5.833	ADJ:3;NOUN:3	6
+thomisme	Thomas	20	202	isme → as	1	Xisme	10.1	NOUN:20	20
+thomiste	Thomas	17	202	iste → as	1	Xiste	11.882	ADJ:16;NOUN:1	17
+thuringiennes	Thuringe	3	8	iennes → e	486	Xien	2.667	ADJ:3	3
+tibétain	Tibet	16	15	étain → et	18	Xain	0.938	ADJ:16	16
+toulousain	Toulouse	7	22	ain → e	44	Xain	3.143	ADJ:7	7
+tristanien	Tristan	11	1272	ien → ∅	1310	Xien	115.636	ADJ:11	26
+tristanienne	Tristan	9	1272	ienne → ∅	1310	Xien	141.333	ADJ:9	26
+tristaniennes	Tristan	2	1272	iennes → ∅	1310	Xien	636.0	ADJ:2	26
+tristaniens	Tristan	4	1272	iens → ∅	1310	Xien	318.0	ADJ:4	26
+trotskisme	Trotski	1	27	isme → i	19	Xisme	27.0	NOUN:1	1
+trotskiste	Trotski	5	27	iste → i	20	Xiste	5.4	ADJ:3;NOUN:2	5
+troyen	Troyes	2	30	yen → yes	9	Xyen	15.0	NOUN:2	2
+trumanien	Truman	2	28	ien → ∅	1310	Xien	14.0	ADJ:2	2
+tyrolien	Tyrol	3	26	ien → ∅	1310	Xien	8.667	ADJ:2;NOUN:1	3
+ukrainien	Ukraine	12	14	ien → e	486	Xien	1.167	ADJ:11;NOUN:1	12
+valaisan	Valais	8	39	aisan → ais	2	Xan	4.875	ADJ:5;NOUN:2;ADP:1	8
+valéryenne	Valéry	2	245	yenne → y	173	Xyen	122.5	ADJ:2	2
+vaudois	Vaud	56	42	ois → ∅	13	Xois	0.75	ADJ:52;NOUN:4	56
+vendéen	Vendée	8	12	éen → ée	98	Xéen	1.5	ADJ:8	8
+vénitien	Venise	23	106	énitien → enise	1	Xien	4.609	NOUN:15;ADJ:8	23
+vénusien	Vénus	1	28	ien → ∅	1310	Xien	28.0	NOUN:1	1
+victorianisme	Victoria	1	19	nisme → ∅	5	Xisme	19.0	NOUN:1	1
+viennois	Vienne	28	191	ois → e	17	Xois	6.821	ADJ:27;NOUN:1	28
+voltairien	Voltaire	7	111	ien → e	486	Xien	15.857	ADJ:7	7
+wagnérien	Wagner	12	189	érien → er	66	Xien	15.75	ADJ:11;NOUN:1	12
+wilsonisme	Wilson	4	6	isme → ∅	170	Xisme	1.5	NOUN:4	4
+zurichois	Zurich	24	236	ois → ∅	13	Xois	9.833	ADJ:22;NOUN:2	24
+zwinglien	Zwingli	5	57	ien → i	128	Xien	11.4	ADJ:5	8
+zwinglienne	Zwingli	2	57	ienne → i	128	Xien	28.5	ADJ:2	8
+zwingliennes	Zwingli	1	57	iennes → i	128	Xien	57.0	ADJ:1	8
